@@ -280,3 +280,12 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Add structured JSON records and a practical evidence/review checklist.
 - [ ] Attach official gazette/statutory copies and official advisory-opinion records; verify the exact preserved wording of note 6(b) of the 1991 divorce reform law.
 - [ ] Research newer advisory opinions and branch judgments on proof, abandonment of marital home, expert calculation and independent claims; classify branch judgments separately.
+
+
+## Spousal maintenance, iddah, tamkin and nushuz — 2026-12-04
+- [x] Add a Persian legal dossier for Civil Code arts.1106–1112, 1115 and 1129 and Family Protection Act arts.47 and 53.
+- [x] Record advisory opinions 7/1400/776, 7/1400/788, 7/1400/1434, 7/98/979, 7/1400/1145, 7/1403/863 and 7/1402/293.
+- [x] Add unification opinion 716 with a clear scope limitation: it concerns contractual divorce agency, not a general maintenance rule.
+- [x] Add structured JSON records and a case-analysis checklist.
+- [ ] Attach official gazette statutory texts and official copies of advisory opinions and unification opinion 716.
+- [ ] Research newer opinions on right of retention, separate residence, fear of harm, iddah and maintenance claims.
