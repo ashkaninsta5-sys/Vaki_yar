@@ -263,3 +263,12 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Obtain and compare official full texts for every listed opinion and opinion 779; attach official publication/source metadata.
 - [ ] Complete primary-source research on dowry indexation, insolvency/installments, ojrat al-mesl, nahleh, and half-assets clause interpretation.
 - [ ] Reassess older opinions and opinions 708/722 against later legislation before marking current.
+
+
+## Dowry, insolvency, installments and exempt assets — 2026-12-04
+- [x] Add a Persian research dossier on Law on Enforcement of Financial Judgments 2015, key articles 2–11, 16, 18 and 24.
+- [x] Record advisory opinions 7/1402/554, 7/1401/926, 7/1400/1319, 7/1403/1108, 7/1405/113 and a pending lead 7/1404/532.
+- [x] Add a structured JSON register and a case-analysis checklist.
+- [ ] Verify all advisory opinions against official full texts and confirm missing exact dates.
+- [ ] Verify the current implementing regulation and Civil Code article 1082 indexation regulation against official sources.
+- [ ] Add verified unification opinions on insolvency, proof burdens and execution only after confirming their official numbers and texts.
