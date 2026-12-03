@@ -190,3 +190,13 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Correct verification semantics: consolidated-print comparison is tracked separately from original Official Gazette image verification. Articles 30-46 are no longer counted as original Gazette-verified.
 - [ ] Compare Articles 30-69 against original Official Gazette publication images and any later amendment publications before marking them Official-Gazette verified.
 - [ ] Locate original Official Gazette publication image of the 1402/07/08 amendment for Articles 10, 32, 33, 34, 36 and 47.
+
+
+## Family counseling centers directive (2026-12-04)
+- [x] Add a dedicated research dossier for the 43-article Directive on Formation and Operation of Family Counseling Centers, approved 1403/12/15; record its replacement of the 1396/12/21 directive.
+- [x] Analyze referral, consensual divorce, arbitration, child best interests, online counseling, confidentiality, disciplinary offences, procedure, and annual tariff mechanism.
+- [x] Flag that the 1403/02/29 tariff amendment belonged to the superseded 1396 directive and must not be treated as current without a later approval under Article 41 of the 1403 directive.
+- [x] Distinguish judiciary family counseling centers from marriage/family counseling centers under Article 80(a) of the Seventh Development Plan.
+- [ ] Verify the 1403/12/15 directive against an official signed/publication copy.
+- [ ] Locate the latest annual tariff approved under Article 41 and the current executive guide / internship bylaw.
+- [ ] Review related Administrative Justice Court rulings and any post-1403/12/15 amendments.
