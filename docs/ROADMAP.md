@@ -174,3 +174,11 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Visually compare Articles 1-9 and 11-24 with pages 1-3 of Official Gazette Special Issue 755 dated 1393/11/30.
 - [ ] Verify Article 10's consolidated wording against the 1402/07/08 amendment instrument; original 1393 Gazette image is not sufficient for the amended text.
 - [ ] Continue image comparison for Articles 30-69.
+
+
+## Official Gazette / consolidated-print verification checkpoint 3
+- [x] Compare Articles 30-46 with page images 3-5 of the seven-page consolidated Qavanin print.
+- [x] Correct Article 31 singular verb: «معلق خواهد ماند».
+- [x] Textually cross-check Article 10 against amendment no. 9000/42125/100 dated 1402/07/08.
+- [ ] Obtain and compare the original Official Gazette image of the 1402/07/08 amendment before marking Article 10 as Official-Gazette verified.
+- [ ] Continue image verification for Articles 47-69 against the applicable consolidated text and amendment instruments.
