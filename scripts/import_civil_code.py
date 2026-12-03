@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Import the consolidated Iranian Civil Code text for editorial review.
+"""Import the consolidated Iranian Civil Code text for editorial review.\n\nA generated dataset is committed as an unverified working transcription.
 
 The mirror states that its consolidated text is based on qavanin.ir. Imported
 records remain UNVERIFIED until a human compares them with primary publications.
