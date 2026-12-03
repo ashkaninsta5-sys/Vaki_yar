@@ -15,7 +15,7 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Define schema for documents, versions, articles, sources, and amendments.
 - [x] Build initial legal-document catalogue with status filter (local MVP; authority/date filters pending).
 - [ ] Build document and article reader pages.
-- [ ] Preserve original source text and display provenance metadata.
+- [x] Add optional official number, adoption date, and effective date fields to the local MVP; preserve source text and display entered provenance metadata (formal source verification pending).
 - [x] Add initial article-number and full-text search across locally stored documents.
 - [ ] Add source verification status and stale-source warnings.
 
