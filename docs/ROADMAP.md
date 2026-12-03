@@ -115,3 +115,10 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Add dedicated research file: [family-law-articles-057-058-and-executive-regulation-fa.md](legal-content/family-law-articles-057-058-and-executive-regulation-fa.md).
 - [ ] Ingest all 69 regulation articles and 10 notes into structured, versioned data and verify against official publication images.
 - [ ] Reconcile all 58 statute articles, amendments, regulations, and current judicial interpretations against primary sources.
+
+
+## Structured Family Regulation Dataset
+- [x] Create a versioned JSON manifest for all 69 regulation articles: [family-law-executive-regulation-articles.json](legal-content/family-law-executive-regulation-articles.json).
+- [x] Correct the regulation note count to 12 based on the consolidated text attributed to Qavanin.
+- [ ] Transcribe and verify each article and all 12 notes against the official consolidated source and Official Gazette images; manifest text remains null until verified.
+- [ ] Implement an application import/view path for the regulation dataset after schema and validation tests.
