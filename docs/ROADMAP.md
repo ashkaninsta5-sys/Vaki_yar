@@ -221,3 +221,10 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Continue transcription with articles 11-20 and their notes.
 - [ ] Complete articles 21-29 and remaining notes, then validate the statute's 29 articles and 13 notes.
 - [ ] Verify all transcribed text against clear official publication images / authoritative consolidated text; the OCR of the available Gazette PDF is materially corrupted in several passages.
+
+
+## Financial Judgments Enforcement Law: articles 11-20 (2026-12-04)
+- [x] Add articles 11-20 to the structured JSON, including notes to articles 11, 15, and 19.
+- [x] Add Persian article-by-article analysis covering installment orders, adjustment, jurisdiction, merchants/legal entities, concealment, sanctions, renewed insolvency, and asset inquiries.
+- [ ] Continue with articles 21-29 and remaining notes; validate all 29 articles and 13 notes.
+- [ ] Verify all transcribed text against clear official publication images / authoritative consolidated text; image verification remains outstanding.
