@@ -208,7 +208,7 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Analyze insolvency, burden of proof, 30-day period, installment plans and adjustment, asset discovery, exemptions, transfers to evade debt, exit ban, and the relation to Family Protection Law Article 22.
 - [x] Record the need to distinguish the text of Article 22 of the Financial Judgments Enforcement Law from Article 22 of the Family Protection Law.
 - [ ] Import the complete statute and all 13 notes into structured JSON and validate article/note counts.
-- [ ] Import the complete executive regulation (28 articles, 6 notes) into structured JSON.
+- [ ] Import the complete executive regulation (28 articles, 6 notes) into structured JSON.\n- [x] Transcribe Articles 1-10 and notes to Articles 4 and 9 into structured JSON; add a Persian article-by-article analysis.\n- [ ] Continue with Articles 11-20 and their notes, then Articles 21-28 and remaining notes.\n- [ ] Resolve the «حبس/جلب» wording discrepancy visible between the consolidated transcription and the reproduced submission PDF by checking the final Official Gazette image.
 - [ ] Compare all statutory and regulatory text against Official Gazette images and the current Qavanin consolidation; resolve OCR defects in the Gazette PDF.
 - [ ] Review current binding precedent and official interpretive opinions on insolvency, Article 21, Article 24 exemptions, installment adjustment, and exit bans.
 - [ ] Recheck the legislative status of any proposed amendment to the 110-coin framework against official parliamentary, Guardian Council, Expediency Council, and Official Gazette records.
