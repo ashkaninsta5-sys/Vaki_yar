@@ -1,0 +1,56 @@
+# Vakeel-Yar Roadmap
+
+This is an initial delivery plan. Items are not complete until implemented, tested, and verified against authoritative sources.
+
+## Phase 0 — Repository foundation
+- [ ] Establish application framework and folder structure.
+- [x] Add project-wide engineering and legal-content instructions.
+- [x] Document the initial architecture and roadmap.
+- [ ] Add environment-variable example with placeholders only.
+- [ ] Add linting, formatting, type-checking, and test commands.
+- [ ] Add CI checks for pull requests.
+
+## Phase 1 — Legal library MVP
+- [ ] Implement Persian RTL application shell and navigation.
+- [ ] Define schema for documents, versions, articles, sources, and amendments.
+- [ ] Build legal-document catalogue with filters.
+- [ ] Build document and article reader pages.
+- [ ] Preserve original source text and display provenance metadata.
+- [ ] Add article-number and full-text search.
+- [ ] Add source verification status and stale-source warnings.
+
+## Phase 2 — Research and cross-references
+- [ ] Add amendment timelines and version comparison.
+- [ ] Link related statutes, regulations, and judicial decisions.
+- [ ] Add saved notes and private research folders.
+- [ ] Add exportable research reports with citations.
+- [ ] Add audit trail for content changes and editorial review.
+
+## Phase 3 — AI-assisted legal research
+- [ ] Implement retrieval grounded in verified legal passages.
+- [ ] Generate explanations that cite exact documents and articles.
+- [ ] Clearly label quotations, summaries, and AI analysis.
+- [ ] Add uncertainty handling for conflicting or incomplete sources.
+- [ ] Evaluate answers against a curated legal test set before release.
+
+## Phase 4 — Administration and production readiness
+- [ ] Build ingestion and human-review dashboard.
+- [ ] Add role-based access control and security review.
+- [ ] Add backups, monitoring, rate limits, and retention controls.
+- [ ] Complete accessibility, responsive, and RTL testing.
+- [ ] Publish deployment and recovery runbooks.
+
+## Initial legal-content priorities
+1. Constitution of the Islamic Republic of Iran.
+2. Civil Procedure Code (۱۳۷۹), with article-level text and amendment status.
+3. Criminal Procedure Code (۱۳۹۲), with article-level text and amendment status.
+4. Administrative Justice Court legislation and amendments.
+5. Islamic Penal Code and related human-rights/cybercrime provisions.
+6. UN Charter and other relevant international instruments.
+7. Labour law, arbitration laws, and selected binding judicial precedents.
+
+## Release gates
+- No legal text is published without source metadata and a verification state.
+- No AI answer is presented as authoritative law without traceable citations.
+- No private user research or confidential case evidence is exposed publicly.
+- All critical authorization and source-integrity tests pass.
