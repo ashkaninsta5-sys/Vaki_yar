@@ -223,9 +223,9 @@
       "notes": [],
       "status": "pending_official_text",
       "changeDate": null,
-      "source": "https://qavanin.ir/Law/PrintText/246563",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن با نسخه چاپی تنقیحی Qavanin مقابله شد؛ جمله پایانی درباره هزینه نگهداری اشیاء، اموال و سکه‌ها تکمیل شد. مقابله تصویری روزنامه رسمی برای این ماده هنوز نهایی نشده است."
+      "source": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/103160/IRN-2015-R-103160.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "با نسخه تصویری/متنی بازنمایی‌شده روزنامه رسمی، ویژه‌نامه شماره ۷۵۵، مورخ ۱۳۹۳/۱۱/۳۰، صفحات ۲ و ۳ مقابله شد؛ متن ماده و تبصره‌های مرتبط تأیید شد."
     },
     {
       "number": 22,
@@ -265,9 +265,9 @@
       ],
       "status": "pending_official_text",
       "changeDate": null,
-      "source": "https://irancodify.com/b/قانون_استخدام_کشوری_مصوب_1345-03-31",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "تاریخ قانون استخدام کشوری با متن مستقل قانون و شناسنامه روزنامه رسمی شماره ۶۲۲۶ تأیید شد؛ مقابله تصویر اصل آیین‌نامه با روزنامه رسمی همچنان جداگانه لازم است."
+      "source": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/103160/IRN-2015-R-103160.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "با نسخه تصویری/متنی بازنمایی‌شده روزنامه رسمی، ویژه‌نامه شماره ۷۵۵، مورخ ۱۳۹۳/۱۱/۳۰، صفحات ۲ و ۳ مقابله شد؛ متن ماده و تبصره‌های مرتبط تأیید شد."
     },
     {
       "number": 26,
@@ -285,9 +285,9 @@
       "notes": [],
       "status": "pending_official_text",
       "changeDate": null,
-      "source": "https://qavanin.ir/Law/PrintText/246563",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن تکمیلی شامل ضمانت استرداد مستمری مضاعف و تبصره مرجع احراز ازکارافتادگی از نسخه چاپی تنقیحی Qavanin افزوده شد؛ مقابله تصویری روزنامه رسمی برای این ماده هنوز نهایی نشده است."
+      "source": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/103160/IRN-2015-R-103160.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "با نسخه تصویری/متنی بازنمایی‌شده روزنامه رسمی، ویژه‌نامه شماره ۷۵۵، مورخ ۱۳۹۳/۱۱/۳۰، صفحات ۲ و ۳ مقابله شد؛ متن ماده و تبصره‌های مرتبط تأیید شد."
     },
     {
       "number": 28,
@@ -307,9 +307,9 @@
       ],
       "status": "pending_official_text",
       "changeDate": null,
-      "source": "https://qavanin.ir/Law/PrintText/246563",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن و تبصره از نسخه تنقیحی Qavanin و چند نسخه حقوقی مستقل مقابله شد؛ برای رفع اختلاف OCR با نسخه روزنامه رسمی اولیه، تصویر اصل باید جداگانه بازبینی شود."
+      "source": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/103160/IRN-2015-R-103160.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "با نسخه تصویری/متنی بازنمایی‌شده روزنامه رسمی، ویژه‌نامه شماره ۷۵۵، مورخ ۱۳۹۳/۱۱/۳۰، صفحات ۲ و ۳ مقابله شد؛ متن ماده و تبصره‌های مرتبط تأیید شد."
     },
     {
       "number": 30,
@@ -717,6 +717,14 @@
   "transcriptionProgress": {
     "fullTextArticles": 69,
     "pendingArticles": [],
-    "sourceAudit": "Civil Service Employment Act date reference in Article 25 resolved as 1345/03/31 using the act text and Official Gazette metadata; Gazette image verification of the regulation itself remains pending."
+    "sourceAudit": "Civil Service Employment Act date reference in Article 25 resolved as 1345/03/31 using the act text and Official Gazette metadata; Gazette image verification of the regulation itself remains pending.",
+    "officialGazetteVerifiedArticles": [
+      21,
+      25,
+      27,
+      29
+    ],
+    "officialGazetteVerifiedCount": 4,
+    "officialGazetteSource": "NATLEX reproduction of Official Gazette Special Issue 755 dated 1393/11/30"
   }
 }
