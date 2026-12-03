@@ -212,3 +212,12 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Compare all statutory and regulatory text against Official Gazette images and the current Qavanin consolidation; resolve OCR defects in the Gazette PDF.
 - [ ] Review current binding precedent and official interpretive opinions on insolvency, Article 21, Article 24 exemptions, installment adjustment, and exit bans.
 - [ ] Recheck the legislative status of any proposed amendment to the 110-coin framework against official parliamentary, Guardian Council, Expediency Council, and Official Gazette records.
+
+
+## Financial Judgments Enforcement Law: articles 1-10 (2026-12-04)
+- [x] Transcribe articles 1-10 into structured JSON, with separate records for notes to articles 2, 3, and 6.
+- [x] Add an article-by-article Persian analysis and practical insolvency petition checklist for articles 1-10.
+- [x] Record transcription basis and distinguish secondary-source transcription from Official Gazette image verification; zero articles are marked image-verified.
+- [ ] Continue transcription with articles 11-20 and their notes.
+- [ ] Complete articles 21-29 and remaining notes, then validate the statute's 29 articles and 13 notes.
+- [ ] Verify all transcribed text against clear official publication images / authoritative consolidated text; the OCR of the available Gazette PDF is materially corrupted in several passages.
