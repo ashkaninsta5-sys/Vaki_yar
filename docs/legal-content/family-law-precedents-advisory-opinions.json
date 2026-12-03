@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "title": "دفتر اولیه آرای قضایی و نظریات مشورتی حقوق خانواده",
+  "scope": "قانون حمایت خانواده ۱۳۹۱، قانون مدنی در نکاح و طلاق و حقوق مالی، حضانت و نفقه",
+  "lastReviewed": "2026-12-04",
+  "verificationPolicy": "Secondary-source discovery only; no entry is marked as finally verified against the issuing authority or Official Gazette.",
+  "entries": [
+    {
+      "id": "unity-708-1387-05-22",
+      "type": "supreme_court_unity_precedent",
+      "number": "708",
+      "date": "1387/05/22",
+      "topic": "اثر تقسیط مهریه بر حق حبس زوجه",
+      "summary": "تقسیط مهریه به علت اعسار زوج به‌تنهایی موجب سقوط حق حبس زوجه نیست؛ متن کامل رأی و شرایط قانونی باید بررسی شود.",
+      "relatedLaws": [
+        "قانون مدنی، مواد 1085 و 1086"
+      ],
+      "verificationStatus": "secondary_source_seen_official_text_pending",
+      "sources": [
+        "https://dadyar.org/services/family-law",
+        "https://www.ekhtebar.ir/"
+      ]
+    },
+    {
+      "id": "unity-722-1390-10-13",
+      "type": "supreme_court_unity_precedent",
+      "number": "722",
+      "date": "1390/10/13",
+      "topic": "صلاحیت دادگاه رسیدگی‌کننده به دعوای اصلی برای اعسار/تقسیط مرتبط",
+      "summary": "در نظریه 94/94/7 در ارتباط با اعسار و تقسیط حقوق مالی زوجه و رسیدگی همزمان مورد استناد قرار گرفته است؛ قلمرو دقیق باید با متن رأی تطبیق شود.",
+      "relatedLaws": [
+        "قانون آیین دادرسی مدنی، ماده 24",
+        "قانون حمایت خانواده، ماده 29"
+      ],
+      "verificationStatus": "secondary_citation_seen_official_text_pending",
+      "sources": [
+        "https://www.ekhtebar.ir/نظریه-مشورتی-اداره-حقوقی-قوه-قضائیه-5/"
+      ]
+    },
+    {
+      "id": "advisory-7-92-1858",
+      "type": "advisory_opinion",
+      "number": "7/92/1858",
+      "date": "1392/09/24",
+      "topic": "دستور موقت نفقه",
+      "summary": "منبع ثانویه آن را مؤید امکان دستور موقت نفقه پیش از تعیین تکلیف نهایی دعوای اصلی معرفی کرده است.",
+      "relatedLaws": [
+        "قانون حمایت خانواده، ماده 7"
+      ],
+      "verificationStatus": "secondary_source_seen_full_official_text_pending",
+      "sources": [
+        "https://dadyar.org/services/family-law"
+      ]
+    },
+    {
+      "id": "advisory-7-94-165",
+      "type": "advisory_opinion",
+      "number": "7/94/165",
+      "date": "1394/01/25",
+      "topic": "حقوق مالی زوجه و نفقه",
+      "summary": "ارجاع ثانویه موجود است؛ متن و موضوع دقیق باید از مرجع صادرکننده بازیابی شود و فعلاً مبنای استدلال قطعی نیست.",
+      "relatedLaws": [],
+      "verificationStatus": "citation_only_full_text_required",
+      "sources": [
+        "https://dadyar.org/services/family-law"
+      ]
+    },
+    {
+      "id": "advisory-94-94-7",
+      "type": "advisory_opinion",
+      "number": "94/94/7",
+      "date": "1394/01/19",
+      "topic": "اعسار و تقسیط حقوق مالی زوجه در جریان دعوای طلاق",
+      "summary": "بازنشر موجود امکان طرح دادخواست اعسار و تقسیط در همان دادگاه رسیدگی‌کننده به طلاق و رسیدگی همزمان را گزارش می‌کند.",
+      "relatedLaws": [
+        "قانون آیین دادرسی مدنی، ماده 24",
+        "قانون حمایت خانواده، ماده 29",
+        "رأی وحدت رویه 722"
+      ],
+      "verificationStatus": "secondary_text_seen_official_text_pending",
+      "sources": [
+        "https://www.ekhtebar.ir/نظریه-مشورتی-اداره-حقوقی-قوه-قضائیه-5/"
+      ]
+    },
+    {
+      "id": "advisory-5987-7-1376-09-15",
+      "type": "advisory_opinion_historical",
+      "number": "5987/7",
+      "date": "1376/09/15",
+      "topic": "قابلیت تجدیدنظر دعاوی مالی و غیرمالی خانواده",
+      "summary": "سابقه تفسیری درباره دعاوی حضانت، تمکین، ملاقات، نفقه و جهیزیه؛ به علت قوانین لاحق باید صرفاً تاریخی تلقی و با قانون جاری بازسنجی شود.",
+      "relatedLaws": [
+        "قانون آیین دادرسی مدنی",
+        "رأی وحدت رویه 609"
+      ],
+      "verificationStatus": "secondary_text_seen_later_law_review_required",
+      "sources": [
+        "https://law-ir.ir/advisory-opinions/cat/1374/"
+      ]
+    },
+    {
+      "id": "advisory-1074-7-1378-02-15",
+      "type": "advisory_opinion_historical",
+      "number": "1074/7",
+      "date": "1378/02/15",
+      "topic": "محاسبه مهریه به نرخ روز",
+      "summary": "بازنشر موجود محاسبه بر اساس شاخص را منوط به درخواست زوجه معرفی می‌کند؛ باید با متن جاری ماده 1082 و آیین‌نامه تطبیق شود.",
+      "relatedLaws": [
+        "قانون مدنی، ماده 1082"
+      ],
+      "verificationStatus": "secondary_text_seen_later_law_review_required",
+      "sources": [
+        "https://law-ir.ir/advisory-opinions/cat/1374/"
+      ]
+    },
+    {
+      "id": "advisory-2908-7-1384-05-01",
+      "type": "advisory_opinion_historical",
+      "number": "2908/7",
+      "date": "1384/05/01",
+      "topic": "زمان رسیدگی به اعسار از حقوق مالی زوجه",
+      "summary": "بازنشر موجود رسیدگی به اعسار پیش از صدور حکم محکومیت را فاقد مجوز دانسته است؛ اثر قوانین لاحق باید بازسنجی شود.",
+      "relatedLaws": [
+        "قانون حمایت خانواده، مواد 22 و 29",
+        "قانون نحوه اجرای محکومیت‌های مالی"
+      ],
+      "verificationStatus": "secondary_text_seen_later_law_review_required",
+      "sources": [
+        "https://law-ir.ir/advisory-opinions/cat/1374/"
+      ]
+    }
+  ],
+  "excludedOrPending": [
+    {
+      "number": "633",
+      "date": "1378/02/14",
+      "type": "supreme_court_unity_precedent",
+      "reason": "ذکر در منبع ثانویه همراه با ادعای اثرگذاری قوانین لاحق؛ تا بررسی رسمی نسخ و قلمرو، وارد فهرست آرای جاری نشده است."
+    },
+    {
+      "number": "769",
+      "date": "1397/04/26",
+      "type": "supreme_court_unity_precedent",
+      "reason": "ارتباط با صلاحیت در دعاوی خانوادگی در نتیجه جست‌وجو دیده شده؛ متن کامل و نسبت دقیق با قانون حمایت خانواده هنوز بررسی نشده است."
+    }
+  ]
+}
