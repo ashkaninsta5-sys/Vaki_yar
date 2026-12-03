@@ -272,3 +272,11 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Verify all advisory opinions against official full texts and confirm missing exact dates.
 - [ ] Verify the current implementing regulation and Civil Code article 1082 indexation regulation against official sources.
 - [ ] Add verified unification opinions on insolvency, proof burdens and execution only after confirming their official numbers and texts.
+
+
+## Divorce financial rights — ojrat al-mesl and nahleh — 2026-12-04
+- [x] Add a Persian research dossier on Civil Code art.336 note, Family Protection Act art.29 and the preserved nahleh provision under art.58(8).
+- [x] Record unification opinion 779 and advisory opinions 7/92/275, 7/1400/364 and 7/1400/168 with their distinct legal status.
+- [x] Add structured JSON records and a practical evidence/review checklist.
+- [ ] Attach official gazette/statutory copies and official advisory-opinion records; verify the exact preserved wording of note 6(b) of the 1991 divorce reform law.
+- [ ] Research newer advisory opinions and branch judgments on proof, abandonment of marital home, expert calculation and independent claims; classify branch judgments separately.
