@@ -1,0 +1,111 @@
+{
+  "title": "Judicial divorce, hardship, marriage conditions, delegated divorce and remarriage",
+  "collected_on": "2026-12-04",
+  "status": "research_draft_official_source_verification_pending",
+  "statutes": [
+    {
+      "name": "Civil Code",
+      "articles": [
+        1119,
+        1129,
+        1130,
+        1133
+      ],
+      "topics": [
+        "contractual conditions and delegation to divorce",
+        "failure or inability to pay maintenance",
+        "hardship and distress",
+        "statutory pathways for either spouse to petition for divorce"
+      ]
+    },
+    {
+      "name": "Family Protection Act 2011",
+      "articles": [
+        20,
+        29,
+        56,
+        58
+      ],
+      "topics": [
+        "mandatory registration of permanent marriage",
+        "financial consequences of divorce",
+        "penalty for registrar registering without required permission/order",
+        "preservation of item (b) note 6 of 1991 divorce reform act"
+      ]
+    },
+    {
+      "name": "Family Protection Act 1975",
+      "articles": [
+        16,
+        17
+      ],
+      "topics": [
+        "judicial permission for husband's remarriage and statutory grounds; verify continued force and amendments"
+      ]
+    }
+  ],
+  "hardship_examples": [
+    "six consecutive months or nine nonconsecutive months of unjustified abandonment within one year",
+    "addiction that disrupts family life and refusal or inability to compel treatment",
+    "final imprisonment sentence of five years or more",
+    "persistent abuse or misconduct intolerable in light of wife's circumstances",
+    "serious mental, communicable or other incurable illness disrupting marital life",
+    "other circumstances proven by court to make continuation intolerably difficult"
+  ],
+  "contract_conditions": [
+    "failure or inability to pay maintenance in the prescribed period",
+    "intolerable misconduct or ill-treatment",
+    "serious illness making continuation dangerous",
+    "insanity where annulment is not legally available",
+    "occupation incompatible with family interests and wife's dignity as determined by court",
+    "final imprisonment or equivalent custodial sentence meeting the clause wording",
+    "harmful addiction disrupting family life",
+    "unjustified abandonment for the period stated in the clause",
+    "final conviction and punishment incompatible with family status and dignity under clause wording",
+    "infertility after five years of marriage where condition applies",
+    "missing husband and failure to return within the period stated",
+    "remarriage without wife's consent or failure to observe justice, as determined by court"
+  ],
+  "advisory_opinions": [
+    {
+      "number": "7/98/1168",
+      "date": "1398/09/10",
+      "topic": "distinction between hardship divorce and enforcement of delegated divorce; remarriage; validity of signed marriage conditions",
+      "summary": "Hardship claim is distinct from claim to establish delegated divorce authority. Permission for remarriage does not bar a separate hardship claim based on remarriage. In the specific case of permission based on wife's nushuz, unification opinion 716 prevents the relevant contractual divorce agency condition from arising. Signed conditions in an official marriage deed are binding unless forgery/invalidity is established.",
+      "source": "https://asbahi-lawyer.ir/nazariyeh/نظریه-مشورتی-شماره-۷-۹۸-۱۱۶۸-مورخ-۱۳۹۸-۰۹-۱۰/",
+      "binding": false,
+      "verification": "secondary reproduction; official copy pending"
+    },
+    {
+      "number": "7/99/744",
+      "date": "1399/06/22",
+      "topic": "husband's application for remarriage permission where wife invokes right of retention and dowry installments",
+      "summary": "Family Protection Act 1975 art.16 remains applicable insofar as not repealed or inconsistent with 2011 Act. Nushuz under art.16(3) must be judicially established; wife's refusal under Civil Code art.1085 right of retention is not nushuz and does not by itself support remarriage permission on that ground. Right of retention does not itself eliminate maintenance.",
+      "source": "https://hoghogh.ai/advisory-opinions/a-f05d3168",
+      "binding": false,
+      "verification": "secondary reproduction; official copy pending"
+    }
+  ],
+  "unification_opinions": [
+    {
+      "number": "716",
+      "date": "1389/07/20",
+      "topic": "effect of proven nushuz and judicial permission for remarriage on contractual divorce agency",
+      "summary": "In the specific clause and fact pattern considered, where remarriage permission was granted because of wife's unjustified non-compliance, the contractual divorce agency condition does not arise.",
+      "binding": true,
+      "scope_limit": "Does not immunize every remarriage from hardship claims or other contractual/legal consequences.",
+      "sources": [
+        "https://dadyar.org/library/uniform-opinions/716-1389",
+        "https://hoghogh.ai/case-law/"
+      ],
+      "verification": "secondary reproductions; official gazette copy pending"
+    }
+  ],
+  "pending": [
+    "official text and amendments of Family Protection Act 1975 art.16 and all statutory grounds",
+    "official gazette text of unification opinion 716",
+    "official copies of advisory opinions 7/98/1168 and 7/99/744",
+    "current official marriage-deed printed clauses and exact text of each signed condition",
+    "newer case law on hardship, remarriage, abuse, abandonment, irrevocable delegation and right of substitution"
+  ]
+}
