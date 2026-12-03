@@ -48,7 +48,8 @@ This is an initial delivery plan. Items are not complete until implemented, test
 5. Administrative Justice Court legislation and amendments.
 6. Islamic Penal Code and related human-rights/cybercrime provisions.
 7. UN Charter and other relevant international instruments.
-8. Labour law, arbitration laws, and selected binding judicial precedents.
+8. Labour law (قانون کار ۱۳۶۹): پرونده پژوهشی مستقل و دامنه ملحقات ایجاد شد؛ ورود متن کامل ۲۰۳ ماده و ۱۲۱ تبصره، تطبیق اصلاحات، گردآوری آیین‌نامه‌ها و آرای مرتبط همچنان در انتظار انجام و راستی‌آزمایی است. See [Labour Law research dossier](legal-content/labor-law-research-fa.md).
+9. Arbitration laws and selected binding judicial precedents.
 
 ## Release gates
 - No legal text is published without source metadata and a verification state.
