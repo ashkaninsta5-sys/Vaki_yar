@@ -340,3 +340,15 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Avoid adding unverified precedent/advisory-opinion identifiers; mark topic-specific case-law research as pending.
 - [ ] Compare Civil Code Articles 1102–1119 against official Gazette images and current official consolidated text, including amendments to Articles 1107 and 1110.
 - [ ] Retrieve and verify official full texts of advisory opinions and relevant precedents on Articles 1108, 1115, 1117, 1118 and 1119.
+
+
+## Parentage, paternity denial, farash presumption and DNA — 2026-12-04
+- [x] Add Persian dossier for Civil Code Articles 1158–1167 on legal parentage, farash presumption, denial of paternity, two-month period, shubha intercourse and child born of zina.
+- [x] Cross-reference Civil Code Articles 1273–1281 on acknowledgment and Civil Registration Act Articles 16–17.
+- [x] Record advisory opinions 1/94/7 (case 2232-59-93) and 7/98/708 as non-binding, with source links and scope cautions.
+- [x] Record Unity Precedent 617 (1376/04/03) narrowly on inheritance consequences under Civil Code Article 884; official full-text collation remains pending.
+- [x] Explain DNA evidence alongside farash, acknowledgment, statutory admissibility periods and official civil-status records; keep branch judgments separate from binding precedent.
+- [x] Add structured JSON dataset and case-evidence checklist.
+- [ ] Verify Civil Code Articles 1158–1167 and 1273–1281 against Official Gazette images and current official consolidated text.
+- [ ] Retrieve issuing-authority originals of the advisory opinions and official full text of Unity Precedent 617.
+- [ ] Review latest Civil Registration Act amendments and collect full-text branch judgments on DNA, farash and civil-status correction.
