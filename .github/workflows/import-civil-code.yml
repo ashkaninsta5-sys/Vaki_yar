@@ -27,7 +27,7 @@ jobs:
         run: python scripts/import_civil_code.py
       - name: Commit imported records
         run: |
-          if git diff --quiet -- docs/legal-content/iran-civil-code-articles.json; then
+          if [ -z "$(git status --porcelain -- docs/legal-content/iran-civil-code-articles.json)" ]; then
             echo "No source changes."
             exit 0
           fi
