@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "وکیل‌یار",
+    "slug": "vaki-yar",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.vakiyar.mobile"
+    },
+    "android": {
+      "package": "com.vakiyar.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#101B2D"
+      }
+    }
+  }
+}
