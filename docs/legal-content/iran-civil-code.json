@@ -4,7 +4,7 @@
   "jurisdiction": "IR",
   "document_type": "law",
   "record_status": "content_imported_pending_legal_review",
-  "content_status": "1339_article_records_imported",
+  "content_status": "full_text_imported_1339_records_pending_primary_source_verification",
   "source_verification": "pending_primary_source_review",
   "adoption_history": [
     {
@@ -26,7 +26,6 @@
       "status": "historical_stage_requires_primary_source_check"
     }
   ],
-  "article_records": [],
   "required_fields_per_article": [
     "article_number",
     "verbatim_text",
@@ -91,6 +90,7 @@
     "empty_text_records": 0,
     "numbering_gaps_in_regular_sequence": [],
     "source_updated_label": "۱۴۰۵/۰۷/۰۳ (تاریخ اعلامی بازنشرگر، نه تأیید تاریخ آخرین اصلاح رسمی)",
-    "verification_note": "تمام 1339 رکورد در وضعیت unverified وارد شده‌اند. این شمارش، وضعیت جاری/منسوخ هر ماده را تعیین نمی‌کند."
+    "verification_note": "تمام 1339 رکورد در وضعیت unverified وارد شده‌اند. این شمارش، وضعیت جاری/منسوخ هر ماده را تعیین نمی‌کند.",
+    "amendment_texts": "Consolidated page includes amendment labels in the extracted text where supplied; per-article amendment chronology and legal status require separate official validation."
   }
 }
