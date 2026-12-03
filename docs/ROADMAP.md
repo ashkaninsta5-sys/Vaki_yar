@@ -200,3 +200,15 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Verify the 1403/12/15 directive against an official signed/publication copy.
 - [ ] Locate the latest annual tariff approved under Article 41 and the current executive guide / internship bylaw.
 - [ ] Review related Administrative Justice Court rulings and any post-1403/12/15 amendments.
+
+
+## Financial Judgments Enforcement Law and regulation (2026-12-04)
+- [x] Create a dedicated research dossier for the 29-article Financial Judgments Enforcement Law (approved 1393/07/15; Expediency Council approval 1394/02/23; Official Gazette publication 1394/04/21).
+- [x] Map all 29 statutory articles and the 28-article, 6-note executive regulation approved 1399/06/18.
+- [x] Analyze insolvency, burden of proof, 30-day period, installment plans and adjustment, asset discovery, exemptions, transfers to evade debt, exit ban, and the relation to Family Protection Law Article 22.
+- [x] Record the need to distinguish the text of Article 22 of the Financial Judgments Enforcement Law from Article 22 of the Family Protection Law.
+- [ ] Import the complete statute and all 13 notes into structured JSON and validate article/note counts.
+- [ ] Import the complete executive regulation (28 articles, 6 notes) into structured JSON.
+- [ ] Compare all statutory and regulatory text against Official Gazette images and the current Qavanin consolidation; resolve OCR defects in the Gazette PDF.
+- [ ] Review current binding precedent and official interpretive opinions on insolvency, Article 21, Article 24 exemptions, installment adjustment, and exit bans.
+- [ ] Recheck the legislative status of any proposed amendment to the 110-coin framework against official parliamentary, Guardian Council, Expediency Council, and Official Gazette records.
