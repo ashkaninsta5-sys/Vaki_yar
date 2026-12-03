@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="پرونده پژوهشی قانون مدنی ایران در وکیل‌یار">
+<title>قانون مدنی | وکیل‌یار</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#111d30;--line:#293b55;--text:#edf3fb;--muted:#a4b2c5;--gold:#e2c58e;--green:#91d3ad}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.9 Vazirmatn,Tahoma,sans-serif}.wrap{max-width:1050px;margin:auto;padding:22px}.top{display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:12px 0 20px}.top a{color:var(--gold);text-decoration:none}.tag{font-size:12px;color:var(--gold);border:1px solid #8b754c;padding:2px 10px;border-radius:30px}.hero{padding:30px 0 22px}.hero h1{font-size:clamp(26px,5vw,42px);margin:5px 0;color:var(--gold)}.hero p,.muted{color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}.stat,.panel,.article{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:15px}.stat b{display:block;font-size:22px;color:var(--gold)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel h2{font-size:18px;margin:0 0 10px}label{display:block;font-size:12px;margin:9px 0 4px;color:var(--muted)}input,select,textarea{width:100%;border:1px solid #344862;background:#091525;color:var(--text);padding:10px;border-radius:9px;font:inherit;font-size:13px}textarea{min-height:140px;resize:vertical}.btn{border:0;border-radius:9px;padding:10px 15px;background:var(--gold);color:#1b1a17;font-weight:700;font:inherit;cursor:pointer;margin-top:12px}.btn.secondary{background:#263851;color:var(--text)}.full{width:100%}.articles{display:grid;gap:10px;margin-top:12px}.article h3{margin:0;color:var(--gold);font-size:16px}.article p{white-space:pre-wrap;overflow-wrap:anywhere}.meta{font-size:11px;color:var(--muted)}.status{font-size:11px;color:var(--green)}.warn{padding:13px;border-right:3px solid var(--gold);background:#e2c58e12;border-radius:8px;color:var(--muted);font-size:12px;margin:15px 0}.actions{display:flex;gap:8px;flex-wrap:wrap}.actions a{color:var(--gold)}@media(max-width:700px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.wrap{padding:15px}}
+</style>
+</head>
+<body><main class="wrap">
+<div class="top"><a href="index.html">← بازگشت به کتابخانه وکیل‌یار</a><span class="tag">پرونده اختصاصی · در حال تکمیل</span></div>
+<header class="hero"><div class="muted">کتابخانه قوانین ایران / حقوق مدنی</div><h1>قانون مدنی ایران</h1><p>پرونده مستقل برای گردآوری متن مواد، نسخه‌های تاریخی، اصلاحات و شرح مستند. متن رسمی تا زمان تطبیق منبع در وضعیت تأییدنشده باقی می‌ماند.</p></header>
+<div class="warn"><b>یادداشت منبع‌شناختی:</b> قانون مدنی طی چند مرحله تاریخی تصویب شده است. این پرونده عمداً تعداد نهایی مواد و تاریخ واحد تصویب را قطعی اعلام نمی‌کند. هر ماده باید به نسخه و منبع مشخص متصل شود. داده‌های این صفحه فعلاً فقط در حافظه همین مرورگر ذخیره می‌شوند.</div>
+<section class="stats"><div class="stat"><b id="total">۰</b><span class="muted">مدخل ثبت‌شده</span></div><div class="stat"><b id="verified">۰</b><span class="muted">تأییدشده</span></div><div class="stat"><b id="review">۰</b><span class="muted">نیازمند بررسی</span></div></section>
+<section class="grid">
+<div class="panel"><h2>ثبت یا تکمیل یک ماده</h2><form id="articleForm">
+<label for="num">شماره ماده / عنوان بخش *</label><input id="num" required placeholder="مثلاً ماده ۱">
+<label for="book">جلد، کتاب، باب یا فصل</label><input id="book" placeholder="مثلاً جلد اول، در اموال">
+<label for="text">متن قانون (عین منبع) *</label><textarea id="text" required placeholder="متن را عیناً از منبع قابل استناد وارد کنید."></textarea>
+<label for="version">نسخه یا مرحله تقنینی</label><select id="version"><option>نسخه اولیه / نیازمند تعیین مرحله</option><option>مرحله ۱۳۰۷</option><option>مرحله ۱۳۱۳</option><option>مرحله ۱۳۱۴</option><option>متن تنقیح‌شده با اصلاحات بعدی</option></select>
+<label for="state">وضعیت حقوقی این متن</label><select id="state"><option value="unverified">تأییدنشده</option><option value="current">جاری (پس از بررسی)</option><option value="amended">اصلاح‌شده</option><option value="historical">تاریخی</option><option value="repealed">منسوخ / حذف‌شده</option></select>
+<label for="source">نشانی دقیق منبع *</label><input id="source" type="url" required placeholder="https://...">
+<label for="note">یادداشت بررسی / اصلاحیه مرتبط</label><textarea id="note" placeholder="تاریخ اصلاح، قانون اصلاحی، نکته تطبیق یا توضیح پژوهشی"></textarea>
+<button class="btn full" type="submit">ذخیره مدخل</button></form></div>
+<div class="panel"><h2>جست‌وجو و مدیریت مواد</h2><label for="q">جست‌وجو در شماره، متن، منبع و یادداشت</label><input id="q" type="search" placeholder="عبارت یا شماره ماده">
+<label for="filter">فیلتر وضعیت</label><select id="filter"><option value="all">همه وضعیت‌ها</option><option value="unverified">تأییدنشده</option><option value="current">جاری</option><option value="amended">اصلاح‌شده</option><option value="historical">تاریخی</option><option value="repealed">منسوخ / حذف‌شده</option></select>
+<div class="actions"><button class="btn secondary" id="export" type="button">خروجی پشتیبان JSON</button><button class="btn secondary" id="import" type="button">بازیابی JSON</button><input id="file" type="file" accept="application/json" hidden></div>
+<div class="warn">ثبت یک ماده در این صفحه به معنی تأیید اعتبار آن نیست. فقط پس از تطبیق با روزنامه رسمی یا مرجع رسمی قابل اتکا، وضعیت آن را تغییر دهید.</div>
+<div id="list" class="articles"><p class="muted">هنوز مدخلی ثبت نشده است. این صفحه متن قانون را جعل یا خودکار تکمیل نمی‌کند.</p></div></div>
+</section></main>
+<script>
+(()=>{"use strict";
+const KEY="vakeelyar.civil-code.articles.v1", $=id=>document.getElementById(id);
+let rows=[];try{const x=JSON.parse(localStorage.getItem(KEY)||"[]");if(Array.isArray(x))rows=x.filter(valid)}catch{}
+function valid(x){return x&&typeof x==="object"&&typeof x.number==="string"&&typeof x.text==="string"&&typeof x.source==="string"&&["unverified","current","amended","historical","repealed"].includes(x.state)}
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const labels={unverified:"تأییدنشده",current:"جاری",amended:"اصلاح‌شده",historical:"تاریخی",repealed:"منسوخ / حذف‌شده"};
+function save(){try{localStorage.setItem(KEY,JSON.stringify(rows));return true}catch{alert("فضای ذخیره‌سازی مرورگر کافی نیست.");return false}}
+function render(){const q=$("q").value.trim().toLocaleLowerCase("fa"),f=$("filter").value;const filtered=rows.filter(x=>(f==="all"||x.state===f)&&[x.number,x.book,x.text,x.version,x.source,x.note,labels[x.state]].join(" ").toLocaleLowerCase("fa").includes(q));$("total").textContent=rows.length.toLocaleString("fa-IR");$("verified").textContent=rows.filter(x=>x.state==="current").length.toLocaleString("fa-IR");$("review").textContent=rows.filter(x=>x.state==="unverified").length.toLocaleString("fa-IR");$("list").innerHTML=filtered.length?filtered.map(x=>'<article class="article"><div class="actions"><h3>'+esc(x.number)+'</h3><span class="status">'+esc(labels[x.state])+'</span></div><div class="meta">'+esc(x.book||"بدون دسته‌بندی")+' · '+esc(x.version)+'</div><p>'+esc(x.text)+'</p>'+(x.note?'<p class="meta">یادداشت: '+esc(x.note)+'</p>':"")+'<div class="actions"><a href="'+esc(x.source)+'" target="_blank" rel="noopener noreferrer">منبع ↗</a><button class="btn secondary" data-del="'+esc(x.id)+'" type="button">حذف</button></div></article>').join(""):'<p class="muted">موردی پیدا نشد.</p>'}
+$("articleForm").addEventListener("submit",e=>{e.preventDefault();const source=$("source").value.trim();if(!/^https?:\/\//i.test(source)){alert("نشانی منبع معتبر وارد کنید.");return}rows.push({id:(crypto.randomUUID?crypto.randomUUID():String(Date.now())),number:$("num").value.trim(),book:$("book").value.trim(),text:$("text").value.trim(),version:$("version").value,state:$("state").value,source,note:$("note").value.trim(),createdAt:new Date().toISOString()});if(save()){e.target.reset();render()}});
+$("list").addEventListener("click",e=>{const b=e.target.closest("[data-del]");if(!b)return;if(!confirm("این مدخل حذف شود؟"))return;rows=rows.filter(x=>x.id!==b.dataset.del);if(save())render()});
+$("q").addEventListener("input",render);$("filter").addEventListener("change",render);
+$("export").addEventListener("click",()=>{const blob=new Blob([JSON.stringify({format:"vakeelyar-civil-code",version:1,articles:rows},null,2)],{type:"application/json"});const a=document.createElement("a"),u=URL.createObjectURL(blob);a.href=u;a.download="vakeelyar-civil-code-backup.json";a.click();URL.revokeObjectURL(u)});
+$("import").addEventListener("click",()=>$("file").click());$("file").addEventListener("change",async e=>{const file=e.target.files?.[0];if(!file)return;try{if(file.size>5*1024*1024)throw Error("حداکثر حجم فایل ۵ مگابایت است.");const x=JSON.parse(await file.text());if(x.format!=="vakeelyar-civil-code"||x.version!==1||!Array.isArray(x.articles)||!x.articles.every(valid))throw Error("فایل پشتیبان معتبر نیست.");if(!confirm("مدخل‌های فایل با مدخل‌های فعلی ادغام شوند؟"))return;const m=new Map(rows.map(a=>[a.id,a]));x.articles.forEach(a=>m.set(a.id,a));rows=[...m.values()];if(save())render()}catch(err){alert(err.message||"خطا در بازیابی")}finally{e.target.value=""}});
+render();
+})();
+</script></body></html>
