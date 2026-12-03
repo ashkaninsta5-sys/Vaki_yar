@@ -66,3 +66,12 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Verify every article and amendment against the Official Gazette / authoritative national legal database.
 - [ ] Determine current, amended, historical, or repealed status per provision only after primary-source review.
 - [ ] Confirm GitHub Pages deployment and perform a real browser test.
+
+
+## Family Protection Law and divorce rights
+- [x] Create dedicated research dossier for the Family Protection Law (1391) and 58-article structure.
+- [x] Create a dedicated divorce and financial rights research file covering mahr, maintenance, ajrat al-mithl, nahleh, asset-sharing clauses, dowry trousseau, child support and enforcement.
+- [x] Add source and amendment audit, including the current legislative status of the proposed 14-coin amendment (not treated as enacted law unless official enactment is verified).
+- [ ] Ingest and verify the full official text of all 58 articles and amendments against the Official Gazette.
+- [ ] Ingest the Family Protection Law executive regulation, Financial Judgments Enforcement Act 1394 and executive regulation, and divorce/consultation/arbitration rules.
+- [ ] Build article-by-article analysis and case-law index for divorce and financial rights.
