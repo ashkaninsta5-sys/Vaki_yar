@@ -139,3 +139,12 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Complete full current text of amended Articles 32, 33 and 34 (amendment date label: 1402/07/08); do not infer missing text.
 - [x] Add separate dossier for Articles 16-46.
 - [ ] Continue with Articles 47-69 after closing the missing 32-34 text, and then perform Official Gazette image verification for all articles.
+
+
+## Family regulation executive regulation: transcription completed
+- [x] Enter amended full text of Articles 32-34 (amendment 1402/07/08).
+- [x] Enter Articles 47-69 into structured JSON.
+- [x] Add analytical dossier for Articles 47-69.
+- [x] Update source audit and article 16-46 dossier.
+- [ ] Reconcile Article 29 with the original promulgation / Official Gazette because it is not visible in the current Qavanin printed sequence.
+- [ ] Compare all 69 articles against Official Gazette page images and verify notes/amendments.
