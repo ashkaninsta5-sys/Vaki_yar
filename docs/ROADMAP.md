@@ -131,3 +131,11 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Preserve historical text of Articles 14 and 15 with repealed status from 1400/06/07.
 - [ ] Continue transcription with Articles 16-29, then 30-46, 47-56 and 57-69.
 - [ ] Verify each article against Official Gazette images; current transcription is not yet officially image-verified.
+
+
+## Family Regulation transcription progress update
+- [x] Transcribe Articles 16-31 into the structured JSON.
+- [x] Transcribe Articles 35-46 into the structured JSON.
+- [ ] Complete full current text of amended Articles 32, 33 and 34 (amendment date label: 1402/07/08); do not infer missing text.
+- [x] Add separate dossier for Articles 16-46.
+- [ ] Continue with Articles 47-69 after closing the missing 32-34 text, and then perform Official Gazette image verification for all articles.
