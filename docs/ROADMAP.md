@@ -244,3 +244,13 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Add a Persian research dossier explaining holdings, practical implications, hierarchy of authority, and verification cautions.
 - [ ] Continue topic-by-topic retrieval for all 28 articles of the 1399 regulation, especially exemptions from execution, security, leave, and seizure issues.
 - [ ] Verify each precedent and advisory opinion against the official publication or issuing authority and add official identifiers/URLs; secondary-source transcription is not final verification.
+
+
+## Family law precedents and advisory opinions — custody and visitation (2026-12-04)
+- [x] Add a dedicated Persian dossier and structured JSON register for custody, visitation, interim visitation orders, child's maintenance, and local venue.
+- [x] Register advisory opinions 7/1404/464, 7/97/3366, 7/97/1068, 7/1402/435, 7/97/2827, and 7/92/1811 with legal links and practical notes.
+- [x] Add Supreme Court General Board Unity Precedent No. 30 dated 1364/10/03 as a historical cross-reference on legal adulthood and custody; exact official text collation remains pending.
+- [x] Explicitly distinguish enforcement of custody orders under Article 40 from obstruction of visitation and the separate routes under Articles 41 and 54.
+- [ ] Retrieve issuing-authority originals for all advisory opinions and verify number, date, case number, question, and answer.
+- [ ] Retrieve and collate the official full text of Unity Precedent No. 30.
+- [ ] Review subsequent legislation and later judicial decisions affecting legal adulthood, custody, visitation, and child maintenance.
