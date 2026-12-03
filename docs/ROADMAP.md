@@ -75,3 +75,10 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Ingest and verify the full official text of all 58 articles and amendments against the Official Gazette.
 - [ ] Ingest the Family Protection Law executive regulation, Financial Judgments Enforcement Act 1394 and executive regulation, and divorce/consultation/arbitration rules.
 - [ ] Build article-by-article analysis and case-law index for divorce and financial rights.
+
+
+## Family Protection Law article-level progress (2026-12-04)
+- [x] Add article-by-article analysis for Family Protection Law Articles 1–23: [family-law-articles-001-023-fa.md](legal-content/family-law-articles-001-023-fa.md).
+- [ ] Verify the exact text and amendment history of Articles 1–23 against official Gazette images and Qavanin.
+- [ ] Add article-by-article analysis for Articles 24–39, especially divorce pathways, arbitration, Article 29 financial rights, and Articles 32–36 deadlines.
+- [ ] Add the executive regulation and linked procedural rules as separate versioned sources.
