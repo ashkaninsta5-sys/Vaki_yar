@@ -148,3 +148,12 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Update source audit and article 16-46 dossier.
 - [ ] Reconcile Article 29 with the original promulgation / Official Gazette because it is not visible in the current Qavanin printed sequence.
 - [ ] Compare all 69 articles against Official Gazette page images and verify notes/amendments.
+
+
+## Official-source audit progress
+- [x] Retrieve the original Official Gazette reproduction and visually confirm the date 1393/11/27 from page 1 image.
+- [x] Cross-check the 1402/07/08 amendment against the consolidated print for Articles 10, 32, 33, 34, 36 and 47.
+- [x] Supplement Article 21 with the storage-cost sentence, Article 27 with recovery of undue duplicate pension and its disability note, and Article 29 with its explanatory paragraph.
+- [ ] Resolve Article 25's conflicting reference date for the Civil Service Employment Act against the original act itself.
+- [ ] Inspect the original Gazette image at high resolution to conclusively verify the number range in Article 29 (the consolidated text and independent sources read 49-56).
+- [ ] Complete article-by-article image verification for all 69 provisions and set verifiedAgainstOfficialGazette=true only where image comparison is actually complete.
