@@ -162,3 +162,9 @@ This is an initial delivery plan. Items are not complete until implemented, test
 ## Resolved cross-reference
 - [x] Resolve Article 25's Civil Service Employment Act date: 1345/03/31, corroborated by the Act text and Official Gazette issue metadata (No. 6226, 1345/04/18).
 - [x] Add an explanatory cross-reference to Civil Service Employment Act Articles 86 and 87 in the Articles 16-46 dossier.
+
+
+## Official Gazette image verification checkpoint
+- [x] Visually compare Articles 21, 25, 27 and 29 (including Article 29 note) with Official Gazette Special Issue 755 dated 1393/11/30, pages 2-3.
+- [x] Confirm Article 25's Civil Service Employment Act date as 1345/03/31.
+- [ ] Continue page-image comparison for remaining articles; do not mark any other article verified until its actual Gazette image has been checked.
