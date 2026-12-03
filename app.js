@@ -12,6 +12,9 @@ function isDocument(d){
   ["verified","historical","unverified"].includes(d.status)&&
   (d.source==null||typeof d.source==="string")&&
   (d.article==null||typeof d.article==="string")&&
+  (d.officialNumber==null||typeof d.officialNumber==="string")&&
+  (d.adoptedAt==null||typeof d.adoptedAt==="string")&&
+  (d.effectiveFrom==null||typeof d.effectiveFrom==="string")&&
   Number.isFinite(Number(d.createdAt));
 }
 function save(){
@@ -21,7 +24,7 @@ function save(){
 function render(){
  const q=search.value.trim().toLocaleLowerCase("fa");
  const selectedStatus=statusFilter?statusFilter.value:"all";
- const rows=docs.filter(d=>(selectedStatus==="all"||d.status===selectedStatus)&&[d.title,d.article,d.source,d.text,labels[d.status]].join(" ").toLocaleLowerCase("fa").includes(q)).sort((a,b)=>Number(b.createdAt)-Number(a.createdAt));
+ const rows=docs.filter(d=>(selectedStatus==="all"||d.status===selectedStatus)&&[d.title,d.article,d.officialNumber,d.adoptedAt,d.effectiveFrom,d.source,d.text,labels[d.status]].join(" ").toLocaleLowerCase("fa").includes(q)).sort((a,b)=>Number(b.createdAt)-Number(a.createdAt));
  count.textContent=new Intl.NumberFormat("fa-IR").format(docs.length)+" سند";
  list.replaceChildren();
  if(!rows.length){
@@ -32,6 +35,7 @@ function render(){
  rows.forEach(d=>{
   const card=document.createElement("article");card.className="doc-card";
   const src=d.source&&/^https?:\/\//i.test(d.source)?d.source:"";
+  const legalMeta=[d.officialNumber?"شماره رسمی: "+esc(d.officialNumber):"",d.adoptedAt?"تصویب: "+esc(d.adoptedAt):"",d.effectiveFrom?"لازم‌الاجرا از: "+esc(d.effectiveFrom):""].filter(Boolean).join(" · ");
   card.innerHTML='<div class="doc-top"><div><h3>'+esc(d.title)+'</h3><div class="doc-meta">'+(d.article?"بخش: "+esc(d.article)+" · ":"")+"ثبت: "+new Intl.DateTimeFormat("fa-IR").format(new Date(Number(d.createdAt)))+'</div></div><span class="status '+esc(d.status)+'">'+(labels[d.status]||labels.unverified)+'</span></div><p>'+esc(d.text)+'</p><div class="doc-actions">'+(src?'<a class="text-button" href="'+esc(src)+'" target="_blank" rel="noopener noreferrer">مشاهده منبع ↗</a>':"")+'<button class="text-button" type="button" data-delete="'+esc(d.id)+'">حذف سند</button></div>';
   list.append(card);
  });
