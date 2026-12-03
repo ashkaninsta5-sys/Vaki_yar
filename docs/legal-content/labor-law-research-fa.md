@@ -98,3 +98,6 @@
 
 ## بسته‌های استخراج متن پایه
 استخراج مقدماتی متن پایه تا ماده ۳۳ در چهار بسته مجزا نگهداری می‌شود: [مواد ۱ تا ۶](labor-law-base-extraction-articles-001-006-fa.md)، [مواد ۷ تا ۱۳](labor-law-base-extraction-articles-007-013-fa.md)، [مواد ۱۴ تا ۲۰](labor-law-base-extraction-articles-014-020-fa.md) و [مواد ۲۱ تا ۳۳](labor-law-base-extraction-articles-021-033-fa.md). این بسته‌ها هنوز پیش‌نویس استخراج از PDF هستند، نه متن تأییدشده یا تنقیحی روزآمد. وضعیت دقیق هر بسته و هشدارهای OCR در [گزارش ممیزی منابع](labor-law-source-audit-fa.md) ثبت شده است.
+
+## پوشش استخراج متن پایه تا ماده ۱۰۷
+استخراج مقدماتی متن پایه تا ماده ۱۰۷ در هفت بسته ثبت شده است: مواد ۱ تا ۶، ۷ تا ۱۳، ۱۴ تا ۲۰، ۲۱ تا ۳۳، [۳۴ تا ۵۰](labor-law-base-extraction-articles-034-050-fa.md)، [۵۱ تا ۷۸](labor-law-base-extraction-articles-051-078-fa.md) و [۷۹ تا ۱۰۷](labor-law-base-extraction-articles-079-107-fa.md). همه بسته‌ها پیش‌نویس استخراج از لایه متنی PDF هستند و هنوز با تصویر صفحات و روزنامه رسمی مقابله نشده‌اند. وضعیت و هشدارهای هر بسته در [گزارش ممیزی منابع](labor-law-source-audit-fa.md) ثبت شده است.
