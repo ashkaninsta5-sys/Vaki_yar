@@ -1,0 +1,149 @@
+{
+  "dossier_id": "parentage-paternity-denial-farash-dna-registration",
+  "title_fa": "نسب، اثبات نسب، نفی ولد، اماره فراش و آزمایش ژنتیک",
+  "prepared_date": "2026-12-04",
+  "language": "fa",
+  "status": "research_dossier_secondary_collation_official_verification_pending",
+  "civil_code_articles": [
+    1158,
+    1159,
+    1160,
+    1161,
+    1162,
+    1163,
+    1164,
+    1165,
+    1166,
+    1167,
+    1273,
+    1274,
+    1275,
+    1276,
+    1277,
+    1278,
+    1279,
+    1280,
+    1281
+  ],
+  "related_laws": [
+    {
+      "name_fa": "قانون ثبت احوال",
+      "articles": [
+        16,
+        17
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "farash_presumption",
+      "articles": [
+        1158,
+        1159,
+        1160
+      ],
+      "summary_fa": "اماره فراش، نسب پس از انحلال نکاح و تعارض دو زوج"
+    },
+    {
+      "id": "denial_of_paternity",
+      "articles": [
+        1161,
+        1162,
+        1163
+      ],
+      "summary_fa": "اثر اقرار، مهلت دوماهه و کشف خدعه"
+    },
+    {
+      "id": "shubha_and_void_marriage",
+      "articles": [
+        1164,
+        1165,
+        1166,
+        1167
+      ],
+      "summary_fa": "نزدیکی به شبهه، نکاح باطل و طفل متولد از زنا"
+    },
+    {
+      "id": "acknowledgment",
+      "articles": [
+        1273,
+        1274,
+        1275,
+        1276,
+        1277,
+        1278,
+        1279,
+        1280,
+        1281
+      ],
+      "summary_fa": "شرایط و آثار اقرار به نسب و قواعد عمومی اقرار"
+    },
+    {
+      "id": "registration",
+      "statute": "Civil Registration Act",
+      "articles": [
+        16,
+        17
+      ],
+      "summary_fa": "اعلام ولادت، تنظیم و اصلاح اسناد سجلی"
+    },
+    {
+      "id": "dna",
+      "summary_fa": "ارزش کارشناسی آزمایش ژنتیک در کنار اماره فراش، اقرار، مهلت و اسناد رسمی"
+    }
+  ],
+  "advisory_opinions": [
+    {
+      "number": "1/94/7",
+      "date": "1394/01/08",
+      "case_number": "2232-59-93",
+      "articles": [
+        1158,
+        1161,
+        1162
+      ],
+      "holding_fa": "در فرض تولد در زمان زوجیت، اخذ شناسنامه و اقرار صریح یا ضمنی پدر، دعوای نفی ولد با لحاظ مواد 1161 و 1162 قابل استماع نیست، حتی اگر آزمایش DNA بعدی خلاف آن باشد.",
+      "status": "non_binding_advisory_opinion",
+      "source_url": "https://www.ekhtebar.ir/نظریه-مشورتی-اداره-حقوقی-قوه-قضائیه-5/"
+    },
+    {
+      "number": "7/98/708",
+      "articles": [
+        1158,
+        1162
+      ],
+      "holding_fa": "در خصوص اثر آزمایش DNA در دعوای نفی ولد مقرره صریحی گزارش نشده و نظریه به منابع معتبر ارجاع می‌دهد.",
+      "status": "non_binding_advisory_opinion",
+      "source_url": "https://www.hoshyarvakil.ir/opinion/7-98-708/"
+    }
+  ],
+  "unity_precedents": [
+    {
+      "number": 617,
+      "date": "1376/04/03",
+      "subject_fa": "آثار ارثی طفل ناشی از زنا و تفسیر ماده 884 قانون مدنی",
+      "scope_caution_fa": "نباید به نفی همه حقوق مدنی، حمایتی یا سجلی طفل تعمیم داده شود.",
+      "status": "binding_unity_precedent",
+      "official_full_text_verification": "pending"
+    }
+  ],
+  "branch_judgments_status": "Reported conflicting branch judgments on DNA and farash are research leads only; no unverified branch ruling is promoted to binding precedent.",
+  "sources": [
+    "https://fa.wikisource.org/wiki/قانون_مدنی_۱۳۱۳/جلد_۲_-_کتاب_۸_-_در_اولاد",
+    "https://adlio.ir/law/قانون-مدنی-مصوب-1307-02-18/",
+    "https://lawlex.ir/laws/sabt-ahval",
+    "https://www.ekhtebar.ir/نظریه-مشورتی-اداره-حقوقی-قوه-قضائیه-5/"
+  ],
+  "verification": {
+    "secondary_text_collation": true,
+    "official_gazette_image_verified": false,
+    "official_consolidated_text_verified": false,
+    "last_reviewed": "2026-12-04"
+  },
+  "cautions_fa": [
+    "نظریات مشورتی الزام‌آور نیستند.",
+    "آرای شعب را نباید رأی وحدت رویه معرفی کرد.",
+    "DNA به‌تنهایی و بدون بررسی قابلیت استماع دعوا، اقرار، اماره فراش و سند رسمی نتیجه قطعی حقوقی ایجاد نمی‌کند.",
+    "مصلحت و حقوق طفل باید مستقل از اختلاف والدین بررسی شود."
+  ]
+}
