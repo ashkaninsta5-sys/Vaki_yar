@@ -182,3 +182,11 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Textually cross-check Article 10 against amendment no. 9000/42125/100 dated 1402/07/08.
 - [ ] Obtain and compare the original Official Gazette image of the 1402/07/08 amendment before marking Article 10 as Official-Gazette verified.
 - [ ] Continue image verification for Articles 47-69 against the applicable consolidated text and amendment instruments.
+
+
+## Verification methodology correction and final articles checkpoint
+- [x] Compare Articles 48-69 with pages 6-7 of the official consolidated Qavanin print.
+- [x] Compare amended Article 47 with the 1402/07/08 amendment instrument and consolidated print.
+- [x] Correct verification semantics: consolidated-print comparison is tracked separately from original Official Gazette image verification. Articles 30-46 are no longer counted as original Gazette-verified.
+- [ ] Compare Articles 30-69 against original Official Gazette publication images and any later amendment publications before marking them Official-Gazette verified.
+- [ ] Locate original Official Gazette publication image of the 1402/07/08 amendment for Articles 10, 32, 33, 34, 36 and 47.
