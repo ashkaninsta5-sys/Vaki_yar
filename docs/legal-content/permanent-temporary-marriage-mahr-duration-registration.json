@@ -1,0 +1,128 @@
+{
+  "title": "Permanent and temporary marriage, mahr, duration, waiver of duration and registration",
+  "collected_on": "2026-12-04",
+  "status": "research_draft_official_source_verification_pending",
+  "statutes": [
+    {
+      "name": "Civil Code",
+      "articles": [
+        1075,
+        1076,
+        1077
+      ],
+      "topics": [
+        "definition and duration of temporary marriage"
+      ]
+    },
+    {
+      "name": "Civil Code",
+      "articles": [
+        1078,
+        1079,
+        1080,
+        1081,
+        1082
+      ],
+      "topics": [
+        "validity, certainty, amount and ownership of mahr; adjustment of cash mahr"
+      ]
+    },
+    {
+      "name": "Civil Code",
+      "articles": [
+        1087,
+        1088,
+        1095,
+        1096,
+        1097,
+        1098,
+        1099
+      ],
+      "topics": [
+        "different mahr rules in permanent and temporary marriage; consequences of expiry, waiver and invalidity"
+      ]
+    },
+    {
+      "name": "Civil Code",
+      "articles": [
+        940,
+        1113,
+        1152,
+        1153,
+        1154,
+        1155
+      ],
+      "topics": [
+        "inheritance, maintenance and waiting period"
+      ]
+    },
+    {
+      "name": "Family Protection Act 2013",
+      "articles": [
+        20,
+        21,
+        49
+      ],
+      "topics": [
+        "mandatory registration of permanent marriage and limited mandatory registration cases for temporary marriage; penalty"
+      ]
+    },
+    {
+      "name": "Civil Registration Act 1976 as amended",
+      "articles": [
+        32,
+        33,
+        34
+      ],
+      "topics": [
+        "late registration and recording of marriage dissolution events; privacy"
+      ]
+    }
+  ],
+  "advisory_opinions": [
+    {
+      "number": "7/1401/501",
+      "date": "1401/06/02",
+      "topic": "inheritance condition in temporary marriage and mandatory registration",
+      "summary": "A contractual condition that temporary spouses inherit from one another is invalid because inheritance rules are mandatory. Article 21(3) of the Family Protection Act is read as addressing a condition specifically requiring registration, not every possible contractual condition.",
+      "binding": false,
+      "source": "https://asbahi-lawyer.ir/nazariyeh/نظریه-مشورتی-شماره-۷-۱۴۰۱-۵۰۱-مورخ-۱۴۰۱/",
+      "verification": "secondary reproduction; official copy pending"
+    }
+  ],
+  "decisions": [
+    {
+      "number": "1708",
+      "date": "1399/11/14",
+      "body": "General Board of Administrative Justice Court",
+      "topic": "invalidating administrative circulars prohibiting registration of temporary marriages outside mandatory cases",
+      "summary": "Registration of temporary marriage is mandatory in the three cases in Family Protection Act art.21; outside those cases it is not mandatory, but voluntary registration is not prohibited.",
+      "binding": true,
+      "source": "https://hoghogh.ai/case-law/ابطال-نامه-های-شماره-۶۶۱۹۳-۹۷-۱۳۹۷-۰۴-۱۰-۱۱۳۲۴۵-۹۷-۱۳۹۷-۰۶-۱۱-و-۸۱۷۰۰-۹۷-۱۷۰۸-۱۳۹۹۱۱۱۴",
+      "verification": "secondary reproduction; official decision copy pending"
+    },
+    {
+      "number": "reported chamber decisions only",
+      "topic": "dispute whether marriage was permanent or temporary",
+      "summary": "Some secondary legal databases report chamber decisions treating duration as an additional fact to be proved and applying presumption of permanence where temporary duration is not established. These are not unification decisions and should not be presented as universally binding.",
+      "binding": false,
+      "verification": "case numbers and official texts require verification"
+    }
+  ],
+  "rules": [
+    "Temporary marriage requires a specified duration (Civil Code arts.1075-1076) and a specified mahr; omission of mahr invalidates the temporary marriage (art.1095).",
+    "Permanent marriage remains valid even if no mahr is named or no mahr is stipulated (art.1087).",
+    "In temporary marriage, the wife generally has no maintenance right unless agreed or the contract is based on such an agreement (art.1113).",
+    "Temporary spouses do not inherit from one another under Civil Code art.940; advisory opinion 7/1401/501 considers an inheritance condition invalid.",
+    "Waiver of the entire remaining duration before consummation triggers half-mahr under art.1097; do not automatically extend this to partial waiver.",
+    "Expiration without consummation does not by itself forfeit mahr under art.1096.",
+    "Temporary marriage registration is mandatory in the three cases in Family Protection Act art.21; art.49 provides enforcement consequences.",
+    "Waiting period for a non-pregnant woman after temporary marriage ends is two tuhrs or 45 days in the statutory age-related exception (art.1152); pregnancy and death have separate rules."
+  ],
+  "pending": [
+    "official text of Administrative Justice Court General Board decision 1708",
+    "official original of advisory opinion 7/1401/501",
+    "verify current consolidated Civil Registration Act arts.32-34 and implementing registration regulations",
+    "research decisions on disputed permanent/temporary classification, unregistered marriage proof, partial waiver of duration and mahr"
+  ]
+}
