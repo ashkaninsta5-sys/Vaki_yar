@@ -122,3 +122,12 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Correct the regulation note count to 12 based on the consolidated text attributed to Qavanin.
 - [ ] Transcribe and verify each article and all 12 notes against the official consolidated source and Official Gazette images; manifest text remains null until verified.
 - [ ] Implement an application import/view path for the regulation dataset after schema and validation tests.
+
+
+## Family Regulation transcription progress
+- [x] Transcribe Articles 1-15 into versioned JSON, including notes for Articles 2, 4, 7 and 8.
+- [x] Add a separate article-by-article analysis file for Articles 1-15.
+- [x] Record Article 10 as amended 1402/07/08.
+- [x] Preserve historical text of Articles 14 and 15 with repealed status from 1400/06/07.
+- [ ] Continue transcription with Articles 16-29, then 30-46, 47-56 and 57-69.
+- [ ] Verify each article against Official Gazette images; current transcription is not yet officially image-verified.
