@@ -103,7 +103,18 @@
     "notes": [
       "The imported source is a secondary reproduction and cannot establish current legal validity by itself.",
       "All records remain unverified until compared with official gazette or authoritative government legal database.",
-      "No article is marked current, amended, historical, or repealed by this audit."
+      "No article is marked current, amended, historical, or repealed by this audit.",
+      "A second secondary compilation reports 1,330 sections, so the 1,339 imported-record count remains subject to reconciliation; it is not a claim about the current number of enforceable articles."
     ]
+  },
+  "count_reconciliation": {
+    "status": "open",
+    "current_imported_records": 1339,
+    "comparison_source_count": 1330,
+    "comparison_source": "https://dadyar.org/library/laws/civil-code-iran",
+    "note": "Secondary public compilations report different section/article counts. Do not publish a definitive legal article count until inserted provisions, deleted provisions, notes, headings and numbering are reconciled against the official Qavanin record and Official Gazette.",
+    "official_primary_source": "https://qavanin.ir/Law/TreeText/?IDS=12021850837713548188",
+    "official_source_access_status": "URL recorded; direct page could not be independently fetched in this review",
+    "do_not_infer_validity_from_count": true
   }
 }
