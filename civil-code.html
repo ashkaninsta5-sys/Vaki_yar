@@ -32,7 +32,7 @@
 <script>
 (()=>{"use strict";
 const KEY="vakeelyar.civil-code.articles.v1", $=id=>document.getElementById(id);
-let rows=[];try{const x=JSON.parse(localStorage.getItem(KEY)||"[]");if(Array.isArray(x))rows=x.filter(valid)}catch{}
+let rows=[];try{const x=JSON.parse(localStorage.getItem(KEY)||"[]");if(Array.isArray(x))rows=x.filter(valid)}catch{}\nasync function loadImportedText(){try{const response=await fetch("docs/legal-content/iran-civil-code-articles.json",{cache:"no-store"});if(!response.ok)return;const data=await response.json();if(data.format!=="vakeelyar-civil-code-articles"||!Array.isArray(data.articles))return;const merged=new Map(data.articles.filter(valid).map(x=>[x.id,x]));rows.forEach(x=>merged.set(x.id,x));rows=[...merged.values()];$("total").dataset.sourceCount=String(data.article_count||data.articles.length);render()}catch(e){console.warn("Civil Code source dataset is not available yet.",e)}}
 function valid(x){return x&&typeof x==="object"&&typeof x.number==="string"&&typeof x.text==="string"&&typeof x.source==="string"&&["unverified","current","amended","historical","repealed"].includes(x.state)}
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const labels={unverified:"تأییدنشده",current:"جاری",amended:"اصلاح‌شده",historical:"تاریخی",repealed:"منسوخ / حذف‌شده"};
