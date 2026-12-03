@@ -89,7 +89,7 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Document the distinction between the six-month validity of a divorce judgment (Article 33) and the three-month validity of a no-reconciliation certificate (Article 34).
 - [x] Map Article 29 financial and child-related determinations and Article 30 reimbursement claims.
 - [ ] Add article-by-article analysis for Articles 40–48 (custody, visitation, child support, survivor pension).
-- [ ] Add article-by-article analysis for Articles 49–56 (criminal provisions).
+- [x] Add article-by-article analysis for Articles 49–56 (criminal provisions): [family-law-articles-049-056-criminal-fa.md](legal-content/family-law-articles-049-056-criminal-fa.md).
 - [ ] Verify amendments, executive regulations, and judicial interpretations against official sources.
 
 
@@ -99,3 +99,11 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Add article-by-article analysis for Articles 49–56 (criminal provisions).
 - [ ] Review the executive regulation under Article 57 and repeals under Article 58.
 - [ ] Verify current pension-fund and Social Security rules against the survivor-benefit provisions in Article 48.
+
+
+## Family Protection Law criminal chapter progress (2026-12-04)
+- [x] Add article-by-article analysis for Articles 49–56: [family-law-articles-049-056-criminal-fa.md](legal-content/family-law-articles-049-056-criminal-fa.md).
+- [x] Separate civil/enforcement consequences from criminal offences, especially Articles 40/54 and civil maintenance claims/Article 53.
+- [x] Flag grading, monetary fine adjustment, and transitional case-law checks against the current Penal Code.
+- [ ] Add and review the executive regulation under Article 57 and the repeal inventory under Article 58.
+- [ ] Verify all 58 articles and amendments against Official Gazette images and authoritative current sources.
