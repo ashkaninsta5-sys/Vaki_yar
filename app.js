@@ -36,7 +36,7 @@ function render(){
   const card=document.createElement("article");card.className="doc-card";
   const src=d.source&&/^https?:\/\//i.test(d.source)?d.source:"";
   const legalMeta=[d.officialNumber?"شماره رسمی: "+esc(d.officialNumber):"",d.adoptedAt?"تصویب: "+esc(d.adoptedAt):"",d.effectiveFrom?"لازم‌الاجرا از: "+esc(d.effectiveFrom):""].filter(Boolean).join(" · ");
-  card.innerHTML='<div class="doc-top"><div><h3>'+esc(d.title)+'</h3><div class="doc-meta">'+(d.article?"بخش: "+esc(d.article)+" · ":"")+"ثبت: "+new Intl.DateTimeFormat("fa-IR").format(new Date(Number(d.createdAt)))+'</div></div><span class="status '+esc(d.status)+'">'+(labels[d.status]||labels.unverified)+'</span></div><p>'+esc(d.text)+'</p><div class="doc-actions">'+(src?'<a class="text-button" href="'+esc(src)+'" target="_blank" rel="noopener noreferrer">مشاهده منبع ↗</a>':"")+'<button class="text-button" type="button" data-delete="'+esc(d.id)+'">حذف سند</button></div>';
+  card.innerHTML='<div class="doc-top"><div><h3>'+esc(d.title)+'</h3><div class="doc-meta">'+(d.article?"بخش: "+esc(d.article)+" · ":"")+"ثبت: "+new Intl.DateTimeFormat("fa-IR").format(new Date(Number(d.createdAt)))+'</div>'+(legalMeta?'<div class="doc-meta legal-meta">'+legalMeta+'</div>':"")+'</div><span class="status '+esc(d.status)+'">'+(labels[d.status]||labels.unverified)+'</span></div><p>'+esc(d.text)+'</p><div class="doc-actions">'+(src?'<a class="text-button" href="'+esc(src)+'" target="_blank" rel="noopener noreferrer">مشاهده منبع ↗</a>':"")+'<button class="text-button" type="button" data-delete="'+esc(d.id)+'">حذف سند</button></div>';
   list.append(card);
  });
 }
@@ -45,7 +45,7 @@ form.addEventListener("submit",e=>{
  const title=$("docTitle").value.trim(),text=$("docText").value.trim(),source=$("docSource").value.trim();
  if(!title||!text)return;
  if(source&&!/^https?:\/\//i.test(source)){alert("نشانی منبع باید با http:// یا https:// آغاز شود.");return}
- docs.push({id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),title,article:$("docArticle").value.trim(),source,text,status:$("docStatus").value,createdAt:Date.now()});
+ docs.push({id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),title,article:$("docArticle").value.trim(),officialNumber:$("docOfficialNumber").value.trim(),adoptedAt:$("docAdoptedAt").value,effectiveFrom:$("docEffectiveFrom").value,source,text,status:$("docStatus").value,createdAt:Date.now()});
  if(save()){form.reset();render()}
 });
 list.addEventListener("click",e=>{
