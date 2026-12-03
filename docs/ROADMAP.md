@@ -299,3 +299,13 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Verify official text and amendments of Family Protection Act 1975 art.16 and the continued force of each ground for remarriage permission.
 - [ ] Attach official gazette text of unification opinion 716 and official advisory opinion copies.
 - [ ] Compare the twelve printed conditions against the current official marriage deed form and collect newer relevant case law.
+
+
+## Annulment, rescission, fraud and defects in marriage — 2026-12-04
+- [x] Add Persian dossier for Civil Code arts.1062–1070, 1098–1101, 1120–1128 and 1131–1132, with related capacity/fraud provisions.
+- [x] Distinguish voidness, non-effectiveness pending ratification, rescission, fraud and breach of a stipulated description.
+- [x] Record advisory opinions 7/99/930, 7/1400/34 and 7/99/327 with non-binding status and verification caveats.
+- [x] Record unification opinion 741 with a narrow, fact-specific scope note.
+- [x] Add practical evidence checklist and JSON records.
+- [ ] Attach official gazette copy of unification opinion 741 and official copies of advisory opinions.
+- [ ] Reconcile all cited Civil Code provisions against the official consolidated text and research newer decisions on art.1131 urgency and post-consummation effects.
