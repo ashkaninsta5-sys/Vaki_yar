@@ -319,3 +319,14 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Add practical case checklist and structured JSON.
 - [ ] Attach official copy of decision 1708 and original advisory opinion 7/1401/501.
 - [ ] Verify current consolidated Civil Registration Act and implementing registration regulations; research decisions on disputed permanent/temporary classification, unregistered marriage proof and partial waiver of duration.
+
+
+## Marriage impediments and statutory requirements — 2026-12-04
+- [x] Add Persian dossier for Civil Code arts.1034–1061, identifying repealed arts.1036, 1039 and 1042.
+- [x] Cover engagement, gifts, minimum age and court assessment, guardian permission, consanguinity, breastfeeding kinship, affinity, marriage during iddah, permanent prohibitions, religious impediments and foreign-national marriage.
+- [x] Cover Family Protection Act 2011 arts.4, 50 and 56; continuing effect of Family Protection Act 1975 art.16 and first part of art.17, subject to repeal/consistency analysis.
+- [x] Record advisory opinions 2302/7, 4023/7, 7/92/653 and 7/96/1576, with non-binding status and source caveats.
+- [x] Record the 1993 personal-status statute and the 1963 unification opinion 37 adopted by that statute.
+- [x] Add case checklist and structured JSON.
+- [ ] Attach official consolidated Civil Code and official copies of advisory opinions.
+- [ ] Verify current administrative procedure for permits involving foreign nationals and collect verified decisions on breastfeeding kinship, iddah, art.1043 and second marriage.
