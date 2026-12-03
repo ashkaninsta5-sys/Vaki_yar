@@ -1,0 +1,107 @@
+{
+  "dossier_id": "spousal-rights-duties-family-relations",
+  "title_fa": "حقوق و تکالیف زوجین و آثار نکاح",
+  "prepared_date": "2026-12-04",
+  "language": "fa",
+  "status": "research_dossier_secondary_text_collation_official_gazette_verification_pending",
+  "legal_scope": {
+    "civil_code_articles": "1102-1119",
+    "related_family_protection_act_articles": [
+      20,
+      21,
+      29,
+      47,
+      53
+    ]
+  },
+  "topics": [
+    {
+      "id": "marital_relationship",
+      "articles": [
+        1102
+      ],
+      "summary_fa": "آثار نکاح صحیح و ایجاد حقوق و تکالیف زوجین"
+    },
+    {
+      "id": "good_conduct",
+      "articles": [
+        1103,
+        1104
+      ],
+      "summary_fa": "حسن معاشرت و همکاری متقابل در خانواده و تربیت فرزندان"
+    },
+    {
+      "id": "family_headship",
+      "articles": [
+        1105
+      ],
+      "summary_fa": "ریاست خانواده با تفسیر هماهنگ با استقلال مالی و حقوق دیگر زوجه"
+    },
+    {
+      "id": "maintenance",
+      "articles": [
+        1106,
+        1107,
+        1108,
+        1109,
+        1110,
+        1111,
+        1112,
+        1113
+      ],
+      "summary_fa": "نفقه نکاح دائم و موقت، نشوز، عده، مطالبه و ضمانت اجرا"
+    },
+    {
+      "id": "residence",
+      "articles": [
+        1114,
+        1115,
+        1116
+      ],
+      "summary_fa": "محل سکونت، خوف ضرر و مسکن مستقل"
+    },
+    {
+      "id": "employment",
+      "articles": [
+        1117
+      ],
+      "summary_fa": "حدود منع اشتغال در صورت تعارض احرازشده با مصالح یا حیثیت"
+    },
+    {
+      "id": "financial_independence",
+      "articles": [
+        1118
+      ],
+      "summary_fa": "استقلال مالی و اختیار تصرف زن در دارایی خود"
+    },
+    {
+      "id": "marriage_conditions",
+      "articles": [
+        1119
+      ],
+      "summary_fa": "شروط ضمن عقد و وکالت زوجه در طلاق"
+    }
+  ],
+  "precedents": [],
+  "advisory_opinions": [],
+  "precedent_research_status": "No specific precedent or advisory opinion was added without verified number and text; topic-specific research remains pending.",
+  "source_urls": [
+    "https://adlio.ir/law/قانون-مدنی-مصوب-1307-02-18/",
+    "https://vakilsoal.com/wp-content/uploads/2024/08/قانون-مدنی.pdf",
+    "https://adlio.ir/law/قانون-حمایت-خانواده-1391-مصوب-1391-12-01/"
+  ],
+  "verification": {
+    "secondary_source_collation": true,
+    "official_gazette_image_verified": false,
+    "official_consolidated_text_verified": false,
+    "amendment_review": "Initial review; amendment image verification pending",
+    "last_reviewed": "2026-12-04"
+  },
+  "cautions_fa": [
+    "نظریات مشورتی الزام‌آور نیستند.",
+    "ماده 1105 اختیار نامحدود بر دارایی یا حقوق شخصی زوجه ایجاد نمی‌کند.",
+    "هر اختلاف یا عدم سکونت مشترک به‌تنهایی نشوز نیست.",
+    "متن دقیق شروط امضاشده سند ازدواج ملاک است.",
+    "در موضوعات فوریِ خطر و خشونت، ایمنی مقدم بر گردآوری ادله است."
+  ]
+}
