@@ -1,0 +1,135 @@
+{
+  "dossier_id": "child-custody-guardianship-curatorship-minors-rights",
+  "title_fa": "حضانت، ولایت قهری، قیمومت و حقوق مالی اطفال",
+  "prepared_date": "2026-12-04",
+  "language": "fa",
+  "status": "research_dossier_secondary_text_collation_official_verification_pending",
+  "civil_code_ranges": [
+    "1168-1179",
+    "1180-1194",
+    "1195-1206",
+    "1207-1256"
+  ],
+  "related_statutes": [
+    {
+      "name_fa": "قانون حمایت خانواده ۱۳۹۱",
+      "articles": [
+        7,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    {
+      "name_fa": "قانون حمایت از اطفال و نوجوانان ۱۳۹۹",
+      "articles": [
+        1,
+        33,
+        34,
+        35,
+        36,
+        42,
+        44,
+        45
+      ]
+    },
+    {
+      "name_fa": "قانون امور حسبی",
+      "articles": "48-125"
+    }
+  ],
+  "topics": [
+    {
+      "id": "custody",
+      "articles": "1168-1179",
+      "summary_fa": "حق و تکلیف حضانت، اولویت مادر تا هفت‌سالگی، مصلحت طفل، خطر و ملاقات"
+    },
+    {
+      "id": "guardianship",
+      "articles": "1180-1194",
+      "summary_fa": "ولایت قهری پدر و جد پدری، نظارت قضایی، امین و وصایت"
+    },
+    {
+      "id": "relatives_maintenance",
+      "articles": "1195-1206",
+      "summary_fa": "نفقه اقارب و ترتیب مسئولیت پرداخت"
+    },
+    {
+      "id": "incompetency",
+      "articles": "1207-1217",
+      "summary_fa": "صغر، جنون، عدم رشد، حجر و رشد مالی"
+    },
+    {
+      "id": "curatorship",
+      "articles": "1218-1256",
+      "summary_fa": "نصب قیم، صلاحیت‌ها، محدودیت معاملات، نظارت و عزل"
+    },
+    {
+      "id": "child_protection",
+      "statute": "Child and Adolescent Protection Act 1399",
+      "articles": [
+        33,
+        34,
+        35,
+        36,
+        42,
+        44,
+        45
+      ],
+      "summary_fa": "مداخله حمایتی فوری، محیط امن، محدودیت حقوق و نظارت مددکاری"
+    }
+  ],
+  "advisory_opinions": [
+    {
+      "number": "7/1401/26",
+      "date": "1401/07/26",
+      "status": "non_binding_advisory_opinion",
+      "topics_fa": [
+        "حدود اختیارات حاضن در تربیت و انتخاب مدرسه",
+        "جابجایی داخلی طفل و حق ملاقات ولی قهری",
+        "خروج طفل از کشور",
+        "تزاحم حضانت و ولایت در امور مالی"
+      ],
+      "source_url": "https://vakilan.net/Vots/Show/102911"
+    }
+  ],
+  "unity_precedents": [],
+  "branch_judgments_status": "No branch decision was added as binding precedent; further official-source research is pending.",
+  "key_amendments": [
+    {
+      "article": 1173,
+      "amendment_date": "1376/08/11",
+      "subject_fa": "مداخله دادگاه در حضانت در صورت خطر برای سلامت جسمی یا تربیت اخلاقی طفل"
+    },
+    {
+      "article": 1184,
+      "amendment_date": "1379/03/01",
+      "subject_fa": "مداخله دادگاه و عزل یا محدودیت ولی قهری زیان‌رسان"
+    }
+  ],
+  "sources": [
+    "https://adlio.ir/law/قانون-مدنی-مصوب-1307-02-18/",
+    "https://adlio.ir/law/قانون-حمایت-خانواده-1391-مصوب-1391-12-01/",
+    "https://fa.wikisource.org/wiki/قانون_امور_حسبی",
+    "https://law-ir.ir/law/cat/1658/",
+    "https://vakilan.net/Vots/Show/102911"
+  ],
+  "verification": {
+    "secondary_text_collation": true,
+    "official_gazette_image_verified": false,
+    "official_consolidated_text_verified": false,
+    "last_reviewed": "2026-12-04"
+  },
+  "cautions_fa": [
+    "حضانت با ولایت قهری و قیمومت یکسان نیست.",
+    "نظریه مشورتی الزام‌آور نیست.",
+    "مصلحت طفل در تصمیمات قضایی و اجرایی معیار الزامی است.",
+    "ماده 1209 قانون مدنی حذف شده و نباید به‌عنوان حکم جاری اعمال شود.",
+    "بلوغ شرعی و رشد مالی دو مفهوم جدا هستند."
+  ]
+}
