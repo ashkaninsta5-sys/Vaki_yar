@@ -55,3 +55,13 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - No AI answer is presented as authoritative law without traceable citations.
 - No private user research or confidential case evidence is exposed publicly.
 - All critical authorization and source-integrity tests pass.
+
+
+## Civil Code import and verification status (2026-12-04)
+- [x] Import 1,339 article records into the dedicated Civil Code dataset.
+- [x] Connect the dedicated Civil Code reader to the imported dataset.
+- [x] Run a structural quality check: 1,339 records, no empty text fields, no duplicate article numbers.
+- [x] Remove one non-statutory promotional footer appended to the end of Article 1335; preserve the statutory wording.
+- [ ] Verify every article and amendment against the Official Gazette / authoritative national legal database.
+- [ ] Determine current, amended, historical, or repealed status per provision only after primary-source review.
+- [ ] Confirm GitHub Pages deployment and perform a real browser test.
