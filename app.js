@@ -20,7 +20,8 @@ function save(){
 }
 function render(){
  const q=search.value.trim().toLocaleLowerCase("fa");
- const selectedStatus=statusFilter?statusFilter.value:"all";\n const rows=docs.filter(d=>(selectedStatus==="all"||d.status===selectedStatus)&&[d.title,d.article,d.source,d.text,labels[d.status]].join(" ").toLocaleLowerCase("fa").includes(q)).sort((a,b)=>Number(b.createdAt)-Number(a.createdAt));
+ const selectedStatus=statusFilter?statusFilter.value:"all";
+ const rows=docs.filter(d=>(selectedStatus==="all"||d.status===selectedStatus)&&[d.title,d.article,d.source,d.text,labels[d.status]].join(" ").toLocaleLowerCase("fa").includes(q)).sort((a,b)=>Number(b.createdAt)-Number(a.createdAt));
  count.textContent=new Intl.NumberFormat("fa-IR").format(docs.length)+" سند";
  list.replaceChildren();
  if(!rows.length){
@@ -75,7 +76,8 @@ $("importFile").addEventListener("change",async e=>{
  }catch(err){alert(err instanceof Error?err.message:"خواندن فایل پشتیبان ناموفق بود.");}
  finally{e.target.value="";}
 });
-search.addEventListener("input",render);\nif(statusFilter)statusFilter.addEventListener("change",render);
+search.addEventListener("input",render);
+if(statusFilter)statusFilter.addEventListener("change",render);
 $("clearSearch").addEventListener("click",()=>{search.value="";render();search.focus()});
 render();
 })();
