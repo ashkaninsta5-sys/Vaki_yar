@@ -228,3 +228,12 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Add Persian article-by-article analysis covering installment orders, adjustment, jurisdiction, merchants/legal entities, concealment, sanctions, renewed insolvency, and asset inquiries.
 - [ ] Continue with articles 21-29 and remaining notes; validate all 29 articles and 13 notes.
 - [ ] Verify all transcribed text against clear official publication images / authoritative consolidated text; image verification remains outstanding.
+
+
+## Financial Judgments Enforcement Law: complete statute (2026-12-04)
+- [x] Transcribe all 29 articles into structured JSON.
+- [x] Register all 13 notes (tabseras) and validate count against the statute's closing attestation.
+- [x] Add Persian article-by-article analysis for articles 21-29, including fraudulent transfers, travel ban, exemptions from enforcement, corporate debtors, and repeal clause.
+- [ ] Perform visual collation against clear original Official Gazette pages; current OCR/secondary text is not image-verified.
+- [ ] Complete the separate 1399 executive regulation (28 articles, 6 notes) in structured JSON and Persian analysis.
+- [ ] Add relevant Supreme Court unification decisions, advisory opinions, and cross-references after source verification.
