@@ -1,0 +1,88 @@
+{
+  "title": "Wife's financial rights in divorce: remuneration, nahleh and transitional rules",
+  "collected_on": "2026-12-04",
+  "status": "research_draft_official_source_verification_pending",
+  "statutes": [
+    {
+      "name": "Civil Code art.336 note",
+      "date": "1385/10/23",
+      "requirements": [
+        "work not legally incumbent on wife",
+        "work ordinarily has remuneration",
+        "performed at husband's instruction",
+        "absence of gratuitous intent",
+        "work and scope established before court"
+      ],
+      "source": "https://hoghogh.ai/laws/قانون-مدنی/336",
+      "verification": "secondary display links to Parliament official text; official gazette copy pending"
+    },
+    {
+      "name": "Family Protection Act 2011 art.29",
+      "requirements": [
+        "court determines financial rights and remuneration in divorce judgment",
+        "registration generally subject to payment; exceptions for wife's consent or final insolvency/installment judgment",
+        "wife may later enforce unpaid rights if she consents to registration without payment"
+      ],
+      "source": "https://law-ir.ir/law/cat/1522/",
+      "verification": "secondary reproduction; official gazette comparison pending"
+    },
+    {
+      "name": "Family Protection Act 2011 art.58(8)",
+      "topic": "preservation of item (b), note 6, of 1991 divorce reform law as the statutory basis for nahleh",
+      "verification": "exact preserved wording and current scope to be checked against official text"
+    }
+  ],
+  "precedents": [
+    {
+      "type": "unification_opinion",
+      "number": "779",
+      "date": "1398/05/15",
+      "authority": "Supreme Court General Board",
+      "topic": "combination of contractual half-assets clause with wife's remuneration or nahleh in lieu",
+      "holding": "Determination of wife's remuneration does not deprive her of rights under the contractual half-assets clause; courts must address both.",
+      "binding": true,
+      "source_urls": [
+        "https://www.ekhtebar.ir/",
+        "https://hoghogh.ai/case-law/",
+        "https://parsamadani.ir/unity-opinions/779/"
+      ],
+      "status": "full text found in multiple reproductions; official gazette attachment pending"
+    },
+    {
+      "type": "advisory_opinion",
+      "number": "7/92/275",
+      "date": "1392/02/15",
+      "topic": "wife's remuneration and nahleh where wife initiates divorce",
+      "summary": "Distinguishes remuneration under Civil Code art.336 note from nahleh under Family Protection Act art.58(8) preserving item (b) of note 6 of the 1991 divorce reform law; analysis should focus on each entitlement's separate statutory conditions.",
+      "binding": false,
+      "source": "https://hoghogh.ai/advisory-opinions/a-9296c0e9",
+      "status": "full reproduced text inspected; official copy pending"
+    },
+    {
+      "type": "advisory_opinion",
+      "number": "7/1400/364",
+      "date": "1400/07/21",
+      "topic": "burden of proof concerning gratuitous intent in wife's remuneration claim",
+      "summary": "Silence while doing household work does not alone establish gratuitous intent; the statutory phrase does not specifically transfer the burden of proof to wife; allegation of gratuitous performance follows general evidentiary rules. Other elements of the claim still require proof.",
+      "binding": false,
+      "source": "https://amagestate.com/legal/wife-remuneration-opinion-civil-code-336/",
+      "status": "full reproduced text inspected; linked qavanin.ir primary record should be captured"
+    },
+    {
+      "type": "advisory_opinion",
+      "number": "7/1400/168",
+      "date": "1400/05/18",
+      "topic": "combining Civil Code art.336 remuneration with monthly allowance under Family Protection Act 1973 art.11",
+      "summary": "Considers 1973 art.11 implicitly repealed in light of 2011 Family Protection Act art.29's enumeration of financial rights; the conclusion is limited to that former monthly allowance.",
+      "binding": false,
+      "source": "https://amagestate.com/legal/wife-compensation-article-336/",
+      "status": "full reproduced text inspected; linked qavanin.ir primary record should be captured"
+    }
+  ],
+  "pending": [
+    "official gazette text of 2011 Family Protection Act art.58(8) and exact preserved wording of note 6(b) of 1991 divorce reform law",
+    "official copies/metadata for advisory opinions 7/92/275, 7/1400/364 and 7/1400/168",
+    "recent opinions on proof, abandonment of marital home and expert calculation of remuneration",
+    "case-law distinction between remuneration and nahleh; do not classify branch judgments as unification opinions"
+  ]
+}
