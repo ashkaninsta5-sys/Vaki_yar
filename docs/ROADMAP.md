@@ -157,3 +157,8 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Resolve Article 25's conflicting reference date for the Civil Service Employment Act against the original act itself.
 - [ ] Inspect the original Gazette image at high resolution to conclusively verify the number range in Article 29 (the consolidated text and independent sources read 49-56).
 - [ ] Complete article-by-article image verification for all 69 provisions and set verifiedAgainstOfficialGazette=true only where image comparison is actually complete.
+
+
+## Resolved cross-reference
+- [x] Resolve Article 25's Civil Service Employment Act date: 1345/03/31, corroborated by the Act text and Official Gazette issue metadata (No. 6226, 1345/04/18).
+- [x] Add an explanatory cross-reference to Civil Service Employment Act Articles 86 and 87 in the Articles 16-46 dossier.
