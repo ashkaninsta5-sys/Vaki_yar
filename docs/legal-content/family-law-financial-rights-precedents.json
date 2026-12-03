@@ -1,0 +1,107 @@
+{
+  "title": "Family financial rights precedents and advisory opinions",
+  "collected_on": "2026-12-04",
+  "status": "research_draft_official_source_verification_pending",
+  "legal_note": "Supreme Court unification opinions are binding under applicable law; advisory opinions are non-binding. Secondary reproductions are discovery sources, not final official verification.",
+  "records": [
+    {
+      "type": "unification_opinion",
+      "number": "779",
+      "date": "1398/05/15",
+      "authority": "Supreme Court General Board",
+      "topics": [
+        "conditional half of husband's assets",
+        "wife's remuneration (ojrat al-mesl)",
+        "nahleh"
+      ],
+      "holding": "The wife's entitlement to remuneration for work during marriage does not deprive her of rights under a signed contractual half-assets condition; courts must address both.",
+      "related_law": [
+        "Family Protection Act 2012 art.29",
+        "Civil Code art.336 note",
+        "Criminal Procedure Code art.471"
+      ],
+      "source_urls": [
+        "https://www.ekhtebar.ir/",
+        "https://hoghogh.ai/case-law/"
+      ],
+      "source_status": "secondary reproductions found; official text comparison pending"
+    },
+    {
+      "type": "advisory_opinion",
+      "number": "7/93/1140",
+      "date": "1393/05/18",
+      "topics": [
+        "half-assets condition",
+        "ojrat al-mesl"
+      ],
+      "summary": "Treats the contractual half-assets condition and wife's remuneration as independently grounded and capable of being combined; contractual conditions remain relevant.",
+      "source_urls": [
+        "https://hoghogh.ai/advisory-opinions/a-6cbca9e0"
+      ],
+      "binding": false,
+      "source_status": "secondary reproduction; official comparison pending"
+    },
+    {
+      "type": "advisory_opinion",
+      "number": "7/92/1237",
+      "date": "1392/06/26",
+      "topics": [
+        "half-assets condition",
+        "ojrat al-mesl"
+      ],
+      "summary": "States that a validly accepted and signed financial condition does not prevent determination of remuneration.",
+      "source_urls": [
+        "https://hoghogh.ai/advisory-opinions/a-7b3b67d1"
+      ],
+      "binding": false,
+      "source_status": "secondary reproduction; official comparison pending"
+    },
+    {
+      "type": "advisory_opinion",
+      "number": "7/98/1330",
+      "date": "1398/09/05",
+      "topics": [
+        "half-assets condition",
+        "nahleh",
+        "ojrat al-mesl",
+        "inheritance",
+        "exempt assets"
+      ],
+      "summary": "Discusses the relationship between a contractual financial condition and nahleh, remuneration, inheritance and exempt assets. Conclusions on inheritance and exempt assets are withheld pending official full-text verification.",
+      "source_urls": [
+        "https://hoghogh.ai/advisory-opinions/a-228f08dd",
+        "https://mehdigoudarzi.com/post/نظریه-مشورتی-شماره-7981330-مورخ-13980905"
+      ],
+      "binding": false,
+      "source_status": "partial secondary reproduction; full official text needed"
+    },
+    {
+      "type": "advisory_opinion",
+      "number": "7/1403/636",
+      "date": "1403/09/07",
+      "topics": [
+        "cash dowry indexed value",
+        "Court of Peace jurisdiction"
+      ],
+      "summary": "For a standalone dowry claim outside a pending divorce case and outside Family Protection Act art.29, jurisdiction threshold is assessed using the indexed current value of the cash dowry; verify threshold against law in force on filing date.",
+      "related_law": [
+        "Civil Code art.1082 note",
+        "Family Protection Act art.29",
+        "Dispute Resolution Councils Act 2023 art.12"
+      ],
+      "source_urls": [
+        "https://mehdigoudarzi.com/post/نظریه-مشورتی-شماره-7-1403-636-مورخ-1403-09-07"
+      ],
+      "binding": false,
+      "source_status": "secondary reproduction; official comparison pending"
+    }
+  ],
+  "pending_topics": [
+    "dowry indexation calculation",
+    "insolvency and installment orders under 2015 Enforcement of Financial Judgments Act",
+    "conditions and evidence for Civil Code art.336 remuneration",
+    "nahleh and transitional application of the 1992 divorce law note 6",
+    "scope of signed half-assets clauses including inheritance, debts and exempt assets",
+    "revalidation of older opinions and unification opinions 708 and 722 against later legislation"
+  ]
+}
