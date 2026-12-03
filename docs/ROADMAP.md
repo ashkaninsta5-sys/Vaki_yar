@@ -13,10 +13,10 @@ This is an initial delivery plan. Items are not complete until implemented, test
 ## Phase 1 — Legal library MVP
 - [ ] Implement Persian RTL application shell and navigation.
 - [ ] Define schema for documents, versions, articles, sources, and amendments.
-- [ ] Build legal-document catalogue with filters.
+- [x] Build initial legal-document catalogue with status filter (local MVP; authority/date filters pending).
 - [ ] Build document and article reader pages.
 - [ ] Preserve original source text and display provenance metadata.
-- [ ] Add article-number and full-text search.
+- [x] Add initial article-number and full-text search across locally stored documents.
 - [ ] Add source verification status and stale-source warnings.
 
 ## Phase 2 — Research and cross-references
