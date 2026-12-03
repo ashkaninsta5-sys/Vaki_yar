@@ -352,3 +352,15 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Verify Civil Code Articles 1158–1167 and 1273–1281 against Official Gazette images and current official consolidated text.
 - [ ] Retrieve issuing-authority originals of the advisory opinions and official full text of Unity Precedent 617.
 - [ ] Review latest Civil Registration Act amendments and collect full-text branch judgments on DNA, farash and civil-status correction.
+
+
+## Child custody, guardianship, curatorship and minors' rights — 2026-12-04
+- [x] Add Persian dossier for Civil Code Articles 1168–1179 on custody, best interests, parental care, risk and visitation.
+- [x] Cover Articles 1180–1194 on paternal grandfather/father guardianship, judicial intervention, trustee and testamentary guardianship.
+- [x] Cover Articles 1195–1206 on relatives' maintenance and Articles 1207–1256 on minority, incapacity, growth and curatorship.
+- [x] Cross-reference Family Protection Act 2011 Articles 7 and 40–47, Child and Adolescent Protection Act 1399, and the Affairs of Hesbi Act.
+- [x] Record amendments to Civil Code Articles 1173 and 1184 and advisory opinion 7/1401/26 as non-binding.
+- [x] Add practical evidence checklist and structured JSON dataset; distinguish custody, guardianship, trusteeship and curatorship.
+- [ ] Verify all Civil Code provisions and amendments against Official Gazette images and current official consolidated text.
+- [ ] Verify the complete current Affairs of Hesbi Act and relevant implementing rules.
+- [ ] Retrieve official full texts of advisory opinions and research verified unification precedents on custody, guardianship and curatorship.
