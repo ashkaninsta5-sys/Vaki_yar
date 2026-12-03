@@ -1,0 +1,121 @@
+{
+  "title": "Annulment, rescission, fraud, defect and breach of condition in Iranian marriage law",
+  "collected_on": "2026-12-04",
+  "status": "research_draft_official_source_verification_pending",
+  "statutes": [
+    {
+      "name": "Civil Code",
+      "articles": [
+        1062,
+        1063,
+        1064,
+        1065,
+        1066,
+        1067,
+        1068,
+        1069,
+        1070
+      ],
+      "topics": [
+        "formation, intention, capacity, identification, conditionality and consent"
+      ]
+    },
+    {
+      "name": "Civil Code",
+      "articles": [
+        1098,
+        1099,
+        1100,
+        1101
+      ],
+      "topics": [
+        "dowry consequences of void marriage and rescission"
+      ]
+    },
+    {
+      "name": "Civil Code",
+      "articles": [
+        1120,
+        1121,
+        1122,
+        1123,
+        1124,
+        1125,
+        1126,
+        1127,
+        1128,
+        1131,
+        1132
+      ],
+      "topics": [
+        "grounds and procedure of rescission, defects, breach of condition and urgency"
+      ]
+    },
+    {
+      "name": "Civil Code",
+      "articles": [
+        212,
+        438,
+        439,
+        440
+      ],
+      "topics": [
+        "capacity/invalidity and fraud provisions; detailed application to marriage requires case-specific analysis"
+      ]
+    }
+  ],
+  "advisory_opinions": [
+    {
+      "number": "7/99/930",
+      "date": "1399/07/19",
+      "topic": "non-virginity, stated condition of being a virgin, breach of description and fraud",
+      "summary": "Where the marriage deed expressly states the wife is a virgin, absence of that description may support rescission under art.1128 unless the husband knew the actual status. Lack of virginity alone does not prove prior marriage or sexual relations. A lie alone is not necessarily the fraudulent operation under art.438; the court must determine fraudulent conduct. Breach of condition and fraud may coexist if separately proven.",
+      "binding": false,
+      "source": "https://hoghogh.ai/advisory-opinions/a-fe4ad81c",
+      "alternate_source": "https://www.hoshyarvakil.ir/opinion/7-99-930/",
+      "verification": "secondary reproductions; official copy pending"
+    },
+    {
+      "number": "7/1400/34",
+      "date": "1400/01/31",
+      "topic": "mental incapacity at the time of marriage ceremony",
+      "summary": "Distinguishes established insanity arising as a rescission ground under art.1121 from insanity at the time of formation, which raises invalidity under art.212.",
+      "binding": false,
+      "source": "https://www.hoshyarvakil.ir/opinion/7-1400-34/",
+      "verification": "secondary reproduction; official copy pending"
+    },
+    {
+      "number": "7/99/327",
+      "date": "1399/03/17 (registration/inquiry date; confirm official metadata)",
+      "topic": "claim for rescission based on fraud or defect after divorce has already dissolved marriage",
+      "summary": "Once the marriage has already been dissolved by divorce, a later rescission claim is not admissible because no subsisting marriage remains. Mere silence about a defect or absent quality does not by itself create fraud-based rescission.",
+      "binding": false,
+      "source": "https://hoghogh.ai/advisory-opinions/a-26cca02c",
+      "verification": "secondary reproduction; official date and original copy pending"
+    }
+  ],
+  "unification_opinions": [
+    {
+      "number": "741",
+      "date": "1394/03/26",
+      "topic": "rescission based on alleged non-virginity and concealment of prior marriage",
+      "summary": "In the particular fact pattern, omission of prior marriage was not automatically fraud; contractual description or shared foundational condition and proof of fraud are material. Do not generalize beyond the holding and facts.",
+      "binding": true,
+      "source": "https://www.ekhtebar.ir/رای-وحدت-رویه-شماره-۷۴۱-دیوان-عالی-کشور/",
+      "verification": "secondary reproduction; official gazette copy pending"
+    }
+  ],
+  "practical_rules": [
+    "Voidness, non-effectiveness pending ratification, and rescission are distinct legal classifications.",
+    "Civil Code art.1131 makes rescission rights immediate, subject to knowledge of the ground, the right and its urgency; reasonableness is assessed by custom.",
+    "Civil Code art.1132 does not require divorce formalities for rescission.",
+    "Dowry outcomes differ between void marriage, rescission before consummation, and divorce before consummation.",
+    "A medical diagnosis must be tied to the statutory defect and relevant timing; diagnosis alone does not automatically establish a rescission right."
+  ],
+  "pending": [
+    "official gazette copy of unification opinion 741",
+    "official copies of advisory opinions 7/99/930, 7/1400/34 and 7/99/327",
+    "final comparison of Civil Code arts.1062-1070, 1098-1101 and 1120-1132 with official consolidated text",
+    "newer case law on art.1131 urgency, knowledge of defect, third-party fraud and post-consummation financial effects"
+  ]
+}
