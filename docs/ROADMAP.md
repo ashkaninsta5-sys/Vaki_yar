@@ -82,3 +82,12 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Verify the exact text and amendment history of Articles 1–23 against official Gazette images and Qavanin.
 - [ ] Add article-by-article analysis for Articles 24–39, especially divorce pathways, arbitration, Article 29 financial rights, and Articles 32–36 deadlines.
 - [ ] Add the executive regulation and linked procedural rules as separate versioned sources.
+
+
+## Family Protection Law divorce chapter progress (2026-12-04)
+- [x] Add article-by-article analysis for Articles 24–39: [family-law-articles-024-039-divorce-fa.md](legal-content/family-law-articles-024-039-divorce-fa.md).
+- [x] Document the distinction between the six-month validity of a divorce judgment (Article 33) and the three-month validity of a no-reconciliation certificate (Article 34).
+- [x] Map Article 29 financial and child-related determinations and Article 30 reimbursement claims.
+- [ ] Add article-by-article analysis for Articles 40–48 (custody, visitation, child support, survivor pension).
+- [ ] Add article-by-article analysis for Articles 49–56 (criminal provisions).
+- [ ] Verify amendments, executive regulations, and judicial interpretations against official sources.
