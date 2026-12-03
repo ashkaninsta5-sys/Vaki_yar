@@ -289,3 +289,13 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Add structured JSON records and a case-analysis checklist.
 - [ ] Attach official gazette statutory texts and official copies of advisory opinions and unification opinion 716.
 - [ ] Research newer opinions on right of retention, separate residence, fear of harm, iddah and maintenance claims.
+
+
+## Judicial divorce, hardship, delegation and remarriage — 2026-12-04
+- [x] Add a Persian dossier for Civil Code arts.1119, 1129, 1130 and 1133 and Family Protection Act arts.20, 29, 56 and 58.
+- [x] Add a structured map of the twelve common marriage-deed conditions, with a warning to verify the signed deed verbatim.
+- [x] Record advisory opinions 7/98/1168 and 7/99/744 and unification opinion 716 with scope limitations.
+- [x] Add JSON records and a practical case-analysis checklist.
+- [ ] Verify official text and amendments of Family Protection Act 1975 art.16 and the continued force of each ground for remarriage permission.
+- [ ] Attach official gazette text of unification opinion 716 and official advisory opinion copies.
+- [ ] Compare the twelve printed conditions against the current official marriage deed form and collect newer relevant case law.
