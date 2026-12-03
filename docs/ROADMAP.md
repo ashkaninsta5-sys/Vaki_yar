@@ -330,3 +330,13 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Add case checklist and structured JSON.
 - [ ] Attach official consolidated Civil Code and official copies of advisory opinions.
 - [ ] Verify current administrative procedure for permits involving foreign nationals and collect verified decisions on breastfeeding kinship, iddah, art.1043 and second marriage.
+
+
+## Spousal rights and duties after marriage — 2026-12-04
+- [x] Add Persian research dossier for Civil Code Articles 1102–1119: good conduct, mutual cooperation, family headship, maintenance, residence, employment, financial independence, and marriage conditions.
+- [x] Cross-reference Family Protection Act Articles 20, 21, 29, 47 and 53.
+- [x] Explain maintenance in permanent/temporary marriage, nushuz and lawful excuses, separate residence for fear of harm, and the distinction between civil maintenance claims and criminal non-maintenance.
+- [x] Add practical claim/evidence matrix and structured JSON dataset.
+- [x] Avoid adding unverified precedent/advisory-opinion identifiers; mark topic-specific case-law research as pending.
+- [ ] Compare Civil Code Articles 1102–1119 against official Gazette images and current official consolidated text, including amendments to Articles 1107 and 1110.
+- [ ] Retrieve and verify official full texts of advisory opinions and relevant precedents on Articles 1108, 1115, 1117, 1118 and 1119.
