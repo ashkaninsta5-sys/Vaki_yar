@@ -309,3 +309,13 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Add practical evidence checklist and JSON records.
 - [ ] Attach official gazette copy of unification opinion 741 and official copies of advisory opinions.
 - [ ] Reconcile all cited Civil Code provisions against the official consolidated text and research newer decisions on art.1131 urgency and post-consummation effects.
+
+
+## Permanent and temporary marriage, mahr, duration and registration — 2026-12-04
+- [x] Add Persian dossier covering Civil Code arts.1075–1082, 1087–1099, 940, 1113 and 1152–1155.
+- [x] Explain differences in validity where mahr is omitted, inheritance, maintenance, expiry and waiver of temporary-marriage duration.
+- [x] Cover Family Protection Act arts.20, 21 and 49 and Civil Registration Act arts.32–34.
+- [x] Record advisory opinion 7/1401/501 and Administrative Justice Court General Board decision 1708 with verification caveats.
+- [x] Add practical case checklist and structured JSON.
+- [ ] Attach official copy of decision 1708 and original advisory opinion 7/1401/501.
+- [ ] Verify current consolidated Civil Registration Act and implementing registration regulations; research decisions on disputed permanent/temporary classification, unregistered marriage proof and partial waiver of duration.
