@@ -1,0 +1,74 @@
+{
+  "id": "iran-civil-code",
+  "title_fa": "قانون مدنی ایران",
+  "jurisdiction": "IR",
+  "document_type": "law",
+  "record_status": "in_progress",
+  "content_status": "not_yet_ingested",
+  "source_verification": "pending",
+  "adoption_history": [
+    {
+      "stage": "مرحله نخست",
+      "date_label": "۱۳۰۷",
+      "coverage_note": "بخش نخست قانون در این مرحله تصویب و اجازه اجرای آن صادر شد.",
+      "status": "historical_stage_requires_primary_source_check"
+    },
+    {
+      "stage": "مرحله دوم",
+      "date_label": "۱۳۱۳",
+      "coverage_note": "بخشی از مواد قانون در این مرحله به تصویب رسید.",
+      "status": "historical_stage_requires_primary_source_check"
+    },
+    {
+      "stage": "مرحله سوم",
+      "date_label": "۱۳۱۴",
+      "coverage_note": "بخش پایانی قانون در این مرحله به تصویب رسید.",
+      "status": "historical_stage_requires_primary_source_check"
+    }
+  ],
+  "article_records": [],
+  "required_fields_per_article": [
+    "article_number",
+    "verbatim_text",
+    "legislative_stage",
+    "current_status",
+    "amendment_history",
+    "source_title",
+    "source_url",
+    "verification_date",
+    "review_note"
+  ],
+  "allowed_article_statuses": [
+    "current",
+    "amended",
+    "historical",
+    "repealed",
+    "unverified"
+  ],
+  "editorial_rules": [
+    "Never fabricate or reconstruct statutory wording.",
+    "Keep historical text immutable and store amended text as a separate version.",
+    "Do not mark an article current until its wording and amendment history have been checked against authoritative sources.",
+    "Do not hard-code a definitive article count until numbering, inserted provisions, repeals, and notes have been reconciled."
+  ],
+  "research_sources": [
+    {
+      "title": "قانون مدنی",
+      "publisher": "مرکز اسناد حقوق بشر ایران",
+      "url": "https://iranhrdc.org/fa/قانون-مدنی/",
+      "role": "secondary transcription; use as a discovery aid, not sole authority"
+    },
+    {
+      "title": "قانون مدنی ۱۳۱۳",
+      "publisher": "ویکی‌نبشته",
+      "url": "https://fa.wikisource.org/wiki/قانون_مدنی_۱۳۱۳",
+      "role": "historical legislative compilation; verify against parliamentary records"
+    },
+    {
+      "title": "متن کامل قانون مدنی",
+      "publisher": "حق‌پرور",
+      "url": "https://haghparvar.ir/laws/civil-code",
+      "role": "consolidated secondary text; verify amendments against official publications"
+    }
+  ]
+}
