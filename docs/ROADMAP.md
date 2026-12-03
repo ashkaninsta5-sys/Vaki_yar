@@ -254,3 +254,12 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Retrieve issuing-authority originals for all advisory opinions and verify number, date, case number, question, and answer.
 - [ ] Retrieve and collate the official full text of Unity Precedent No. 30.
 - [ ] Review subsequent legislation and later judicial decisions affecting legal adulthood, custody, visitation, and child maintenance.
+
+
+## Family law financial rights precedents — 2026-12-04
+- [x] Add a research dossier for unification opinion 779 on combining the contractual half-assets condition with wife's remuneration/nahleh.
+- [x] Add advisory-opinion records 7/93/1140, 7/92/1237, 7/98/1330, and 7/1403/636 with non-binding status and source-verification caveats.
+- [x] Add a structured JSON register for family financial-rights precedents.
+- [ ] Obtain and compare official full texts for every listed opinion and opinion 779; attach official publication/source metadata.
+- [ ] Complete primary-source research on dowry indexation, insolvency/installments, ojrat al-mesl, nahleh, and half-assets clause interpretation.
+- [ ] Reassess older opinions and opinions 708/722 against later legislation before marking current.
