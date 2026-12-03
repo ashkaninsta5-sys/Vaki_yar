@@ -1,0 +1,129 @@
+{
+  "title": "Spousal maintenance, iddah, marital obedience, nushuz and non-payment",
+  "collected_on": "2026-12-04",
+  "status": "research_draft_official_source_verification_pending",
+  "statutes": [
+    {
+      "name": "Civil Code",
+      "articles": [
+        1106,
+        1107,
+        1108,
+        1109,
+        1110,
+        1111,
+        1112,
+        1115,
+        1129
+      ],
+      "topics": [
+        "maintenance in permanent marriage",
+        "customary and proportionate maintenance needs",
+        "effect of unjustified refusal",
+        "maintenance during revocable divorce iddah",
+        "maintenance during irrevocable divorce/annulment and pregnancy exception",
+        "death iddah support",
+        "claim and enforcement",
+        "separate residence due to fear of harm",
+        "divorce for refusal or inability to pay maintenance"
+      ]
+    },
+    {
+      "name": "Family Protection Act 2011",
+      "articles": [
+        47,
+        53
+      ],
+      "topics": [
+        "court determination and enforcement of maintenance",
+        "criminal non-payment of current maintenance subject to ability and statutory conditions"
+      ]
+    }
+  ],
+  "advisory_opinions": [
+    {
+      "number": "7/1400/776",
+      "date": "1400/07/14",
+      "topic": "burden of proof for wife's maintenance claim",
+      "summary": "Permanent marriage establishes the basis for maintenance; nushuz is a bar and its proof is on husband. Wife need not first independently prove tamkin.",
+      "source": "https://hoshyarvakil.ir/opinion/7-1400-776/",
+      "binding": false,
+      "verification": "secondary reproduction"
+    },
+    {
+      "number": "7/1400/788",
+      "date": "1400/10/19",
+      "topic": "wife imprisoned at husband's request for debt",
+      "summary": "Non-compliance that bars maintenance must be voluntary; imprisonment due to enforcement of a debt does not by itself constitute nushuz.",
+      "source": "https://hoshyarvakil.ir/opinion/7-1400-788/",
+      "binding": false,
+      "verification": "secondary reproduction"
+    },
+    {
+      "number": "7/1400/1434",
+      "date": "1401/02/17",
+      "topic": "date from which nushuz affects maintenance after judgment to return to marital home",
+      "summary": "Court should specify whether and from what date nushuz is established; if judgment omits date, opinion presumes filing date of tamkin action. Judgment for general tamkin is treated as enforceable rather than merely declaratory.",
+      "source": "https://vakilan.net/Vots/Show/102517",
+      "binding": false,
+      "verification": "secondary reproduction"
+    },
+    {
+      "number": "7/98/979",
+      "date": "1398/07/14",
+      "topic": "current versus arrears maintenance and criminal non-payment",
+      "summary": "Criminal offense under Family Protection Act art.53 concerns current maintenance; past maintenance is ordinarily a civil claim.",
+      "source": "https://vakilan.net/Vots/Show/98337",
+      "binding": false,
+      "verification": "secondary reproduction"
+    },
+    {
+      "number": "7/1400/1145",
+      "date": "1400/12/25",
+      "topic": "effect of prior judgment on maintenance arrears and later nushuz claim",
+      "summary": "For the period adjudicated as maintenance arrears, entitlement and tamkin are covered by res judicata; ambiguity in the date of nushuz should be resolved by issuing court.",
+      "source": "https://asbahi-lawyer.ir/nazariyeh/نظریه-مشورتی-شماره-۷-۱-۱۴۰۰-۱۱۴۵-مورخ-۱۴۰۰/",
+      "binding": false,
+      "verification": "secondary reproduction"
+    },
+    {
+      "number": "7/1403/863",
+      "date": "1404/02/06",
+      "topic": "jurisdiction for adjustment of maintenance",
+      "summary": "Determination of current maintenance under art.47 is ordinarily non-monetary; arrears claim is monetary and jurisdiction depends on applicable threshold at filing.",
+      "source": "https://hoghogh.ai/advisory-opinions/a-bac60e97",
+      "binding": false,
+      "verification": "secondary reproduction"
+    },
+    {
+      "number": "7/1402/293",
+      "date": "1402/06/07",
+      "topic": "damages for failure to comply with marital obligations",
+      "summary": "Special family-law consequences govern nushuz; general civil liability rules do not automatically support a damages award against wife solely for non-compliance.",
+      "source": "https://hoghogh.ai/advisory-opinions/a-0448b3e6",
+      "binding": false,
+      "verification": "secondary reproduction"
+    }
+  ],
+  "unification_opinions": [
+    {
+      "number": "716",
+      "date": "1389/07/20",
+      "topic": "effect of proven nushuz and court permission for remarriage on wife's contractual power of attorney for divorce",
+      "holding": "Under the specific contractual condition considered, proven unjustified refusal and permission for remarriage prevent the wife's divorce agency condition from being fulfilled.",
+      "binding": true,
+      "important_limit": "This opinion is not directly about the amount or general forfeiture of maintenance.",
+      "source_urls": [
+        "https://dadyar.org/library/uniform-opinions/716-1389",
+        "https://hoghogh.ai/case-law/"
+      ],
+      "verification": "secondary full-text reproductions; official gazette copy pending"
+    }
+  ],
+  "pending": [
+    "official gazette versions of Civil Code articles 1106-1115 and 1129 and Family Protection Act articles 47 and 53",
+    "official original texts of listed advisory opinions",
+    "official full text of unification opinion 716",
+    "newer opinions on wife's right of retention, separate residence, fear of harm, iddah and maintenance claims"
+  ]
+}
