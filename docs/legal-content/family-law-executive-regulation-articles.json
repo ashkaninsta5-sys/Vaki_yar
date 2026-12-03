@@ -7,7 +7,7 @@
   "consolidationSource": "https://qavanin.ir/Law/PrintText/246563",
   "secondaryFullTextSource": "https://hoghogh.ai/laws/آیین-نامه-اجرایی-قانون-حمایت-خانواده",
   "amendmentSource": "https://hoghogh.ai/circulars/c-a8e5d783",
-  "verificationPolicy": "متن هر ماده باید با نسخه رسمی مقابله شود؛ تا پیش از آن متن null و وضعیت pending باقی می‌ماند.",
+  "verificationPolicy": "verifiedAgainstOfficialGazette is true only after comparison with the original Official Gazette image. verifiedAgainstConsolidatedQavaninPrint records visual comparison with the official consolidated Qavanin print and must not be described as original Gazette verification. verifiedAgainstAmendmentInstrument records separate comparison with an amendment instrument.",
   "articles": [
     {
       "number": 1,
@@ -488,12 +488,16 @@
     {
       "number": 47,
       "text": "الف- مجازات‌های انتظامی مشاوران خانواده در ۷ درجه به شرح زیر است:\nدرجه ۱: تذکر شفاهی؛\nدرجه ۲: توبیخ کتبی بدون درج در پرونده؛\nدرجه ۳: توبیخ کتبی با درج در پرونده؛\nدرجه ۴: محرومیت از ارتقای رتبه در نظام رتبه‌بندی به مدت یک تا دو سال یا تنزل رتبه به مدت یک سال؛\nدرجه ۵: تعلیق موقت پروانه فعالیت از سه ماه تا یک سال؛\nدرجه ۶: تعلیق موقت پروانه بیش از یک سال تا سه سال؛\nدرجه ۷: ابطال پروانه فعالیت و محرومیت دائم از مشاوره خانواده قوه قضائیه؛\nب- مجازات‌های انتظامی مدیران مراکز مشاوره در ۵ درجه به شرح زیر است:\nدرجه ۱: توبیخ کتبی با درج در پرونده؛\nدرجه ۲: محرومیت از ارتقای رتبه در نظام رتبه‌بندی به مدت یک تا دو سال یا تنزل رتبه به مدت یک سال؛\nدرجه ۳: تعطیلی مرکز مشاوره از سه ماه تا یک سال؛\nدرجه ۴: تعطیلی مرکز مشاوره بیش از یک سال تا دو سال؛\nدرجه ۵: ابطال مجوز مرکز مشاوره؛\nموارد تخلف مشاوران خانواده و مدیران مراکز مشاوره و انطباق متناسب آنها با مجازات‌های مذکور به موجب دستورالعملی است که به تصویب رئیس قوه قضائیه می‌رسد. تا تصویب دستورالعمل مذکور، موارد تخلف و مجازات‌ها بر اساس ماده ۴۷ آیین‌نامه اجرایی قانون حمایت خانواده، مصوب ۱۳۹۳ خواهد بود.\nتبصره: مرجع رسیدگی به صدور حکم در خصوص تخلفات، دادسرا و دادگاه‌های بدوی و تجدیدنظر مرکز امور مشاوران می‌باشد.",
-      "notes": [],
+      "notes": [
+        "اصلاحی ۱۴۰۲/۰۷/۰۸؛ اصلاحیه شش‌بندی، مجازات‌های انتظامی مشاوران را در ۷ درجه و مدیران مراکز را در ۵ درجه طبقه‌بندی کرده است. تا تصویب دستورالعمل جدید، موارد تخلف و مجازات‌ها طبق ماده ۴۷ آیین‌نامه ۱۳۹۳ اعمال می‌شود."
+      ],
       "status": "amended",
       "changeDate": "1402/07/08",
-      "source": "https://qavanin.ir/Law/PrintText/246563",
+      "source": "https://hoghogh.ai/circulars/c-a8e5d783",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "متن اصلاحی ماده ۴۷ با متن کامل اصلاحیه مورخ ۱۴۰۲/۰۷/۰۸ و نسخه چاپی تنقیحی Qavanin مقابله شد. اصل انتشار اصلاحیه در روزنامه رسمی در این مرحله به‌صورت تصویری بررسی نشده است.",
+      "verifiedAgainstConsolidatedQavaninPrint": true,
+      "verifiedAgainstAmendmentInstrument": true
     },
     {
       "number": 48,
@@ -503,7 +507,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 49,
@@ -513,7 +518,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 50,
@@ -523,7 +529,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 51,
@@ -533,7 +540,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 52,
@@ -543,7 +551,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 53,
@@ -553,7 +562,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 54,
@@ -563,7 +573,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 55,
@@ -573,7 +584,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 56,
@@ -583,7 +595,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 57,
@@ -593,7 +606,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 58,
@@ -603,7 +617,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 59,
@@ -613,7 +628,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 60,
@@ -623,7 +639,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 61,
@@ -633,7 +650,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 62,
@@ -643,7 +661,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 63,
@@ -653,7 +672,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 64,
@@ -663,7 +683,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 65,
@@ -673,7 +694,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 66,
@@ -683,7 +705,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 67,
@@ -693,7 +716,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 68,
@@ -703,7 +727,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     },
     {
       "number": 69,
@@ -713,7 +738,8 @@
       "changeDate": null,
       "source": "https://qavanin.ir/Law/PrintText/246563",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "verificationNote": "با تصویر نسخه چاپی تنقیحی رسمی Qavanin، صفحات ۶ و ۷ از ۷، مقابله شد؛ این مقابله، تأیید با اصل روزنامه رسمی محسوب نمی‌شود.",
+      "verifiedAgainstConsolidatedQavaninPrint": true
     }
   ],
   "lastTranscribedRange": "1-69",
@@ -748,26 +774,9 @@
       24,
       25,
       27,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37,
-      38,
-      39,
-      40,
-      41,
-      42,
-      43,
-      44,
-      45,
-      46
+      29
     ],
-    "officialGazetteVerifiedCount": 43,
+    "officialGazetteVerifiedCount": 26,
     "officialGazetteSource": "NATLEX reproduction of Official Gazette Special Issue 755 dated 1393/11/30",
     "lastImageAudit": {
       "pages": [
@@ -800,6 +809,53 @@
       },
       "article31Correction": "معلق خواهد ماند",
       "article10Status": "Textually matched to amendment no. 9000/42125/100 dated 1402/07/08; original Gazette image still pending"
-    }
+    },
+    "consolidatedQavaninPrintVerifiedArticles": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "consolidatedQavaninPrintVerifiedCount": 40,
+    "amendmentTextVerifiedArticles": [
+      10,
+      47
+    ]
   }
 }
