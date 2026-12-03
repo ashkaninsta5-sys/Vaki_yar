@@ -97,7 +97,7 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Add article-by-article analysis for Articles 40–48: [family-law-articles-040-048-custody-pension-fa.md](legal-content/family-law-articles-040-048-custody-pension-fa.md).
 - [x] Cover custody enforcement, best interests, relocation and travel abroad, post-death custody, child assets, child support enforcement, and survivor benefits.
 - [ ] Add article-by-article analysis for Articles 49–56 (criminal provisions).
-- [ ] Review the executive regulation under Article 57 and repeals under Article 58.
+- [x] Add a dedicated review of Articles 57-58 and the 69-article Family Protection Law executive regulation: [family-law-articles-057-058-and-executive-regulation-fa.md](legal-content/family-law-articles-057-058-and-executive-regulation-fa.md).
 - [ ] Verify current pension-fund and Social Security rules against the survivor-benefit provisions in Article 48.
 
 
@@ -107,3 +107,11 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Flag grading, monetary fine adjustment, and transitional case-law checks against the current Penal Code.
 - [ ] Add and review the executive regulation under Article 57 and the repeal inventory under Article 58.
 - [ ] Verify all 58 articles and amendments against Official Gazette images and authoritative current sources.
+
+
+## Family Protection Law closing provisions and executive regulation (2026-12-04)
+- [x] Analyze Articles 57 and 58 and catalogue the repealed enactments and the express saving for بند «ب» تبصره ۶ قانون اصلاح مقررات مربوط به طلاق.
+- [x] Catalogue the 69-article, 10-note executive regulation (1393/11/27) and its visible amendments/repeals in the Qavanin print: Articles 10, 32, 33, 34, 36 and 47 amended 1402/07/08; Articles 14 and 15 repealed 1400/06/07; Article 34 note added 1402/07/08.
+- [x] Add dedicated research file: [family-law-articles-057-058-and-executive-regulation-fa.md](legal-content/family-law-articles-057-058-and-executive-regulation-fa.md).
+- [ ] Ingest all 69 regulation articles and 10 notes into structured, versioned data and verify against official publication images.
+- [ ] Reconcile all 58 statute articles, amendments, regulations, and current judicial interpretations against primary sources.
