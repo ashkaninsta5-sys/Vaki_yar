@@ -1,0 +1,123 @@
+{
+  "title": "Dowry, insolvency, installments and exempt assets",
+  "collected_on": "2026-12-04",
+  "status": "research_draft_official_source_verification_pending",
+  "legal_framework": {
+    "statute": "Law on Enforcement of Financial Judgments 2015",
+    "key_articles": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      16,
+      18,
+      24
+    ],
+    "principles": [
+      "Insolvency means inability to pay except through exempt assets",
+      "Proof burden depends on prior solvency and whether assets were received/acquired for the debt",
+      "Debtor must disclose assets, accounts, receivables and transfers during the preceding year",
+      "Installment judgment does not automatically bar execution against later-discovered assets",
+      "Exempt assets are limited to statutory categories and conditions"
+    ]
+  },
+  "opinions": [
+    {
+      "number": "7/1402/554",
+      "date": "1402/08/29",
+      "topic": "garnishment of wages after installment judgment for dowry",
+      "summary": "Installment judgment does not bar lawful garnishment of wages under Civil Execution Act arts.96 and 98; deductions may be accounted for as part of installments within statutory limits.",
+      "source": "https://asbahi-lawyer.ir/nazariyeh/نظریه-مشورتی-شماره-۷-۱-۱۴۰۲-۵۵۴-مورخ-۱۴۰۲/",
+      "binding": false,
+      "verification": "secondary reproduction; official text pending"
+    },
+    {
+      "number": "7/1401/926",
+      "date": "1401/10/26",
+      "topic": "later-discovered property after installment settlement/report",
+      "summary": "If the agreement merely reflects installment payment based on debtor's financial situation, later-discovered assets may be used for the unpaid balance; if parties intended to make the entire debt unconditionally deferred, only matured installments may be enforceable. Interpret the actual settlement wording and intent.",
+      "source": "https://asbahi-lawyer.ir/nazariyeh/نظریه-مشورتی-شماره-۷-۱-۱۴۰۱-۹۲۶-مورخ-۱۴۰۱/",
+      "binding": false,
+      "verification": "secondary reproduction; official text pending"
+    },
+    {
+      "number": "7/1400/1319",
+      "date": "1400 (exact date pending)",
+      "topic": "insolvency from overdue installments",
+      "summary": "A fresh insolvency/installment claim for overdue installments is not barred if financial circumstances have changed; burden of proof rests on claimant.",
+      "source": "https://hoshyarvakil.ir/opinion/7-1400-1319/",
+      "binding": false,
+      "verification": "secondary reproduction; exact date and official text pending"
+    },
+    {
+      "number": "7/1403/1108",
+      "date": "1404/04/22",
+      "topic": "property seizure after installment judgment and overdue installments",
+      "summary": "Installment judgment does not prevent seizure for the unpaid balance; if seized property covers overdue installments, detention under art.3 is unavailable to that extent.",
+      "source": "https://hoghogh.ai/advisory-opinions/a-8b43d11d",
+      "binding": false,
+      "verification": "secondary reproduction; official text pending"
+    },
+    {
+      "number": "7/1405/113",
+      "date": "1405/05/17",
+      "topic": "seizure of later-discovered property after agreed installment payments",
+      "summary": "Under note 1 art.11 and art.10 of the 2020 implementing regulation, installment judgment does not bar recovery of unpaid balance from later-discovered assets, subject to exempt assets.",
+      "source": "https://hoshyarvakil.ir/opinion/7-1405-113/",
+      "binding": false,
+      "verification": "secondary reproduction; official text pending"
+    },
+    {
+      "number": "7/1404/532",
+      "date": "1404 (exact date pending)",
+      "topic": "effect of insolvency judgment across multiple enforcement titles between same parties",
+      "summary": "Secondary reproduction discusses art.18 of the 2020 implementing regulation and possible extension of installment arrangements across judgments between the same parties; official text and exact date required.",
+      "source": "https://hoghogh.ai/advisory-opinions/a-d56b6055",
+      "binding": false,
+      "verification": "lead only; full official text pending"
+    }
+  ],
+  "statutes_and_regulations": [
+    {
+      "name": "Civil Code art.1082 note",
+      "topic": "indexation of cash dowry",
+      "status": "principle recorded; current official text and formula require validation"
+    },
+    {
+      "name": "Executive Regulation of note to Civil Code art.1082",
+      "date": "1377/02/13",
+      "topic": "calculation of cash dowry using annual CPI",
+      "status": "amendments and current official formula require validation"
+    },
+    {
+      "name": "Law on Enforcement of Financial Judgments art.24",
+      "topic": "exempt assets",
+      "status": "statutory categories summarized; official text comparison pending"
+    }
+  ],
+  "pending": [
+    "official full text of all listed advisory opinions",
+    "exact dates for opinions 7/1400/1319 and 7/1404/532",
+    "current official implementing regulation dated 1399/06/18",
+    "official CPI series and cash-dowry calculation exceptions",
+    "verified unification opinions on insolvency and burden of proof",
+    "case-specific application of exempt assets art.24"
+  ],
+  "checklist": [
+    "identify nature of dowry",
+    "review marriage deed and marriage date",
+    "determine independent claim versus divorce ancillary claim",
+    "check enforcement notice and service date",
+    "check 30-day insolvency filing period and complete asset disclosure",
+    "review burden of proof under art.7",
+    "review installments or settlement terms",
+    "check later-discovered assets and wage garnishment",
+    "classify claimed exempt assets under art.24",
+    "consider adjustment or insolvency for overdue installments"
+  ]
+}
