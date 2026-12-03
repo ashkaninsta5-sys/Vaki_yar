@@ -237,3 +237,10 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Perform visual collation against clear original Official Gazette pages; current OCR/secondary text is not image-verified.
 - [x] Complete the separate 1399 executive regulation (28 articles, 6 notes) in structured JSON and Persian analysis.\n- [x] Transcribe Articles 1-20 and four notes into structured JSON; add separate Persian analyses for Articles 1-10 and 11-20.\n- [x] Transcribe Articles 21-28 and the remaining two notes; validate all 28 articles and 6 notes.\n- [ ] Complete final Official Gazette image collation and resolve secondary-source textual discrepancies.
 - [ ] Add relevant Supreme Court unification decisions, advisory opinions, and cross-references after source verification.
+
+## Financial judgments enforcement — judicial precedents and advisory opinions
+- [x] Add an initial structured register of directly relevant Supreme Court General Board unity precedents (Nos. 774 and 817), with dates, holdings, legal effects, article links, and source URLs; official-gazette image verification remains pending.
+- [x] Add an initial structured selection of 16 advisory opinions related to the 1394 Financial Judgments Enforcement Act, covering Articles 3, 11, 13, 15, 21, 22, 23 and related enforcement issues; the collection is explicitly non-exhaustive and advisory opinions are distinguished from binding unity precedents.
+- [x] Add a Persian research dossier explaining holdings, practical implications, hierarchy of authority, and verification cautions.
+- [ ] Continue topic-by-topic retrieval for all 28 articles of the 1399 regulation, especially exemptions from execution, security, leave, and seizure issues.
+- [ ] Verify each precedent and advisory opinion against the official publication or issuing authority and add official identifiers/URLs; secondary-source transcription is not final verification.
