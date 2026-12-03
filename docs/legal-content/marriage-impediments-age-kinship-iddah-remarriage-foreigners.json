@@ -1,0 +1,182 @@
+{
+  "title": "Marriage impediments and statutory requirements under Iranian law",
+  "collected_on": "2026-12-04",
+  "status": "research_draft_official_source_verification_pending",
+  "statutes": [
+    {
+      "name": "Civil Code",
+      "articles": [
+        1034,
+        1035,
+        1036,
+        1037,
+        1038,
+        1039,
+        1040
+      ],
+      "topics": [
+        "engagement, gifts, medical certificate; arts.1036 and 1039 repealed"
+      ]
+    },
+    {
+      "name": "Civil Code",
+      "articles": [
+        1041,
+        1042,
+        1043,
+        1044
+      ],
+      "topics": [
+        "minimum age, court assessment of best interests, father's or paternal grandfather's permission; art.1042 repealed"
+      ]
+    },
+    {
+      "name": "Civil Code",
+      "articles": [
+        1045,
+        1046,
+        1047,
+        1048,
+        1049
+      ],
+      "topics": [
+        "consanguinity, breastfeeding kinship, affinity, two sisters and wife's niece"
+      ]
+    },
+    {
+      "name": "Civil Code",
+      "articles": [
+        1050,
+        1051,
+        1052,
+        1053,
+        1054,
+        1055,
+        1056,
+        1057,
+        1058
+      ],
+      "topics": [
+        "marriage during existing marriage or waiting period, li'an, ihram, adultery, triple and nine divorces"
+      ]
+    },
+    {
+      "name": "Civil Code",
+      "articles": [
+        1059,
+        1060,
+        1061
+      ],
+      "topics": [
+        "religious impediment, Iranian woman marrying foreign national, special public-service permissions"
+      ]
+    },
+    {
+      "name": "Family Protection Act 2011",
+      "articles": [
+        4,
+        50,
+        56
+      ],
+      "topics": [
+        "family court jurisdiction, criminal sanction for violation of art.1041, notary restriction re registration"
+      ]
+    },
+    {
+      "name": "Family Protection Act 1975",
+      "articles": [
+        16,
+        17
+      ],
+      "topics": [
+        "judicial permission for polygamy, provisions remaining effective to the extent not repealed or inconsistent"
+      ]
+    },
+    {
+      "name": "Law on observance of personal status of non-Shia Iranians in courts 1933",
+      "articles": [
+        1
+      ],
+      "topics": [
+        "recognized non-Shia personal status rules in marriage and divorce subject to public-order exception"
+      ]
+    },
+    {
+      "name": "Law on personal status cases of Zoroastrian, Jewish and Christian Iranians 1993",
+      "articles": [
+        1
+      ],
+      "topics": [
+        "mandatory observance of recognized religious customs and rules"
+      ]
+    }
+  ],
+  "advisory_opinions": [
+    {
+      "number": "2302/7",
+      "date": "1374/05/28",
+      "topic": "guardian permission for marriage of recognized religious minorities",
+      "summary": "Where the recognized religious minority's established rules do not require guardian permission, those rules are followed under the 1933 personal-status law.",
+      "binding": false,
+      "source": "https://law-ir.ir/advisory-opinions/cat/1374/",
+      "verification": "secondary legal database; original official copy pending"
+    },
+    {
+      "number": "4023/7",
+      "date": "1375/06/29",
+      "topic": "state permission for Iranian woman marrying foreign national",
+      "summary": "Permission is required by Civil Code art.1060, but the advisory opinion states it is not a condition of validity of the marriage contract; registration and legal consequences of non-compliance are separate questions.",
+      "binding": false,
+      "source": "https://law-ir.ir/advisory-opinions/cat/1374/",
+      "verification": "secondary legal database; official original pending"
+    },
+    {
+      "number": "7/92/653",
+      "date": "1392/04/12",
+      "topic": "continuing validity of art.16 and first part of art.17 of Family Protection Act 1975",
+      "summary": "The advisory opinion states that the 2011 Family Protection Act did not repeal art.16 and the first part of art.17 of the 1975 Act; family court may grant permission for a second marriage where one of art.16 grounds is established.",
+      "binding": false,
+      "source": "https://hoghogh.ai/advisory-opinions/a-ff41c269",
+      "verification": "secondary reproduction; original official copy pending"
+    },
+    {
+      "number": "7/96/1576",
+      "date": "1396/07/11",
+      "topic": "judicial determination of non-compliance as a ground for permission to remarry",
+      "summary": "The opinion confirms art.16 of the 1975 Act remains effective to the extent not repealed or inconsistent; non-compliance relied on as a ground must be judicially established or supported by a court order requiring compliance.",
+      "binding": false,
+      "source": "https://vakilan.net/Vots/Show/93052",
+      "verification": "published advisory opinion page; original official archival copy pending"
+    }
+  ],
+  "other_decisions": [
+    {
+      "number": "37",
+      "date": "1363/09/19",
+      "body": "General Board of Supreme Court, subsequently approved in the 1993 statute",
+      "topic": "personal status of recognized non-Shia Iranians",
+      "summary": "The 1993 statute adopted the substance of this unification decision, requiring courts to observe established religious customs and rules in personal-status matters, subject to public-order rules.",
+      "binding": true,
+      "source": "https://law-ir.ir/law/cat/795/",
+      "verification": "statutory text reproduction available; official gazette copy pending"
+    }
+  ],
+  "practical_rules": [
+    "Engagement does not create marriage; either party may decline before the marriage contract (art.1035).",
+    "Art.1041 requires both guardian permission and court assessment of best interests for marriage below 13 solar years for girls and 15 for boys.",
+    "Art.1043 and 1044 separately regulate permission for marriage of a virgin daughter and exceptions; do not conflate with art.1041.",
+    "All five statutory requirements in art.1046 must be established for breastfeeding kinship to create a marriage impediment.",
+    "Art.1047 lists permanent affinity impediments; for stepdaughters, consummation with the mother is a statutory condition.",
+    "Art.1048 prohibits simultaneous marriage to two sisters even if one marriage is temporary; art.1049 allows marriage to wife's niece only with wife's permission.",
+    "Under arts.1050-1051, knowledge, ignorance and consummation affect both invalidity and permanent prohibition.",
+    "Art.1060 requires state permission for Iranian woman marrying foreign national; advisory opinion 4023/7 says this permission is not a condition of validity, but registration and sanctions must be assessed separately.",
+    "Art.16 of the 1975 Family Protection Act remains effective to the extent not repealed or inconsistent, according to advisory opinions 7/92/653 and 7/96/1576.",
+    "Recognized non-Shia Iranian personal-status rules must be examined under the 1933 and 1993 statutes, subject to public-order limits."
+  ],
+  "pending": [
+    "official consolidated Civil Code text arts.1034-1061",
+    "official originals of advisory opinions 2302/7, 4023/7, 7/92/653 and 7/96/1576",
+    "current administrative implementation of marriage permits for Iranian women marrying foreign nationals",
+    "verified case law on breastfeeding kinship, marriage during iddah, permanent prohibition, art.1043 and permission for second marriage"
+  ]
+}
