@@ -91,3 +91,11 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Add article-by-article analysis for Articles 40–48 (custody, visitation, child support, survivor pension).
 - [ ] Add article-by-article analysis for Articles 49–56 (criminal provisions).
 - [ ] Verify amendments, executive regulations, and judicial interpretations against official sources.
+
+
+## Family Protection Law custody and survivor benefits progress (2026-12-04)
+- [x] Add article-by-article analysis for Articles 40–48: [family-law-articles-040-048-custody-pension-fa.md](legal-content/family-law-articles-040-048-custody-pension-fa.md).
+- [x] Cover custody enforcement, best interests, relocation and travel abroad, post-death custody, child assets, child support enforcement, and survivor benefits.
+- [ ] Add article-by-article analysis for Articles 49–56 (criminal provisions).
+- [ ] Review the executive regulation under Article 57 and repeals under Article 58.
+- [ ] Verify current pension-fund and Social Security rules against the survivor-benefit provisions in Article 48.
