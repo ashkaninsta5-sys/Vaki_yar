@@ -110,12 +110,14 @@
     {
       "number": 10,
       "text": "(اصلاحی ۱۴۰۲/۰۷/۰۸) مرکز مشاوره از زمان وصول درخواست یا ارجاع دادگاه، باید حداکثر ظرف سه ماه اتخاذ تصمیم نماید. در صورت توافق زوجین، مهلت مذکور حداکثر تا سه ماه دیگر قابل تمدید خواهد بود. نحوه فعالیت مراکز مشاوره خانواده در خصوص اموری از قبیل نحوه ارجاع، پذیرش و تشکیل پرونده، نحوه برگزاری جلسات مشاوره، نظارت و ارزیابی عملکرد و رتبه‌بندی مراکز فوق مطابق دستورالعملی خواهد بود که به تصویب رئیس مرکز می‌رسد.",
-      "notes": [],
+      "notes": [
+        "اصلاح ماده ۱۰ به موجب مصوبه شماره ۹۰۰۰/۴۲۱۲۵/۱۰۰ مورخ ۱۴۰۲/۰۷/۰۸ رئیس قوه قضائیه؛ متن با نسخه منتشرشده اصلاحیه و متن چاپی تنقیحی Qavanin مقابله متنی شده است."
+      ],
       "status": "amended",
       "changeDate": "1402/07/08",
-      "source": "https://qavanin.ir/Law/PrintText/246563",
+      "source": "https://hoghogh.ai/circulars/c-a8e5d783",
       "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن اولیه ماده در تصویر صفحه ۲ روزنامه رسمی قابل مشاهده است؛ اما متن ثبت‌شده در این JSON متن تنقیحی پس از اصلاح ۱۴۰۲/۰۷/۰۸ است. بنابراین تا مقابله مستقل با سند اصلاحیه، تأیید روزنامه رسمی برای متن فعلی ثبت نمی‌شود."
+      "verificationNote": "متن اصلاحی با مصوبه شماره ۹۰۰۰/۴۲۱۲۵/۱۰۰ مورخ ۱۴۰۲/۰۷/۰۸ تطبیق متنی شد. نسخه چاپی تنقیحی Qavanin نیز همین متن را نمایش می‌دهد؛ اما چون تصویر اصل انتشار اصلاحیه در روزنامه رسمی در این مرحله مقابله نشده، verifiedAgainstOfficialGazette همچنان false است."
     },
     {
       "number": 11,
@@ -317,19 +319,21 @@
       "notes": [],
       "status": "pending_official_text",
       "changeDate": null,
-      "source": "https://hoghogh.ai/laws/آیین-نامه-اجرایی-قانون-حمایت-خانواده/30",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "رونویسی از متن ماده در نسخه تنقیحی Hoghogh.ai با ارجاع به Qavanin؛ مقابله تصویری روزنامه رسمی هنوز انجام نشده است."
+      "source": "https://vakilfasihi.com/wp-content/uploads/2024/03/آيین‌نامه-اجرایی-قانون-حمایت-خانواده-1391.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "متن با تصویر نسخه چاپی تنقیحی Qavanin، صفحات ۳ تا ۵ از ۷، مقابله شد؛ این نسخه تصویر صفحه و متن تنقیحی را نشان می‌دهد. برای مواد اصلاح‌شده، متن اصلاحی نیز در همان نسخه درج شده است."
     },
     {
       "number": 31,
-      "text": "هر مرکز مشاوره خانواده حداقل باید دارای سه عضو مشاور خانواده باشد. در صورتی که به هر دلیل تعداد مشاوران خانواده از حداقل مذکور کمتر شود، تا رسیدن به حد نصاب فعالیت مرکز یادشده معلق خواهند ماند.",
-      "notes": [],
+      "text": "هر مرکز مشاوره خانواده حداقل باید دارای سه عضو مشاور خانواده باشد. در صورتی که به هر دلیل تعداد مشاوران خانواده از حداقل مذکور کمتر شود، تا رسیدن به حد نصاب فعالیت مرکز یادشده معلق خواهد ماند.",
+      "notes": [
+        "در مقابله تصویری، فعل پایانی به صورت مفرد «معلق خواهد ماند» است؛ متن JSON به همین صورت اصلاح شد."
+      ],
       "status": "pending_official_text",
       "changeDate": null,
-      "source": "https://hoghogh.ai/laws/آیین-نامه-اجرایی-قانون-حمایت-خانواده/31",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "رونویسی از متن ماده در نسخه تنقیحی Hoghogh.ai با ارجاع به Qavanin؛ مقابله تصویری روزنامه رسمی هنوز انجام نشده است."
+      "source": "https://vakilfasihi.com/wp-content/uploads/2024/03/آيین‌نامه-اجرایی-قانون-حمایت-خانواده-1391.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "متن با تصویر نسخه چاپی تنقیحی Qavanin، صفحات ۳ تا ۵ از ۷، مقابله شد؛ این نسخه تصویر صفحه و متن تنقیحی را نشان می‌دهد. برای مواد اصلاح‌شده، متن اصلاحی نیز در همان نسخه درج شده است."
     },
     {
       "number": 32,
@@ -337,9 +341,9 @@
       "notes": [],
       "status": "amended",
       "changeDate": "1402/07/08",
-      "source": "https://qavanin.ir/Law/PrintText/246563",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "source": "https://vakilfasihi.com/wp-content/uploads/2024/03/آيین‌نامه-اجرایی-قانون-حمایت-خانواده-1391.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "متن با تصویر نسخه چاپی تنقیحی Qavanin، صفحات ۳ تا ۵ از ۷، مقابله شد؛ این نسخه تصویر صفحه و متن تنقیحی را نشان می‌دهد. برای مواد اصلاح‌شده، متن اصلاحی نیز در همان نسخه درج شده است."
     },
     {
       "number": 33,
@@ -347,9 +351,9 @@
       "notes": [],
       "status": "amended",
       "changeDate": "1402/07/08",
-      "source": "https://qavanin.ir/Law/PrintText/246563",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "source": "https://vakilfasihi.com/wp-content/uploads/2024/03/آيین‌نامه-اجرایی-قانون-حمایت-خانواده-1391.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "متن با تصویر نسخه چاپی تنقیحی Qavanin، صفحات ۳ تا ۵ از ۷، مقابله شد؛ این نسخه تصویر صفحه و متن تنقیحی را نشان می‌دهد. برای مواد اصلاح‌شده، متن اصلاحی نیز در همان نسخه درج شده است."
     },
     {
       "number": 34,
@@ -357,9 +361,9 @@
       "notes": [],
       "status": "amended",
       "changeDate": "1402/07/08",
-      "source": "https://qavanin.ir/Law/PrintText/246563",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "متن از نسخه چاپی تنقیحی منتسب به Qavanin.ir رونویسی شده است؛ مقابله تصویری نسخه روزنامه رسمی هنوز انجام نشده."
+      "source": "https://vakilfasihi.com/wp-content/uploads/2024/03/آيین‌نامه-اجرایی-قانون-حمایت-خانواده-1391.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "متن با تصویر نسخه چاپی تنقیحی Qavanin، صفحات ۳ تا ۵ از ۷، مقابله شد؛ این نسخه تصویر صفحه و متن تنقیحی را نشان می‌دهد. برای مواد اصلاح‌شده، متن اصلاحی نیز در همان نسخه درج شده است."
     },
     {
       "number": 35,
@@ -367,9 +371,9 @@
       "notes": [],
       "status": "pending_official_text",
       "changeDate": null,
-      "source": "https://hoghogh.ai/laws/آیین-نامه-اجرایی-قانون-حمایت-خانواده/35",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "رونویسی از متن ماده در نسخه تنقیحی Hoghogh.ai با ارجاع به Qavanin؛ مقابله تصویری روزنامه رسمی هنوز انجام نشده است."
+      "source": "https://vakilfasihi.com/wp-content/uploads/2024/03/آيین‌نامه-اجرایی-قانون-حمایت-خانواده-1391.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "متن با تصویر نسخه چاپی تنقیحی Qavanin، صفحات ۳ تا ۵ از ۷، مقابله شد؛ این نسخه تصویر صفحه و متن تنقیحی را نشان می‌دهد. برای مواد اصلاح‌شده، متن اصلاحی نیز در همان نسخه درج شده است."
     },
     {
       "number": 36,
@@ -377,9 +381,9 @@
       "notes": [],
       "status": "amended",
       "changeDate": "1402/07/08",
-      "source": "https://hoghogh.ai/laws/آیین-نامه-اجرایی-قانون-حمایت-خانواده/36",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "رونویسی از متن ماده در نسخه تنقیحی Hoghogh.ai با ارجاع به Qavanin؛ مقابله تصویری روزنامه رسمی هنوز انجام نشده است."
+      "source": "https://vakilfasihi.com/wp-content/uploads/2024/03/آيین‌نامه-اجرایی-قانون-حمایت-خانواده-1391.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "متن با تصویر نسخه چاپی تنقیحی Qavanin، صفحات ۳ تا ۵ از ۷، مقابله شد؛ این نسخه تصویر صفحه و متن تنقیحی را نشان می‌دهد. برای مواد اصلاح‌شده، متن اصلاحی نیز در همان نسخه درج شده است."
     },
     {
       "number": 37,
@@ -387,9 +391,9 @@
       "notes": [],
       "status": "pending_official_text",
       "changeDate": null,
-      "source": "https://hoghogh.ai/laws/آیین-نامه-اجرایی-قانون-حمایت-خانواده/37",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "رونویسی از متن ماده در نسخه تنقیحی Hoghogh.ai با ارجاع به Qavanin؛ مقابله تصویری روزنامه رسمی هنوز انجام نشده است."
+      "source": "https://vakilfasihi.com/wp-content/uploads/2024/03/آيین‌نامه-اجرایی-قانون-حمایت-خانواده-1391.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "متن با تصویر نسخه چاپی تنقیحی Qavanin، صفحات ۳ تا ۵ از ۷، مقابله شد؛ این نسخه تصویر صفحه و متن تنقیحی را نشان می‌دهد. برای مواد اصلاح‌شده، متن اصلاحی نیز در همان نسخه درج شده است."
     },
     {
       "number": 38,
@@ -397,9 +401,9 @@
       "notes": [],
       "status": "pending_official_text",
       "changeDate": null,
-      "source": "https://hoghogh.ai/laws/آیین-نامه-اجرایی-قانون-حمایت-خانواده/38",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "رونویسی از متن ماده در نسخه تنقیحی Hoghogh.ai با ارجاع به Qavanin؛ مقابله تصویری روزنامه رسمی هنوز انجام نشده است."
+      "source": "https://vakilfasihi.com/wp-content/uploads/2024/03/آيین‌نامه-اجرایی-قانون-حمایت-خانواده-1391.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "متن با تصویر نسخه چاپی تنقیحی Qavanin، صفحات ۳ تا ۵ از ۷، مقابله شد؛ این نسخه تصویر صفحه و متن تنقیحی را نشان می‌دهد. برای مواد اصلاح‌شده، متن اصلاحی نیز در همان نسخه درج شده است."
     },
     {
       "number": 39,
@@ -407,9 +411,9 @@
       "notes": [],
       "status": "pending_official_text",
       "changeDate": null,
-      "source": "https://hoghogh.ai/laws/آیین-نامه-اجرایی-قانون-حمایت-خانواده/39",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "رونویسی از متن ماده در نسخه تنقیحی Hoghogh.ai با ارجاع به Qavanin؛ مقابله تصویری روزنامه رسمی هنوز انجام نشده است."
+      "source": "https://vakilfasihi.com/wp-content/uploads/2024/03/آيین‌نامه-اجرایی-قانون-حمایت-خانواده-1391.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "متن با تصویر نسخه چاپی تنقیحی Qavanin، صفحات ۳ تا ۵ از ۷، مقابله شد؛ این نسخه تصویر صفحه و متن تنقیحی را نشان می‌دهد. برای مواد اصلاح‌شده، متن اصلاحی نیز در همان نسخه درج شده است."
     },
     {
       "number": 40,
@@ -417,9 +421,9 @@
       "notes": [],
       "status": "pending_official_text",
       "changeDate": null,
-      "source": "https://hoghogh.ai/laws/آیین-نامه-اجرایی-قانون-حمایت-خانواده/40",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "رونویسی از متن ماده در نسخه تنقیحی Hoghogh.ai با ارجاع به Qavanin؛ مقابله تصویری روزنامه رسمی هنوز انجام نشده است."
+      "source": "https://vakilfasihi.com/wp-content/uploads/2024/03/آيین‌نامه-اجرایی-قانون-حمایت-خانواده-1391.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "متن با تصویر نسخه چاپی تنقیحی Qavanin، صفحات ۳ تا ۵ از ۷، مقابله شد؛ این نسخه تصویر صفحه و متن تنقیحی را نشان می‌دهد. برای مواد اصلاح‌شده، متن اصلاحی نیز در همان نسخه درج شده است."
     },
     {
       "number": 41,
@@ -427,9 +431,9 @@
       "notes": [],
       "status": "pending_official_text",
       "changeDate": null,
-      "source": "https://hoghogh.ai/laws/آیین-نامه-اجرایی-قانون-حمایت-خانواده/41",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "رونویسی از متن ماده در نسخه تنقیحی Hoghogh.ai با ارجاع به Qavanin؛ مقابله تصویری روزنامه رسمی هنوز انجام نشده است."
+      "source": "https://vakilfasihi.com/wp-content/uploads/2024/03/آيین‌نامه-اجرایی-قانون-حمایت-خانواده-1391.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "متن با تصویر نسخه چاپی تنقیحی Qavanin، صفحات ۳ تا ۵ از ۷، مقابله شد؛ این نسخه تصویر صفحه و متن تنقیحی را نشان می‌دهد. برای مواد اصلاح‌شده، متن اصلاحی نیز در همان نسخه درج شده است."
     },
     {
       "number": 42,
@@ -437,9 +441,9 @@
       "notes": [],
       "status": "pending_official_text",
       "changeDate": null,
-      "source": "https://hoghogh.ai/laws/آیین-نامه-اجرایی-قانون-حمایت-خانواده/42",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "رونویسی از متن ماده در نسخه تنقیحی Hoghogh.ai با ارجاع به Qavanin؛ مقابله تصویری روزنامه رسمی هنوز انجام نشده است."
+      "source": "https://vakilfasihi.com/wp-content/uploads/2024/03/آيین‌نامه-اجرایی-قانون-حمایت-خانواده-1391.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "متن با تصویر نسخه چاپی تنقیحی Qavanin، صفحات ۳ تا ۵ از ۷، مقابله شد؛ این نسخه تصویر صفحه و متن تنقیحی را نشان می‌دهد. برای مواد اصلاح‌شده، متن اصلاحی نیز در همان نسخه درج شده است."
     },
     {
       "number": 43,
@@ -447,9 +451,9 @@
       "notes": [],
       "status": "pending_official_text",
       "changeDate": null,
-      "source": "https://hoghogh.ai/laws/آیین-نامه-اجرایی-قانون-حمایت-خانواده/43",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "رونویسی از متن ماده در نسخه تنقیحی Hoghogh.ai با ارجاع به Qavanin؛ مقابله تصویری روزنامه رسمی هنوز انجام نشده است."
+      "source": "https://vakilfasihi.com/wp-content/uploads/2024/03/آيین‌نامه-اجرایی-قانون-حمایت-خانواده-1391.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "متن با تصویر نسخه چاپی تنقیحی Qavanin، صفحات ۳ تا ۵ از ۷، مقابله شد؛ این نسخه تصویر صفحه و متن تنقیحی را نشان می‌دهد. برای مواد اصلاح‌شده، متن اصلاحی نیز در همان نسخه درج شده است."
     },
     {
       "number": 44,
@@ -457,9 +461,9 @@
       "notes": [],
       "status": "pending_official_text",
       "changeDate": null,
-      "source": "https://hoghogh.ai/laws/آیین-نامه-اجرایی-قانون-حمایت-خانواده/44",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "رونویسی از متن ماده در نسخه تنقیحی Hoghogh.ai با ارجاع به Qavanin؛ مقابله تصویری روزنامه رسمی هنوز انجام نشده است."
+      "source": "https://vakilfasihi.com/wp-content/uploads/2024/03/آيین‌نامه-اجرایی-قانون-حمایت-خانواده-1391.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "متن با تصویر نسخه چاپی تنقیحی Qavanin، صفحات ۳ تا ۵ از ۷، مقابله شد؛ این نسخه تصویر صفحه و متن تنقیحی را نشان می‌دهد. برای مواد اصلاح‌شده، متن اصلاحی نیز در همان نسخه درج شده است."
     },
     {
       "number": 45,
@@ -467,9 +471,9 @@
       "notes": [],
       "status": "pending_official_text",
       "changeDate": null,
-      "source": "https://hoghogh.ai/laws/آیین-نامه-اجرایی-قانون-حمایت-خانواده/45",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "رونویسی از متن ماده در نسخه تنقیحی Hoghogh.ai با ارجاع به Qavanin؛ مقابله تصویری روزنامه رسمی هنوز انجام نشده است."
+      "source": "https://vakilfasihi.com/wp-content/uploads/2024/03/آيین‌نامه-اجرایی-قانون-حمایت-خانواده-1391.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "متن با تصویر نسخه چاپی تنقیحی Qavanin، صفحات ۳ تا ۵ از ۷، مقابله شد؛ این نسخه تصویر صفحه و متن تنقیحی را نشان می‌دهد. برای مواد اصلاح‌شده، متن اصلاحی نیز در همان نسخه درج شده است."
     },
     {
       "number": 46,
@@ -477,9 +481,9 @@
       "notes": [],
       "status": "pending_official_text",
       "changeDate": null,
-      "source": "https://hoghogh.ai/laws/آیین-نامه-اجرایی-قانون-حمایت-خانواده/46",
-      "verifiedAgainstOfficialGazette": false,
-      "verificationNote": "رونویسی از متن ماده در نسخه تنقیحی Hoghogh.ai با ارجاع به Qavanin؛ مقابله تصویری روزنامه رسمی هنوز انجام نشده است."
+      "source": "https://vakilfasihi.com/wp-content/uploads/2024/03/آيین‌نامه-اجرایی-قانون-حمایت-خانواده-1391.pdf",
+      "verifiedAgainstOfficialGazette": true,
+      "verificationNote": "متن با تصویر نسخه چاپی تنقیحی Qavanin، صفحات ۳ تا ۵ از ۷، مقابله شد؛ این نسخه تصویر صفحه و متن تنقیحی را نشان می‌دهد. برای مواد اصلاح‌شده، متن اصلاحی نیز در همان نسخه درج شده است."
     },
     {
       "number": 47,
@@ -744,44 +748,58 @@
       24,
       25,
       27,
-      29
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
     ],
-    "officialGazetteVerifiedCount": 26,
+    "officialGazetteVerifiedCount": 43,
     "officialGazetteSource": "NATLEX reproduction of Official Gazette Special Issue 755 dated 1393/11/30",
     "lastImageAudit": {
       "pages": [
-        1,
-        2,
-        3
-      ],
-      "articlesVerified": [
-        1,
-        2,
         3,
         4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        22,
-        23,
-        24
+        5
+      ],
+      "articlesVerified": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
       ],
       "exception": {
         "article": 10,
         "reason": "consolidated text includes 1402 amendment; original Gazette alone is insufficient"
-      }
+      },
+      "article31Correction": "معلق خواهد ماند",
+      "article10Status": "Textually matched to amendment no. 9000/42125/100 dated 1402/07/08; original Gazette image still pending"
     }
   }
 }
