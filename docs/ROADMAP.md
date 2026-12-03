@@ -42,12 +42,13 @@ This is an initial delivery plan. Items are not complete until implemented, test
 
 ## Initial legal-content priorities
 1. Constitution of the Islamic Republic of Iran.
-2. Civil Procedure Code (۱۳۷۹), with article-level text and amendment status.
-3. Criminal Procedure Code (۱۳۹۲), with article-level text and amendment status.
-4. Administrative Justice Court legislation and amendments.
-5. Islamic Penal Code and related human-rights/cybercrime provisions.
-6. UN Charter and other relevant international instruments.
-7. Labour law, arbitration laws, and selected binding judicial precedents.
+2. Civil Code of Iran (قانون مدنی): create a standalone document covering the complete numbered text and all amendments, with each provision classified as current, amended, deleted, or repealed; preserve the historical legislative stages and attach authoritative source references before marking any text verified.
+3. Civil Procedure Code (۱۳۷۹), with article-level text and amendment status.
+4. Criminal Procedure Code (۱۳۹۲), with article-level text and amendment status.
+5. Administrative Justice Court legislation and amendments.
+6. Islamic Penal Code and related human-rights/cybercrime provisions.
+7. UN Charter and other relevant international instruments.
+8. Labour law, arbitration laws, and selected binding judicial precedents.
 
 ## Release gates
 - No legal text is published without source metadata and a verification state.
