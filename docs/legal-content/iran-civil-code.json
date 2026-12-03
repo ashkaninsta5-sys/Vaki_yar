@@ -4,7 +4,7 @@
   "jurisdiction": "IR",
   "document_type": "law",
   "record_status": "content_imported_pending_legal_review",
-  "content_status": "full_text_imported_1339_records_pending_primary_source_verification",
+  "content_status": "1339_imported_records; all_unverified; one_source_footer_removed; official_line_by_line_verification_pending",
   "source_verification": "pending_primary_source_review",
   "adoption_history": [
     {
@@ -92,5 +92,18 @@
     "source_updated_label": "۱۴۰۵/۰۷/۰۳ (تاریخ اعلامی بازنشرگر، نه تأیید تاریخ آخرین اصلاح رسمی)",
     "verification_note": "تمام 1339 رکورد در وضعیت unverified وارد شده‌اند. این شمارش، وضعیت جاری/منسوخ هر ماده را تعیین نمی‌کند.",
     "amendment_texts": "Consolidated page includes amendment labels in the extracted text where supplied; per-article amendment chronology and legal status require separate official validation."
+  },
+  "last_quality_review": {
+    "date": "2026-12-04",
+    "records_checked": 1339,
+    "empty_text_records": 0,
+    "duplicate_article_number_records": 0,
+    "records_with_nonstatutory_footer_removed": 1,
+    "all_records_state": "unverified",
+    "notes": [
+      "The imported source is a secondary reproduction and cannot establish current legal validity by itself.",
+      "All records remain unverified until compared with official gazette or authoritative government legal database.",
+      "No article is marked current, amended, historical, or repealed by this audit."
+    ]
   }
 }
