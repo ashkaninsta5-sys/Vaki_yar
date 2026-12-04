@@ -740,3 +740,12 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Obtain the official Tax Administration copy/scan of Circular 43/200/1405.
 - [ ] Compare the 1403/12/26 inheritance-certificate executive regulation with the Official Gazette version and verify later amendments.
 - [ ] Compare Unity Precedent 54 with an Official Gazette or Supreme Court archive copy.
+
+
+## Inheritance: Articles 930–935 third-class heirs detailed pass (2026-12-04)
+- [x] Review full text of Civil Code Articles 930–935 against a consolidated text with links to Qavanin and a secondary PDF reproduction.
+- [x] Add detailed distinctions for paternal uncles/aunts (a'mam) and maternal uncles/aunts (akhwal), full/paternal/maternal half relationships, and the specific 1/6 and 1/3 allocations.
+- [x] Add worked numerical examples for Articles 931, 932, and 935; distinguish the 2:1 rule in the paternal branch from equal division in the maternal branch.
+- [x] Update the inheritance calculation JSON and the main inheritance dossier cross-reference.
+- [ ] Compare the full text of Articles 930–935 with official Gazette images / official consolidated legislation.
+- [ ] Review Article 936's narrow cousin exception and its interaction with spouse inheritance under Article 938.
