@@ -677,3 +677,15 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Verify Official Gazette copies, effective dates, amendments and consolidated versions of the Central Bank Act, Certified Public Accountants Act and Insurance Act.
 - [ ] Verify the official publication date and consolidated text of 1404 amendments to the AML Executive Regulation.
 - [ ] Continue research for directly relevant verified Unity Precedents and issuer-original advisory opinions on audit/insurance-sector criminal liability.
+
+
+### Phase 41 — Corporate law, governance and director/shareholder liability — 2026-12-04
+- [x] Map the 1347 amendments to the Commercial Code on board composition, director/CEO powers, related-party transactions (Articles 129–131), director loans and competition (Articles 132–133), and civil liability (Articles 142–143).
+- [x] Map financial statements, distributable profits and fictitious-profit safeguards under Articles 232–240; do not treat every accounting or governance breach as a crime.
+- [x] Map Commercial Code Articles 412–417 and 541–554 on suspension, culpable bankruptcy and fraudulent bankruptcy; historic penalty provisions require reconciliation with later criminal legislation.
+- [x] Add binding Unity Precedent 856 (1403/10/04) on the validity of an articles-of-association consent requirement for transfer of shares in a private joint-stock company; official Gazette copy pending.
+- [x] Add cross-references to the Companies Registration Act 1310 and Securities Market Act 1384 without duplicating earlier banking, economic and general fraud/forgery coverage.
+- [x] Add a practical checklist separating civil, registration/regulatory and criminal liability.
+- [ ] Verify official Gazette copies and current consolidated text of the 1347 Companies Act amendments, Commercial Code and Companies Registration Act.
+- [ ] Reconcile current penalties and later amendments affecting Commercial Code Articles 543 and 549 onward.
+- [ ] Obtain and archive the Official Gazette copy of Unity Precedent 856 and search for directly relevant issuer-original advisory opinions; do not add unverified opinions.
