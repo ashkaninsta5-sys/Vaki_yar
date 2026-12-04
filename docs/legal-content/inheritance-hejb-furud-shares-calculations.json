@@ -272,7 +272,12 @@
           "amount": 100000000
         },
         {
-          "heir": "full_uncle_each",
+          "heir": "full_uncle_1",
+          "fraction": "5/12",
+          "amount": 250000000
+        },
+        {
+          "heir": "full_uncle_2",
           "fraction": "5/12",
           "amount": 250000000
         }
@@ -293,22 +298,27 @@
       ],
       "shares": [
         {
-          "heir": "maternal_uncle_each",
+          "heir": "full_maternal_uncle",
           "fraction": "1/9",
           "amount": 100000000
         },
         {
-          "heir": "maternal_aunt_each",
+          "heir": "full_maternal_aunt_1",
           "fraction": "1/9",
           "amount": 100000000
         },
         {
-          "heir": "paternal_uncle",
+          "heir": "full_maternal_aunt_2",
+          "fraction": "1/9",
+          "amount": 100000000
+        },
+        {
+          "heir": "full_paternal_uncle",
           "fraction": "4/9",
           "amount": 400000000
         },
         {
-          "heir": "paternal_aunt",
+          "heir": "full_paternal_aunt",
           "fraction": "2/9",
           "amount": 200000000
         }
