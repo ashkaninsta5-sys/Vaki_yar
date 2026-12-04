@@ -550,3 +550,13 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Add an evidence checklist covering document type, fraudulent intent, potential harm, moral forgery, knowledge of falsity, use, expert examination and multiplicity.
 - [ ] Obtain official Gazette/official collection copies for Unity Precedents 624 and 1188 and issuer-original copies for all advisory opinions.
 - [ ] Verify the current text and amendment history of Articles 523–536, especially the applicable penalties and Article 104 status, against official sources.
+
+
+### Phase 29 — Thematic criminal precedents: threat, defamation, falsehood publication and online dignity offences — 2026-12-04
+- [x] Map Articles 668, 669, 697, 698, 744, 745 and 746, with adjacent offences under Articles 608 and 641.
+- [x] Add Advisory Opinion 7/1402/1092 on single-recipient publication, written medium under Article 698, and the distinct elements/complaint status of Articles 698 and 746.
+- [x] Add older Advisory Opinion 7/1398/589 as a conflicting view on Article 746; flag the later 7/1402/1092 opinion and the current 1403 amendment to Article 104.
+- [x] Add Advisory Opinion 7/99/1990 distinguishing threat as an independent offence under Article 669 from threat as a mode of aiding/abetting under Article 126.
+- [x] Add a practical evidence checklist for messages, audio/video, attribution, metadata, forensic review, intent and multiplicity.
+- [ ] Obtain issuer-original copies of all advisory opinions and official Gazette/official consolidated texts of the relevant articles.
+- [ ] Search official archives for directly relevant Unity Precedents; do not classify ordinary chamber judgments or unrelated procedural rulings as Unity Precedents.
