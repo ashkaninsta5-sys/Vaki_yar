@@ -1,0 +1,142 @@
+{
+  "dossier_id": "landlord-tenant-laws-1356-1362-1376",
+  "title_fa": "پرونده جامع روابط موجر و مستأجر، تخلیه، سرقفلی و حق کسب یا پیشه",
+  "prepared_date": "2026-12-04",
+  "status": "research_compiled_secondary_sources_official_collation_pending",
+  "laws": [
+    {
+      "name_fa": "قانون روابط موجر و مستأجر",
+      "year": 1356,
+      "articles": "1-32",
+      "scope_fa": "روابط استیجاری مشمول، به‌ویژه اماکن کسب و پیشه؛ حق کسب یا پیشه؛ جهات قانونی تخلیه",
+      "key_articles": [
+        "1",
+        "2",
+        "12-19",
+        "20-27"
+      ],
+      "amendments_to_verify": [
+        "amendments and implementing regulations; full official collation pending"
+      ]
+    },
+    {
+      "name_fa": "قانون روابط موجر و مستأجر",
+      "year": 1362,
+      "articles": "1-15",
+      "scope_fa": "اماکن مسکونی",
+      "key_articles": [
+        "1",
+        "2",
+        "9"
+      ],
+      "amendments": [
+        "1364-06-28",
+        "1365-07-24",
+        "1365-08-15",
+        "1369-07-08",
+        "1371-08-10",
+        "1372-11-24",
+        "1390-03-31"
+      ],
+      "official_collation_pending": true
+    },
+    {
+      "name_fa": "قانون روابط موجر و مستأجر",
+      "year": 1376,
+      "articles": "1-13",
+      "scope_fa": "اجاره‌های منعقده پس از لازم‌الاجرا شدن قانون؛ اماکن مسکونی و تجاری",
+      "key_articles": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ]
+    },
+    {
+      "name_fa": "قانون الزام به ثبت رسمی معاملات اموال غیرمنقول",
+      "year": 1403,
+      "articles": "1 onward",
+      "scope_fa": "برخی اعمال حقوقی مربوط به اموال غیرمنقول، از جمله انتقال منافع بیش از دو سال، با شرط زمانی مقرر در ماده ۱",
+      "key_articles": [
+        "1",
+        "10",
+        "11"
+      ],
+      "temporal_condition": "One year after official launch of the Samaneh Samanدهی اسناد غیررسمی under Article 10; launch date must be verified for each matter."
+    }
+  ],
+  "concepts": [
+    {
+      "term": "حق کسب یا پیشه یا تجارت",
+      "law": "1356",
+      "distinct_from": [
+        "سرقفلی"
+      ]
+    },
+    {
+      "term": "سرقفلی",
+      "law": "1376",
+      "articles": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ]
+    },
+    {
+      "term": "ودیعه/قرض‌الحسنه",
+      "law": "1376",
+      "article": "4"
+    },
+    {
+      "term": "اجرت‌المثل ایام تصرف",
+      "law": "Civil Code and general obligations"
+    },
+    {
+      "term": "حق انتقال به غیر",
+      "law": "contract and applicable tenancy statute"
+    }
+  ],
+  "advisory_opinions": [
+    {
+      "number": "7/1403/701",
+      "date": "1403-09-20",
+      "topic_fa": "عدم استقلال سرقفلی از حق کسب یا پیشه در رابطه مشمول قانون ۱۳۵۶؛ مبلغ پرداختی با عنوان سرقفلی در ارزیابی حق کسب یا پیشه لحاظ می‌شود.",
+      "binding": false,
+      "source": "https://shenasname.ir/wp-content/uploads/2025/02/نظریات-با-سوال-آذر-ماه-1403-1.pdf",
+      "verification": "Secondary publication of official advisory response located; original official database confirmation pending."
+    }
+  ],
+  "precedents": [],
+  "sources": [
+    "https://dadyar.org/library/laws/landlord-tenant-law-1356",
+    "https://hoghogh.ai/laws/قانون-روابط-موجر-و-مستأجر-مصوب-۱۳۶۲",
+    "https://adlio.ir/law/قانون-روابط-موجر-و-مستاجر-1376-مصوب-1376-05-26/",
+    "https://www.irancodify.com/b/قانون_الزام_به_ثبت_رسمی_معاملات_اموال_غیرمنقول_مصوب_1401-09-06"
+  ],
+  "checklist_fa": [
+    "تاریخ و زنجیره قراردادها",
+    "کاربری واقعی و محل",
+    "قانون حاکم و قلمرو",
+    "شرط انتقال به غیر",
+    "سبب قانونی تخلیه",
+    "منشأ سرقفلی یا حق کسب",
+    "ودیعه و تضمین",
+    "قانون الزام به ثبت رسمی و شرط زمانی ماده ۱"
+  ],
+  "verification": {
+    "official_gazette_full_collation": false,
+    "all_amendments_verified": false,
+    "unification_precedents_verified": false,
+    "article1_registration_launch_date_verified": false,
+    "last_reviewed": "2026-12-04"
+  }
+}
