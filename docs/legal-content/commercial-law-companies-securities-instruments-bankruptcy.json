@@ -1,0 +1,142 @@
+{
+  "title": "قانون تجارت، شرکت‌های تجاری، اسناد تجاری و ورشکستگی",
+  "slug": "commercial-law-companies-securities-instruments-bankruptcy",
+  "reviewed_on": "2026-12-04",
+  "status": "research_dossier_primary_source_collation_pending",
+  "legal_sources": [
+    {
+      "name": "قانون تجارت",
+      "date": "۱۳۱۱/۰۲/۱۳",
+      "scope": "تجار، اعمال تجاری، شرکت‌های غیرسهامی، برات، سفته، چک، ورشکستگی"
+    },
+    {
+      "name": "لایحه قانونی اصلاح قسمتی از قانون تجارت",
+      "date": "۱۳۴۷/۱۲/۲۴",
+      "scope": "شرکت‌های سهامی، سهام، مجامع، مدیران، بازرسان، سرمایه، انحلال و تصفیه"
+    },
+    {
+      "name": "قانون صدور چک",
+      "date": "۱۳۵۵/۰۴/۱۶",
+      "amendments": [
+        "۱۳۷۲",
+        "۱۳۹۷/۰۸/۱۳",
+        "۱۴۰۰/۰۱/۲۹"
+      ],
+      "scope": "صدور، ثبت و انتقال صیادی، وصول و ضمانت اجرا"
+    },
+    {
+      "name": "قانون اداره تصفیه امور ورشکستگی",
+      "date": "۱۳۱۸/۰۴/۲۴",
+      "scope": "تصفیه و اداره دارایی ورشکسته"
+    },
+    {
+      "name": "قانون فهرست قوانین و احکام نامعتبر در حوزه تجارت",
+      "date": "۱۴۰۳/۱۱/۱۵",
+      "scope": "اعلام نسخ احکام مندرج در پیوست"
+    }
+  ],
+  "repealed_provisions": [
+    {
+      "act": "قانون تجارت ۱۳۱۱",
+      "articles": [
+        "21",
+        "22",
+        "40",
+        "43",
+        "46-49",
+        "52-56",
+        "58-60",
+        "62-64",
+        "76-83",
+        "88",
+        "543",
+        "93 بند 4"
+      ]
+    },
+    {
+      "act": "قانون اداره تصفیه امور ورشکستگی ۱۳۱۸",
+      "articles": [
+        "53",
+        "56",
+        "54 بند 1"
+      ]
+    },
+    {
+      "act": "لایحه اصلاح قسمتی از قانون تجارت ۱۳۴۷",
+      "articles": [
+        "51",
+        "53-71 و تبصره‌های آنها"
+      ],
+      "note": "فهرست منتشرشده بررسی شده؛ پیوست رسمی باید کامل مقابله شود."
+    }
+  ],
+  "topics": [
+    "تاجر و اعمال تجاری",
+    "شرکت با مسئولیت محدود",
+    "شرکت تضامنی",
+    "شرکت نسبی و مختلط",
+    "شرکت سهامی عام و خاص",
+    "مدیران و مسئولیت مدنی",
+    "مجامع عمومی و سهامداران",
+    "افزایش و کاهش سرمایه",
+    "انحلال و تصفیه",
+    "برات و سفته",
+    "چک صیادی",
+    "ورشکستگی و تاریخ توقف",
+    "اداره تصفیه امور ورشکستگی",
+    "ثبت شرکت‌ها و قوانین خاص"
+  ],
+  "precedents": [
+    {
+      "type": "رأی وحدت رویه",
+      "number": "870",
+      "date": "1404/07/22",
+      "authority": "هیأت عمومی دیوان عالی کشور",
+      "topic": "عدم قابلیت استماع دعوای الزام صادرکننده به ثبت چک صیادی ثبت‌نشده در زمان صدور",
+      "binding": true,
+      "verification": "published_full_text_located_official_gazette_copy_pending"
+    },
+    {
+      "type": "نظریه مشورتی",
+      "number": "7/1402/261",
+      "date": "1402/06/04",
+      "topic": "مسئولیت تضامنی انتقال‌دهندگان ثبت‌شده در صیاد و شیوه ضمانت",
+      "binding": false,
+      "verification": "secondary_copy_located_issuer_original_pending"
+    },
+    {
+      "type": "نظریه مشورتی",
+      "number": "7/1404/7",
+      "date": "1404/11/29",
+      "topic": "مسئولیت مدیران در ورشکستگی ناشی از تخلفات و ماده 143 لایحه اصلاحی",
+      "binding": false,
+      "verification": "secondary_index_located_full_issuer_text_pending"
+    },
+    {
+      "type": "نظریه مشورتی",
+      "number": "7/1403/1129",
+      "date": "1404/02/17",
+      "topic": "تاریخ توقف در حکم ورشکستگی",
+      "binding": false,
+      "verification": "secondary_index_located_full_issuer_text_pending"
+    }
+  ],
+  "cross_references": [
+    "financial-judgments-enforcement",
+    "civil-enforcement-execution-third-party-objections",
+    "property-registration-deeds-cadastre-official-transactions"
+  ],
+  "verification": {
+    "official_gazette_article_by_article": false,
+    "all_repeals_cross_checked": false,
+    "company_law_amendments_cross_checked": false,
+    "cheque_law_current_text_cross_checked": false,
+    "case_law_official_copies": false
+  },
+  "warnings": [
+    "قانون تجارت ۱۳۱۱ و لایحه اصلاحی ۱۳۴۷ دو قانون جدا هستند.",
+    "مواد منسوخ‌شده در قانون فهرست قوانین و احکام نامعتبر در حوزه تجارت ۱۴۰۳ باید به‌صورت historical/repealed علامت‌گذاری شوند.",
+    "رأی وحدت رویه ۸۷۰ درباره عدم ثبت چک صیادی در زمان صدور و دعوای الزام به ثبت است؛ درباره ثبت ضمانت حکم صادر نکرده است.",
+    "نظریات مشورتی الزام‌آور نیستند."
+  ]
+}
