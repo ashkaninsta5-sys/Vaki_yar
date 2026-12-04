@@ -1,6 +1,6 @@
 {
   "title": "پرونده پژوهشی کتاب پنجم قانون مجازات اسلامی: تعزیرات و مجازات‌های بازدارنده",
-  "phase": 34,
+  "phase": 35,
   "law": {
     "name": "کتاب پنجم قانون مجازات اسلامی (تعزیرات و مجازات‌های بازدارنده)",
     "adoption_date": "1375/03/02",
@@ -44,6 +44,16 @@
       "name": "قانون مجازات راجع به انتقال مال غیر",
       "date": "1308",
       "verification": "separate_consolidation_required"
+    },
+    {
+      "name": "قانون حمایت از اطفال و نوجوانان",
+      "date": "1399/02/31",
+      "effects": [
+        "مواد 18 و 19 حمایت از هویت، اطلاعات و اسرار طفل/نوجوان و گزارش‌دهنده",
+        "مواد 20 و 21 مسئولیت و محرومیت‌های تکمیلی کارکنان و اشخاص حقوقی",
+        "مواد 17 تا 22 حسب مورد در جرایم علیه طفل/نوجوان"
+      ],
+      "verification": "secondary_text_checked_official_gazette_check_pending"
     }
   ],
   "sections": [
@@ -153,6 +163,24 @@
         "افشای محتوای خصوصی",
         "نشر اکاذیب رایانه‌ای"
       ]
+    },
+    {
+      "id": "public_morality_privacy_family",
+      "title": "جرایم ضد عفت و اخلاق عمومی، حریم خصوصی و حقوق خانواده",
+      "articles": [
+        "637-648",
+        "668-669",
+        "744-746",
+        "Child Protection Act 17-22"
+      ],
+      "topics": [
+        "رابطه نامشروع و اعمال منافی عفت",
+        "مزاحمت تلفنی و تهدید",
+        "افشای اسرار حرفه‌ای",
+        "تصاویر خصوصی و نشر اکاذیب رایانه‌ای",
+        "فریب در ازدواج",
+        "حمایت از هویت و اسرار طفل و نوجوان"
+      ]
     }
   ],
   "amendment_alerts": [
@@ -247,6 +275,46 @@
       "articles": "744-746",
       "topic": "هتک حیثیت، افشای محتوای خصوصی و نشر اکاذیب رایانه‌ای؛ تفاوت در عناصر و قابل گذشت بودن",
       "verification": "secondary_text_checked_official_gazette_check_pending"
+    },
+    {
+      "articles": "637",
+      "topic": "رابطه نامشروع و عمل منافی عفت غیر از زنا",
+      "verification": "secondary_text_checked; Advisory Opinion 7/1403/694 reviewed"
+    },
+    {
+      "articles": "641",
+      "topic": "مزاحمت تلفنی و مخابراتی",
+      "verification": "secondary_text_checked"
+    },
+    {
+      "articles": "643-644",
+      "topic": "عقد دادن زن شوهردار/در عده و رفتارهای مرتبط",
+      "verification": "secondary_text_checked; current family-law interaction requires case-specific review"
+    },
+    {
+      "articles": "647",
+      "topic": "فریب در ازدواج",
+      "verification": "secondary_text_checked"
+    },
+    {
+      "articles": "648",
+      "topic": "افشای اسرار حرفه‌ای",
+      "verification": "secondary_text_checked"
+    },
+    {
+      "articles": "668-669",
+      "topic": "اجبار به دادن نوشته/سند و تهدید",
+      "verification": "secondary_text_checked"
+    },
+    {
+      "articles": "744-746",
+      "topic": "تحریف صوت/تصویر، انتشار داده خصوصی و نشر اکاذیب رایانه‌ای",
+      "verification": "secondary_text_checked; 1403 fine adjustment must be applied"
+    },
+    {
+      "articles": "Child Protection Act 18-21",
+      "topic": "حمایت از هویت و اسرار طفل/نوجوان و مسئولیت اشخاص",
+      "verification": "secondary_text_checked"
     }
   ],
   "precedents": [
@@ -618,6 +686,22 @@
       "holding": "ماده ۷۴۱ کلاهبرداری مرتبط با رایانه جرم خاص و مؤخر است و ماده ۴ قانون تشدید که ناظر به کلاهبرداری سنتی ماده ۱ آن قانون است، با وحدت ملاک به آن تسری داده نمی‌شود؛ در فرض استعلام، دادگاه کیفری دو صالح اعلام شده است.",
       "binding": false,
       "source_status": "full_text_seen_on_secondary_legal_database; exact_issue_date_and_issuer_original_pending"
+    },
+    {
+      "number": "7/1403/694",
+      "date": "1403/10/30",
+      "topic": "تعریف رابطه نامشروع و امکان تحقق آن از طریق پیامک یا مکالمه تلفنی",
+      "holding": "رابطه نامشروع ماده 637 در قانون تعریف نشده است؛ در بخش روابط نامشروع تماس فیزیکی شرط نیست و پیامک/مکالمه با توجه به محتوا ممکن است مصداق باشد، اما صرف مبادله پیام کافی نیست. ماده ناظر به زن و مرد فاقد علقه زوجیت است؛ رفتار دو همجنس از شمول این ماده خارج و حسب مورد تابع ماده 237 یا تبصره آن است.",
+      "binding": false,
+      "source_status": "full_text_seen_on_multiple_secondary_legal_databases; issuer_original_pending"
+    },
+    {
+      "number": "7/1401/70",
+      "date": "1401/04/28",
+      "topic": "مفهوم تصویر خصوصی در ماده 745 تعزیرات",
+      "holding": "تصویر خصوصی تصویری است که عمومی منتشر یا افشا نشده و انتشار آن موجب ضرر یا عرفاً هتک حیثیت صاحب تصویر می‌شود و دارنده انتظار دارد بدون رضایت یا اعلام قبلی منتشر نشود.",
+      "binding": false,
+      "source_status": "full_text_seen_on_multiple_secondary_legal_databases; issuer_original_pending"
     }
   ],
   "analysis_checklist": [
@@ -630,7 +714,9 @@
     "قابل‌گذشت بودن بر مبنای ماده 104 اصلاحی 1403",
     "درجه مجازات و قواعد تخفیف و تعلیق",
     "صلاحیت و مهلت‌های شکلی",
-    "تفکیک اختلاف حقوقی از رفتار مجرمانه"
+    "تفکیک اختلاف حقوقی از رفتار مجرمانه",
+    "در جرایم منافی عفت مواد 102 و 306 آیین دادرسی کیفری و محدودیت‌های تحقیق را رعایت کنید.",
+    "مواد 642، 645 و 646 تعزیرات را که به موجب قانون حمایت خانواده 1391 نسخ صریح شده‌اند، اعمال نکنید."
   ],
   "sources": [
     {
@@ -968,6 +1054,36 @@
       "url": "https://dadpluss.ir/laws/computer-crimes/",
       "type": "secondary_legal_database",
       "note": "قانون جرایم رایانه‌ای و شماره‌گذاری مواد متناظر"
+    },
+    {
+      "id": "taazirat-637-648",
+      "url": "https://adlio.ir/law/قانون-مجازات-اسلامی-مصوب-1392-02-01/کتاب-پنجم-تعزیرات-و-مجازات‌های-بازدار/",
+      "type": "secondary_legal_database",
+      "note": "مواد 637 تا 648 کتاب پنجم تعزیرات و جرایم ضد عفت و حقوق خانواده"
+    },
+    {
+      "id": "opinion-7-1403-694",
+      "url": "https://hoghogh.ai/advisory-opinions/a-45b0daba",
+      "type": "secondary_legal_database",
+      "note": "نظریه 7/1403/694 درباره رابطه نامشروع و پیامک/مکالمه"
+    },
+    {
+      "id": "opinion-7-1401-70",
+      "url": "https://hoghogh.ai/advisory-opinions/a-450825e4",
+      "type": "secondary_legal_database",
+      "note": "نظریه 7/1401/70 درباره مفهوم تصویر خصوصی در ماده 745"
+    },
+    {
+      "id": "child-protection-1399",
+      "url": "https://law-ir.ir/law/cat/1658/",
+      "type": "secondary_legal_database",
+      "note": "قانون حمایت از اطفال و نوجوانان مصوب 1399، به‌ویژه مواد 18 تا 21"
+    },
+    {
+      "id": "taazirat-744-746",
+      "url": "https://lawlex.ir/laws/taazirat/745",
+      "type": "secondary_legal_database",
+      "note": "مواد 744 تا 746 و اصلاح/تعدیل جزای نقدی ماده 745"
     }
   ],
   "verification": {
@@ -1024,10 +1140,17 @@
       "دسترسی غیرمجاز و شنود غیرمجاز",
       "کلاهبرداری رایانه‌ای ماده 741 و تعدد",
       "انتشار داده خصوصی و نشر اکاذیب رایانه‌ای",
-      "VPN و ابزارهای ارتکاب جرم رایانه‌ای"
+      "VPN و ابزارهای ارتکاب جرم رایانه‌ای",
+      "جرایم ضد عفت و اخلاق عمومی مواد 637 تا 641",
+      "رابطه نامشروع از طریق پیامک و مکالمه تلفنی",
+      "مفهوم تصویر خصوصی ماده 745",
+      "تهدید به افشای اسرار و انتشار بالفعل تصاویر خصوصی",
+      "افشای اسرار حرفه‌ای ماده 648",
+      "فریب در ازدواج ماده 647 و نسخ مواد 642 و 645 و 646",
+      "حمایت از هویت و اسرار طفل و نوجوان مواد 18 و 19 قانون 1399"
     ],
     "verified_unity_precedents_added": 6,
-    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back. Phase 33: Unity Precedents 736 and 785 added; 676 retained as a historical, non-general current-jurisdiction reference. Advisory Opinion 7/1401/395 added. Official Gazette copies remain pending. Phase 34: Added two advisory opinions (7/1401/1308 and 7/99/1494). Selected branch-level decisions are separately identified as non-binding. No new Unity Precedent was added because none was verified as directly relevant."
+    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back. Phase 33: Unity Precedents 736 and 785 added; 676 retained as a historical, non-general current-jurisdiction reference. Advisory Opinion 7/1401/395 added. Official Gazette copies remain pending. Phase 34: Added two advisory opinions (7/1401/1308 and 7/99/1494). Selected branch-level decisions are separately identified as non-binding. No new Unity Precedent was added because none was verified as directly relevant. Phase 35: Added Advisory Opinions 7/1403/694 and 7/1401/70 as non-binding secondary-source records. No Unity Precedent added; official issuer copies remain pending."
   },
   "topic_distinctions": [
     {
@@ -1169,6 +1292,30 @@
     {
       "topic": "ادله الکترونیکی",
       "elements": "مواد ۶۶۷ تا ۶۸۶ آیین دادرسی کیفری؛ حفاظت داده، ارائه، تفتیش، توقیف، کنترل ارتباطات، اصالت، تمامیت و قابلیت استناد."
+    },
+    {
+      "topic": "رابطه نامشروع ماده 637 و پیامک/تماس",
+      "elements": "بر اساس نظریه 7/1403/694 صرف مبادله پیام یا تماس کافی نیست؛ محتوا و ماهیت ارتباط باید بررسی شود."
+    },
+    {
+      "topic": "انتشار داده خصوصی ماده 745",
+      "elements": "عدم رضایت، خصوصی/خانوادگی بودن یا اسرار بودن، انتشار یا در دسترس‌گذاری و تحقق ضرر یا هتک حیثیت عناصر جداگانه‌اند."
+    },
+    {
+      "topic": "تهدید به افشای راز و انتشار بالفعل",
+      "elements": "تهدید ماده 669 با انتشار بالفعل داده خصوصی موضوع ماده 745 متفاوت است؛ مطالبه وجه یا اجبار به امضا ممکن است مواد 668 یا عناوین دیگر را مطرح کند."
+    },
+    {
+      "topic": "مواد منسوخ حقوق خانواده",
+      "elements": "مواد 642، 645 و 646 تعزیرات به موجب قانون حمایت خانواده 1391 نسخ صریح شده‌اند."
+    },
+    {
+      "topic": "افشای اسرار حرفه‌ای",
+      "elements": "ماده 648 ناظر به افشای راز سپرده‌شده به مناسبت شغل یا حرفه است؛ ماده 745 ناظر به انتشار/در دسترس‌گذاری داده خصوصی در بستر رایانه‌ای با شرایط خاص."
+    },
+    {
+      "topic": "حمایت از طفل و نوجوان",
+      "elements": "مواد 18 و 19 قانون حمایت از اطفال و نوجوانان از افشای هویت گزارش‌دهنده و اطلاعات/اسرار طفل یا نوجوان در شرایط مقرر جلوگیری می‌کنند."
     }
   ],
   "phase_notes": [
@@ -1263,6 +1410,18 @@
         "Added advisory opinions 7/1401/1308 and 7/99/1494.",
         "Separated non-binding branch decisions from Unity Precedents; no new Unity Precedent was added without verification.",
         "Added forensic chain-of-custody, metadata, hashing and privacy safeguards."
+      ]
+    },
+    {
+      "phase": 35,
+      "date": "2026-12-04",
+      "title": "Public morality, privacy and family-related offences",
+      "notes": [
+        "Mapped Penal Code Book Five Articles 637–648, 668–669 and 744–746, including repeal of Articles 642, 645 and 646.",
+        "Added Advisory Opinion 7/1403/694 on text messages and calls under Article 637; content, not mere exchange, is the key factor in the opinion.",
+        "Added Advisory Opinion 7/1401/70 on private images under Article 745.",
+        "Mapped Child and Adolescent Protection Act 1399 Articles 17–22, including identity and privacy safeguards.",
+        "Separated threats to disclose, actual non-consensual publication, professional secrecy and family-law offences."
       ]
     }
   ]
