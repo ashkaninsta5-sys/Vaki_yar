@@ -1,0 +1,253 @@
+{
+  "dossier_id": "inheritance-hejb-furud-shares-calculations",
+  "title_fa": "راهنمای ماده‌به‌ماده حجب، فروض و محاسبه سهم‌الارث",
+  "prepared_date": "2026-12-04",
+  "status": "research_guide_secondary_sources_compared_official_verification_pending",
+  "related_dossier": "inheritance-wills-estate-inventory-liquidation-partition",
+  "article_map": {
+    "civil_code": "886-949",
+    "sections": [
+      {
+        "articles": "886-905",
+        "fa": "حجب، فرض، قرابت، فروض شش‌گانه و رد"
+      },
+      {
+        "articles": "906-915",
+        "fa": "سهم طبقه اول، ابوین، اولاد، قائم‌مقامی و حبوه"
+      },
+      {
+        "articles": "916-927",
+        "fa": "سهم طبقه دوم، اخوه، اجداد و کلاله"
+      },
+      {
+        "articles": "928-939",
+        "fa": "سهم طبقه سوم، اعمام و اخوال و خنثی"
+      },
+      {
+        "articles": "940-949",
+        "fa": "توارث زوجین، طلاق، مرض، اصلاح ارث زوجه"
+      }
+    ],
+    "special_notes": [
+      {
+        "article": "912",
+        "status": "pending_official_image_collation",
+        "note_fa": "شرح مستقل در این نسخه عمداً درج نشده است."
+      },
+      {
+        "articles": "931-935",
+        "status": "summary_only_pending_official_image_collation"
+      },
+      {
+        "article": "914",
+        "note_fa": "نقص و زیادی طبق نص خاص ماده بررسی شود؛ از تعمیم فرمول عول خودداری شود."
+      },
+      {
+        "article": "936",
+        "note_fa": "استثنای خاص پسرعموی ابوینی در برابر عموی ابی تنها با قیود قانونی."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "id": "parents-no-children",
+      "estate": 900000000,
+      "currency": "IRR",
+      "heirs": [
+        "mother",
+        "father"
+      ],
+      "shares": [
+        {
+          "heir": "mother",
+          "fraction": "1/3",
+          "amount": 300000000
+        },
+        {
+          "heir": "father",
+          "fraction": "2/3",
+          "amount": 600000000
+        }
+      ],
+      "articles": [
+        "906"
+      ]
+    },
+    {
+      "id": "son-daughter",
+      "estate": 900000000,
+      "currency": "IRR",
+      "heirs": [
+        "son",
+        "daughter"
+      ],
+      "shares": [
+        {
+          "heir": "son",
+          "fraction": "2/3",
+          "amount": 600000000
+        },
+        {
+          "heir": "daughter",
+          "fraction": "1/3",
+          "amount": 300000000
+        }
+      ],
+      "articles": [
+        "907"
+      ]
+    },
+    {
+      "id": "husband-son-daughter",
+      "estate": 900000000,
+      "currency": "IRR",
+      "heirs": [
+        "husband",
+        "son",
+        "daughter"
+      ],
+      "shares": [
+        {
+          "heir": "husband",
+          "fraction": "1/4",
+          "amount": 225000000
+        },
+        {
+          "heir": "son",
+          "fraction": "1/2",
+          "amount": 450000000
+        },
+        {
+          "heir": "daughter",
+          "fraction": "1/4",
+          "amount": 225000000
+        }
+      ],
+      "articles": [
+        "900",
+        "905",
+        "907",
+        "913"
+      ]
+    },
+    {
+      "id": "wife-with-descendant",
+      "estate": {
+        "movable": 400000000,
+        "immovable_value": 500000000
+      },
+      "currency": "IRR",
+      "heirs": [
+        "wife",
+        "descendants"
+      ],
+      "shares": [
+        {
+          "heir": "wife_movable_in_kind",
+          "fraction": "1/8 of movable",
+          "amount": 50000000
+        },
+        {
+          "heir": "wife_immovable_value",
+          "fraction": "1/8 of value",
+          "amount": 62500000
+        }
+      ],
+      "articles": [
+        "946",
+        "948"
+      ]
+    },
+    {
+      "id": "maternal-siblings-and-full-brother",
+      "estate": 600000000,
+      "currency": "IRR",
+      "heirs": [
+        "two_maternal_sisters",
+        "full_brother"
+      ],
+      "shares": [
+        {
+          "heir": "maternal_sister_each",
+          "fraction": "1/6",
+          "amount": 100000000
+        },
+        {
+          "heir": "full_brother",
+          "fraction": "2/3",
+          "amount": 400000000
+        }
+      ],
+      "articles": [
+        "921",
+        "922"
+      ]
+    },
+    {
+      "id": "sole-husband",
+      "estate": 600000000,
+      "currency": "IRR",
+      "heirs": [
+        "husband"
+      ],
+      "shares": [
+        {
+          "heir": "husband",
+          "fraction": "all by return",
+          "amount": 600000000
+        }
+      ],
+      "articles": [
+        "905",
+        "949"
+      ]
+    },
+    {
+      "id": "sole-wife",
+      "estate": 600000000,
+      "currency": "IRR",
+      "heirs": [
+        "wife"
+      ],
+      "shares": [
+        {
+          "heir": "wife",
+          "fraction": "1/4 of relevant assets",
+          "amount": null
+        },
+        {
+          "heir": "residue",
+          "fraction": "remainder under 866",
+          "amount": null
+        }
+      ],
+      "articles": [
+        "905",
+        "946",
+        "949"
+      ]
+    }
+  ],
+  "official_precedents": [],
+  "advisory_opinions": [],
+  "verification": {
+    "secondary_sources_reviewed": true,
+    "official_gazette_image_verified": false,
+    "article_912_full_text_verified": false,
+    "articles_931_935_full_text_verified": false,
+    "article_946_amendment_applied": true,
+    "last_reviewed": "2026-12-04"
+  },
+  "sources": [
+    "https://www.vakilatazare.ir/laws/ghanoon-madani?page=9",
+    "https://www.vakilatazare.ir/laws/ghanoon-madani?page=10",
+    "https://dadyar.org/library/laws/civil-code-iran",
+    "https://haghparvar.ir/laws/civil-code"
+  ],
+  "cautions_fa": [
+    "ترکه خالص پس از حقوق و دیون مقدم مبنای محاسبه است.",
+    "سهم زوجه از غیرمنقول، سهم از قیمت است نه عین ملک.",
+    "مواد ۹۱۲ و ۹۳۱ تا ۹۳۵ تا تطبیق رسمی نهایی، نیازمند بررسی متن تصویری‌اند.",
+    "مثال‌های عددی آموزشی‌اند و جایگزین محاسبه شجره واقعی وراث نیستند."
+  ]
+}
