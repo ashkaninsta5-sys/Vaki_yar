@@ -21,7 +21,7 @@
       },
       {
         "articles": "928-939",
-        "fa": "سهم طبقه سوم؛ اعمام و اخوال، قواعد تفصیلی مواد ۹۳۱ تا ۹۳۵، استثنای پسرعموی ابوینی در ماده ۹۳۶، قائم‌مقامی ماده ۹۳۷ و خنثی"
+        "fa": "سهم طبقه سوم؛ اعمام و اخوال، مواد ۹۳۱ تا ۹۳۵، استثنای محدود ماده ۹۳۶، قائم‌مقامی ماده ۹۳۷، سهم زوجین و متقرب به مادر در ماده ۹۳۸ و محاسبه خنثی در ماده ۹۳۹"
       },
       {
         "articles": "940-949",
@@ -46,6 +46,11 @@
       {
         "article": "936",
         "note_fa": "استثنای خاص پسرعموی ابوینی در برابر عموی ابی تنها با قیود قانونی."
+      },
+      {
+        "articles": "936-939",
+        "status": "secondary_full_text_checked_official_image_pending",
+        "note_fa": "استثنای محدود ماده ۹۳۶، قائم‌مقامی شاخه‌ای ماده ۹۳۷، سهم زوجین و متقرب به مادر از اصل ترکه و ورود نقص بر متقرب به پدر طبق ماده ۹۳۸، و فرمول خنثی ماده ۹۳۹ با مثال‌های عددی افزوده شد؛ تصویر روزنامه رسمی هنوز مقابله نشده است."
       }
     ]
   },
@@ -326,6 +331,121 @@
       "articles": [
         "935"
       ]
+    },
+    {
+      "id": "article_936_paternal_cousin_exception",
+      "estate": 100,
+      "currency": "IRR",
+      "heirs": [
+        "one_full_paternal_cousin",
+        "one_paternal_half_uncle"
+      ],
+      "shares": [
+        {
+          "heir": "full_paternal_cousin",
+          "fraction": "1/1",
+          "amount": 100
+        },
+        {
+          "heir": "paternal_half_uncle",
+          "fraction": "0/1",
+          "amount": 0
+        }
+      ],
+      "articles": [
+        "936"
+      ],
+      "assumptions_fa": "مثال صرفاً فرض انحصار قانونی را نشان می‌دهد؛ با حضور خال/خاله یا تعدد اعمام، نتیجه عوض می‌شود."
+    },
+    {
+      "id": "article_937_branch_representation",
+      "estate": 90,
+      "currency": "IRR",
+      "heirs": [
+        "one_representative_of_paternal_uncle_branch",
+        "one_representative_of_maternal_uncle_branch"
+      ],
+      "shares": [
+        {
+          "heir": "paternal_branch_representative",
+          "fraction": "2/3",
+          "amount": 60
+        },
+        {
+          "heir": "maternal_branch_representative",
+          "fraction": "1/3",
+          "amount": 30
+        }
+      ],
+      "articles": [
+        "935",
+        "937"
+      ],
+      "assumptions_fa": "هیچ عم، عمه، خال یا خاله زنده نیست؛ فقط یک نماینده در هر یک از دو شاخه باقی است. مثال آموزشی ساده و وابسته به شجره فرضی است."
+    },
+    {
+      "id": "article_938_spouse_maternal_branch_deficiency",
+      "estate": 120,
+      "currency": "IRR",
+      "heirs": [
+        "wife",
+        "maternal_branch",
+        "paternal_branch"
+      ],
+      "shares": [
+        {
+          "heir": "wife",
+          "fraction": "1/4",
+          "amount": 30
+        },
+        {
+          "heir": "maternal_branch",
+          "fraction": "1/3",
+          "amount": 40
+        },
+        {
+          "heir": "paternal_branch",
+          "fraction": "5/12",
+          "amount": 50
+        }
+      ],
+      "articles": [
+        "935",
+        "938"
+      ],
+      "assumptions_fa": "با فرض یک‌سوم سهم شاخه اخوال از اصل ترکه طبق ماده ۹۳۵ و حضور زوجه؛ باقیمانده پس از فرض زوجه و سهم اخوال به شاخه اعمام می‌رسد و نقص بر شاخه پدری وارد می‌شود."
+    },
+    {
+      "id": "article_939_khuntha_no_dominant_signs",
+      "estate": 100,
+      "currency": "IRR",
+      "heirs": [
+        "one_paternal_uncle",
+        "one_paternal_aunt",
+        "one_khuntha"
+      ],
+      "shares": [
+        {
+          "heir": "uncle",
+          "fraction": "4/9",
+          "amount": 44.44444444444444
+        },
+        {
+          "heir": "aunt",
+          "fraction": "2/9",
+          "amount": 22.22222222222222
+        },
+        {
+          "heir": "khuntha",
+          "fraction": "1/3",
+          "amount": 33.333333333333336
+        }
+      ],
+      "articles": [
+        "931",
+        "939"
+      ],
+      "assumptions_fa": "گروه اعمام ابوینی مشمول نسبت ۲ به ۱ است؛ وارث خنثی با فرض عدم غلبه علائم وزن نصف مجموع سهم فرضی پسر و دختر می‌گیرد."
     }
   ],
   "official_precedents": [
@@ -387,7 +507,9 @@
     "last_reviewed": "2026-12-04",
     "article_912_official_image_verified": false,
     "estate_debts_acceptance_rejection_reviewed": true,
-    "articles_931_935_official_image_verified": false
+    "articles_931_935_official_image_verified": false,
+    "articles_936_939_full_text_verified": true,
+    "articles_936_939_official_image_verified": false
   },
   "sources": [
     "https://www.vakilatazare.ir/laws/ghanoon-madani?page=9",
@@ -418,6 +540,10 @@
     "اسقاط حق ارث پیش از فوت مورث معتبر نیست؛ نظریه مشورتی ۱۰۶۱/۷ مؤید تفسیر مواد ۸۶۷ و ۸۶۸ است، اما الزام‌آور نیست.",
     "در مواد ۹۳۱ تا ۹۳۵ باید شاخه اعمام از اخوال و قرابت ابوینی/ابی/امی از یکدیگر تفکیک شود؛ قاعده دو برابر بودن سهم مرد در شاخه اعمام به اخوال تسری ندارد.",
     "متن مواد ۹۳۱ تا ۹۳۵ در متن تنقیح‌شده بازنشرشده با ارجاع به qavanin.ir بررسی شده، اما تصویر روزنامه رسمی برای این مواد هنوز مقابله نشده است.",
-    "در ماده ۹۳۵، سهم یک‌ششم یا یک‌سوم خویشاوندان امی از سهم شاخه اعمام یا اخوال محاسبه می‌شود، نه از کل ترکه؛ سهم پایه شاخه‌ها به ترتیب دو‌سوم و یک‌سوم است."
+    "در ماده ۹۳۵، سهم یک‌ششم یا یک‌سوم خویشاوندان امی از سهم شاخه اعمام یا اخوال محاسبه می‌شود، نه از کل ترکه؛ سهم پایه شاخه‌ها به ترتیب دو‌سوم و یک‌سوم است.",
+    "ماده ۹۳۶ استثنایی مضیق است: تنها پسرعموی ابوینی در برابر عموی ابی تنها و با قیود انحصار؛ خال/خاله یا تعدد اعمام مانع اجرای آن است.",
+    "ماده ۹۳۷ قائم‌مقامی را به سهم شاخه واسطه پیوند می‌دهد؛ تقسیم دقیق نوادگان نیازمند شجره کامل و کنترل حجب و قواعد همان شاخه است.",
+    "طبق ماده ۹۳۸، سهم زوج یا زوجه و سهم متقرب به مادر از اصل ترکه محاسبه می‌شود و باقیمانده برای متقرب به پدر است؛ نقص بر شاخه پدری وارد می‌شود.",
+    "فرمول ماده ۹۳۹ فقط در گروه دارای قاعده دو برابر بودن سهم ذکور نسبت به اناث اجرا می‌شود و نباید به اخوال تسری یابد."
   ]
 }
