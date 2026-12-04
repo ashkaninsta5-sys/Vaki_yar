@@ -400,3 +400,17 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Verify Article 912 and Articles 931–935 against official Gazette scans and the official consolidated text.
 - [ ] Add verified Supreme Court unification precedents and advisory opinions on inheritance shares, exclusion, Article 936 and the surviving wife's share.
 - [ ] Validate complex calculations against the complete family tree and estate-specific facts before using in pleadings.
+
+
+## Landlord–tenant law dossier — 2026-12-04
+- [x] Add a comparative dossier for the Landlord and Tenant Acts of 1356, 1362 and 1376.
+- [x] Distinguish the scope of residential and commercial tenancies and preserve the transitional rule in Article 11 of the 1376 Act.
+- [x] Explain eviction grounds and business goodwill rights (حق کسب یا پیشه یا تجارت) under the 1356 regime.
+- [x] Explain the 1362 residential-tenancy regime and record amendments requiring further official collation.
+- [x] Explain eviction, deposits and سرقفلی under Articles 1–11 of the 1376 Act.
+- [x] Add the conditional temporal framework of Article 1 of the 2023/1403 Law on Compulsory Registration of Immovable Property Transactions for leases exceeding two years.
+- [x] Record Advisory Opinion 7/1403/701 (1403/09/20) on the relationship between سرقفلی and حق کسب یا پیشه under the 1356 Act; treat it as non-binding.
+- [ ] Verify the complete 1356 and 1362 texts, amendments and implementing regulations against official Gazette sources.
+- [ ] Verify Supreme Court unification precedents on transfer to third parties, change of business, eviction and business goodwill.
+- [ ] Confirm the official launch date of the Article 10 registration system before applying Article 1 of the 1403 registration law to a specific lease.
+- [ ] Add model pleadings and defenses after precedent research is complete.
