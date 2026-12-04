@@ -581,3 +581,15 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Add a practical checklist separating theft, receiving stolen property, destruction, civil possession actions and criminal Article 690 claims.
 - [ ] Obtain official Gazette/official collection copies of Unity Precedents 799 and 10 and issuer-original copies of all advisory opinions.
 - [ ] Verify current penalties and amendments to Articles 651–667, 675–690, including the 1399 repeal/amendments, against official sources.
+
+
+### Phase 32 — Economic offences and offences against public property — 2026-12-04
+- [x] Map the Intensification Act provisions on unlawful acquisition, bribery, embezzlement and multi-person networks, alongside Penal Code Articles 588–595 and 603–606.
+- [x] Record Unity Precedent 571 (1370/11/01) on jurisdiction for bribery and the limited effect of network aggravation.
+- [x] Add Advisory Opinions 7/1403/1034, 7/98/1938, 7/1401/511, 7/1400/1460 and 7/97/2756; flag the apparent interpretive tension on Article 4 network liability.
+- [x] Map Money Laundering Act 2007 as amended in 2018, including source offence, proceeds, knowledge, concealment and confiscation distinctions.
+- [x] Flag 1403 adjustment of monetary thresholds under Articles 3 and 5; do not apply obsolete original nominal figures without checking the applicable adjustment instrument.
+- [x] Add checklist distinguishing restitution, confiscation of proceeds, fine, forfeiture and compensation.
+- [ ] Obtain official Gazette/official consolidated copies of Unity Precedent 571 and all advisory opinions.
+- [ ] Verify the 1403 monetary adjustment instrument and current consolidated text of the Money Laundering Act against official sources.
+- [ ] Resolve Article 4 network scope against full original texts and any later binding precedent.
