@@ -80,10 +80,52 @@
         "300+"
       ],
       "fa": "مهر و موم، تحریر، قبول و رد، تصفیه و تقسیم"
+    },
+    {
+      "id": "inheritance_certificate_current_procedure",
+      "statute": "بند «ث» ماده ۱۱۳ قانون برنامه هفتم و آیین‌نامه اجرایی مصوب ۱۴۰۳/۱۲/۲۶",
+      "articles": [
+        "113(ث)",
+        "1-22"
+      ],
+      "fa": "صدور خودکار گواهی انحصار وراثت توسط ثبت احوال، ابلاغ، اعتراض ۱۰ روزه در هیأت حل اختلاف، اعتراض ۲۰ روزه قضایی، قطعیت و اصلاح گواهی."
     }
   ],
   "precedents": [],
-  "advisory_opinions": [],
+  "advisory_opinions": [
+    {
+      "number": "7/1404/78",
+      "date": "1404/04/23",
+      "issuer": "اداره کل حقوقی قوه قضاییه",
+      "subject_fa": "مرجع صالح اعتراض قضایی به رأی هیأت حل اختلاف ثبت احوال درباره گواهی انحصار وراثت؛ دادگاه صلح بر مبنای بند ۶ ماده ۱۲ قانون شوراهای حل اختلاف، با تفکیک دعاوی مستقل نسب و زوجیت.",
+      "binding_status": "non_binding_advisory_opinion",
+      "source": "https://hoghogh.ai/advisory-opinions/a-ce637a30"
+    },
+    {
+      "number": "7/1404/573",
+      "date": "1404/09/16",
+      "issuer": "اداره کل حقوقی قوه قضاییه",
+      "subject_fa": "پس از قطعیت گواهی، رأی قطعی قضایی مؤثر مانند اثبات یا نفی نسب به ثبت احوال ارسال می‌شود و سازمان گواهی اصلاحی صادر می‌کند؛ اصلاح گواهی قطعی مستقیماً در دادگاه انجام نمی‌شود. صدور گواهی جدید/نامحدود نیز در چارچوب مقررات جدید بر عهده ثبت احوال دانسته شده است.",
+      "binding_status": "non_binding_advisory_opinion",
+      "source": "https://lawlex.ir/opinions/opinion-7-1404-573"
+    },
+    {
+      "number": "7/1404/647",
+      "date": "1404/11/29",
+      "issuer": "اداره کل حقوقی قوه قضاییه",
+      "subject_fa": "امکان استناد به عذر موجه برای اعتراض خارج از مهلت با الهام از ماده ۳۰۶ آیین دادرسی مدنی؛ هیأت محل تنظیم سند وفات مرجع اعتراض اداری است؛ اعتراض قضایی به رأی هیأت با دادخواست و طرفیت ثبت احوال مطرح می‌شود؛ امور ترافعی مانند اثبات نسب یا تنفیذ وصیت در دادگاه صالح رسیدگی می‌شود.",
+      "binding_status": "non_binding_advisory_opinion",
+      "source": "https://hoghogh.ai/advisory-opinions/a-0b4a0ebb"
+    },
+    {
+      "number": "7/1404/344",
+      "date": "1405/05/18",
+      "issuer": "اداره کل حقوقی قوه قضاییه",
+      "subject_fa": "در فقدان داده سجلی متوفی، دعوای لازم مانند اثبات نسب یا الزام به صدور سند سجلی در دادگاه مطرح می‌شود؛ پس از رأی مقتضی، صدور گواهی انحصار وراثت بر عهده ثبت احوال است و صدور مستقیم گواهی بر پایه مواد ۳۶۰ و ۳۶۱ قانون امور حسبی در این فرض منتفی دانسته شده است.",
+      "binding_status": "non_binding_advisory_opinion",
+      "source": "https://hoghogh.ai/advisory-opinions/a-c3eaeb8f"
+    }
+  ],
   "related_dossiers": [
     "child-custody-guardianship-curatorship-minors-rights",
     "capacity-incapacity-minors-transactions"
@@ -93,13 +135,19 @@
     "https://fa.wikisource.org/wiki/قانون_امور_حسبی",
     "https://dadyar.org/library/laws/non-contentious-matters-law-1319",
     "https://hoghogh.ai/laws/قانون-مدنی/946",
-    "https://vakilsoal.com/wp-content/uploads/2024/08/قانون-مدني.pdf"
+    "https://vakilsoal.com/wp-content/uploads/2024/08/قانون-مدني.pdf",
+    "https://hoghogh.ai/laws/قانون-برنامه-پنجساله-هفتم-پیشرفت-جمهوری-اسلامی-ایران-۱۴۰۳ـ-۱۴۰۷/113",
+    "https://hoghogh.ai/circulars/c-3c0a908d",
+    "https://hoghogh.ai/advisory-opinions/a-ce637a30",
+    "https://lawlex.ir/opinions/opinion-7-1404-573",
+    "https://hoghogh.ai/advisory-opinions/a-0b4a0ebb",
+    "https://hoghogh.ai/advisory-opinions/a-c3eaeb8f"
   ],
   "verification": {
     "secondary_text_collation": true,
     "official_gazette_image_verified": false,
     "official_consolidated_text_verified": false,
-    "latest_inheritance_certificate_procedure_verified": false,
+    "latest_inheritance_certificate_procedure_verified": true,
     "tax_rules_current_verified": false,
     "last_reviewed": "2026-12-04"
   },
@@ -108,6 +156,7 @@
     "ماده ۹۴۷ قانون مدنی حذف شده است و متن سابق آن قانون جاری نیست.",
     "سهم زوجه از قیمت اموال غیرمنقول تابع اصلاح ۱۳۸۷ و تبصره ۱۳۸۹ ماده ۹۴۶ است.",
     "در وصیت بیش از ثلث، اجازه وراث و اهلیت هر یک باید جداگانه بررسی شود.",
-    "رد ترکه به معنای اسقاط سهم‌الارث نیست و آثار آن عمدتاً ناظر به اداره و دیون است."
+    "رد ترکه به معنای اسقاط سهم‌الارث نیست و آثار آن عمدتاً ناظر به اداره و دیون است.",
+    "از تاریخ اجرای بند «ث» ماده ۱۱۳ برنامه هفتم، مرجع عمومی صدور گواهی انحصار وراثت سازمان ثبت احوال است؛ تشریفات قدیمی مواد ۳۶۰ به بعد قانون امور حسبی را بدون لحاظ آیین‌نامه ۱۴۰۳/۱۲/۲۶ به‌عنوان مسیر جاری معرفی نکن."
   ]
 }
