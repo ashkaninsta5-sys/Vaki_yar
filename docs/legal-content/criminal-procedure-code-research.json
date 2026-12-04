@@ -1,0 +1,218 @@
+{
+  "title": "پرونده پژوهشی قانون آیین دادرسی کیفری",
+  "law": {
+    "name": "قانون آیین دادرسی کیفری",
+    "adoption_date": "1392/12/04",
+    "verification": "research_dossier; full official consolidated text and amendments pending"
+  },
+  "updated_at": "2026-12-04",
+  "status": "research_dossier_not_complete_article_text",
+  "stages": [
+    {
+      "name": "کشف جرم و تعقیب",
+      "focus": [
+        "گزارش و شکایت",
+        "جرم مشهود و غیرمشهود",
+        "اختیارات ضابطان",
+        "جرایم قابل گذشت",
+        "ترک تعقیب"
+      ]
+    },
+    {
+      "name": "تحقیقات مقدماتی",
+      "focus": [
+        "بازپرس و دادستان",
+        "احضار و جلب",
+        "تفهیم اتهام",
+        "حق سکوت و وکیل",
+        "قرار تأمین و نظارت قضایی",
+        "رسیدگی مستقیم دادگاه"
+      ]
+    },
+    {
+      "name": "ختم تحقیقات",
+      "focus": [
+        "جلب به دادرسی",
+        "منع تعقیب",
+        "موقوفی تعقیب",
+        "کیفرخواست",
+        "کشف دلیل جدید"
+      ]
+    },
+    {
+      "name": "صلاحیت و دادگاه",
+      "focus": [
+        "کیفری یک و دو",
+        "انقلاب",
+        "اطفال و نوجوانان",
+        "نظامی",
+        "صلاحیت ذاتی و محلی",
+        "ماده 311"
+      ]
+    },
+    {
+      "name": "رسیدگی و رأی",
+      "focus": [
+        "حق دفاع",
+        "علنی بودن",
+        "استدلال و استناد رأی",
+        "حقوق خصوصی بزه‌دیده"
+      ]
+    },
+    {
+      "name": "اعتراض",
+      "focus": [
+        "اعتراض به قرارها",
+        "واخواهی",
+        "تجدیدنظر",
+        "فرجام",
+        "اعاده دادرسی",
+        "ماده 477"
+      ]
+    },
+    {
+      "name": "اجرای احکام",
+      "focus": [
+        "قاضی اجرای احکام",
+        "حبس و جزای نقدی",
+        "آزادی مشروط",
+        "مجازات جایگزین",
+        "رد مال و ضرر و زیان"
+      ]
+    }
+  ],
+  "key_articles": [
+    {
+      "article": 79,
+      "topic": "ترک تعقیب در جرایم قابل گذشت و شرایط آن"
+    },
+    {
+      "article": 80,
+      "topic": "بایگانی پرونده و شرایط قانونی"
+    },
+    {
+      "article": 270,
+      "topic": "قرارهای قابل اعتراض"
+    },
+    {
+      "article": 271,
+      "topic": "مرجع رسیدگی به اعتراض به قرارهای قابل اعتراض"
+    },
+    {
+      "article": 273,
+      "topic": "رسیدگی به اعتراض و قابلیت اعتراض در موارد خاص"
+    },
+    {
+      "article": 274,
+      "topic": "نقض قرار و تکمیل تحقیقات"
+    },
+    {
+      "article": 278,
+      "topic": "تعقیب مجدد پس از کشف دلیل جدید در شرایط قانونی"
+    },
+    {
+      "article": 285,
+      "topic": "دادسرای ویژه نوجوانان و استثنای تحقیقات"
+    },
+    {
+      "article": 302,
+      "topic": "صلاحیت دادگاه کیفری یک"
+    },
+    {
+      "article": 306,
+      "topic": "رسیدگی مستقیم به جرایم منافی عفت در حدود قانون"
+    },
+    {
+      "article": 311,
+      "topic": "رسیدگی به اتهام شرکا و معاونان"
+    },
+    {
+      "article": 340,
+      "topic": "رسیدگی مستقیم به جرایم در صلاحیت کیفری دو در موارد قانونی"
+    },
+    {
+      "article": 427,
+      "topic": "قابلیت تجدیدنظر و فرجام آرا"
+    },
+    {
+      "article": 428,
+      "topic": "آرای قابل فرجام در دیوان عالی کشور"
+    },
+    {
+      "article": 471,
+      "topic": "الزام‌آوری آرای وحدت رویه"
+    }
+  ],
+  "precedents": [
+    {
+      "number": 754,
+      "date": "1395/08/25",
+      "topic": "قابلیت فرجام‌خواهی رأی دادگاه کیفری یک در تأیید قرار منع تعقیب در جرایم موضوع ماده 302",
+      "status": "published_text_retrieved; official_gazette_copy_pending",
+      "binding": true
+    },
+    {
+      "number": 833,
+      "date": "1402/04/27",
+      "topic": "اعتراض سازمان بازرسی کل کشور به قرار نهایی دادسرا با درخواست سازمان و موافقت دادستان",
+      "status": "full_published_text_retrieved; official_gazette_image_pending",
+      "binding": true
+    },
+    {
+      "number": 863,
+      "date": "1404/03/20",
+      "publication_letter_date": "1404/03/31",
+      "publication_letter_number": "9000/3831/110",
+      "topic": "صلاحیت رسیدگی به اتهام معاونت یا مشارکت نظامی با متهم غیرنظامی؛ تفسیر ماده 311 و استثنای قانون خاص",
+      "status": "full_published_text_retrieved; official_gazette_image_pending",
+      "binding": true
+    }
+  ],
+  "advisory_opinions": [
+    {
+      "number": "7/1402/754",
+      "date": "1402/10/04",
+      "topic": "استرداد اعتراض به قرار، ترک تعقیب در جریان اعتراض، رسیدگی مستقیم دادگاه و عدم صلاحیت دادسرا",
+      "status": "published_text_retrieved; issuer_original_pending",
+      "binding": false
+    }
+  ],
+  "source_manifest": [
+    {
+      "name": "قانون آیین دادرسی کیفری ۱۳۹۲",
+      "url": "https://www.iranrights.org/attachments/library/doc_609.pdf",
+      "type": "statute_copy",
+      "verification": "secondary_host_copy; official_text_reconciliation_pending"
+    },
+    {
+      "name": "رأی وحدت رویه ۷۵۴",
+      "url": "https://www.ekhtebar.ir/",
+      "type": "precedent",
+      "verification": "published_copy; official_publication_pending"
+    },
+    {
+      "name": "رأی وحدت رویه ۸۳۳",
+      "url": "https://lawlex.ir/vahdat/vahdat-833",
+      "type": "precedent",
+      "verification": "full_published_text_retrieved; official_publication_pending"
+    },
+    {
+      "name": "رأی وحدت رویه ۸۶۳",
+      "url": "https://hoghogh.ai/",
+      "type": "precedent",
+      "verification": "full_published_text_retrieved; official_publication_pending"
+    },
+    {
+      "name": "نظریه مشورتی ۷/۱۴۰۲/۷۵۴",
+      "url": "https://asbahi-lawyer.ir/",
+      "type": "advisory_opinion",
+      "verification": "published_text_retrieved; issuer_original_pending"
+    }
+  ],
+  "limitations": [
+    "متن کامل تمام مواد و تبصره‌ها در این نسخه درج نشده است.",
+    "اصلاحات، نسخ و وضعیت جاری مواد نیازمند تطبیق با روزنامه رسمی و پایگاه ملی قوانین است.",
+    "نظریات مشورتی الزام‌آور نیستند.",
+    "در پرونده‌های خاص، قوانین صلاحیت و آیین‌نامه‌های ویژه باید جداگانه بررسی شوند."
+  ]
+}
