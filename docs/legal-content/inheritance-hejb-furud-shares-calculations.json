@@ -36,7 +36,8 @@
       },
       {
         "articles": "931-935",
-        "status": "summary_only_pending_official_image_collation"
+        "status": "secondary_text_checked_full_analysis_added_official_image_pending",
+        "note_fa": "متن کامل و شرح تفصیلی مواد ۹۳۱ تا ۹۳۵، تفکیک اعمام و اخوال، ابوینی/ابی/امی، نسبت‌های سدس و ثلث و مثال‌های عددی افزوده شد؛ مقابله تصویر رسمی هنوز باز است."
       },
       {
         "article": "914",
@@ -226,6 +227,95 @@
         "946",
         "949"
       ]
+    },
+    {
+      "id": "paternal_uncles-full_blood",
+      "estate": 400000000,
+      "currency": "IRR",
+      "heirs": [
+        "one_full_paternal_uncle",
+        "two_full_paternal_aunts"
+      ],
+      "shares": [
+        {
+          "heir": "uncle",
+          "fraction": "1/2",
+          "amount": 200000000
+        },
+        {
+          "heir": "aunt_1",
+          "fraction": "1/4",
+          "amount": 100000000
+        },
+        {
+          "heir": "aunt_2",
+          "fraction": "1/4",
+          "amount": 100000000
+        }
+      ],
+      "articles": [
+        "931"
+      ]
+    },
+    {
+      "id": "maternal_paternal_uncles-maternal_half",
+      "estate": 600000000,
+      "currency": "IRR",
+      "heirs": [
+        "one_maternal_half_paternal_uncle",
+        "two_full_paternal_uncles"
+      ],
+      "shares": [
+        {
+          "heir": "maternal_half_uncle",
+          "fraction": "1/6",
+          "amount": 100000000
+        },
+        {
+          "heir": "full_uncle_each",
+          "fraction": "5/12",
+          "amount": 250000000
+        }
+      ],
+      "articles": [
+        "932"
+      ]
+    },
+    {
+      "id": "maternal_uncles-aunts",
+      "estate": 900000000,
+      "currency": "IRR",
+      "heirs": [
+        "one_full_maternal_uncle",
+        "two_full_maternal_aunts",
+        "one_full_paternal_uncle",
+        "one_full_paternal_aunt"
+      ],
+      "shares": [
+        {
+          "heir": "maternal_uncle_each",
+          "fraction": "1/9",
+          "amount": 100000000
+        },
+        {
+          "heir": "maternal_aunt_each",
+          "fraction": "1/9",
+          "amount": 100000000
+        },
+        {
+          "heir": "paternal_uncle",
+          "fraction": "4/9",
+          "amount": 400000000
+        },
+        {
+          "heir": "paternal_aunt",
+          "fraction": "2/9",
+          "amount": 200000000
+        }
+      ],
+      "articles": [
+        "935"
+      ]
     }
   ],
   "official_precedents": [
@@ -282,11 +372,12 @@
     "secondary_sources_reviewed": true,
     "official_gazette_image_verified": false,
     "article_912_full_text_verified": true,
-    "articles_931_935_full_text_verified": false,
+    "articles_931_935_full_text_verified": true,
     "article_946_amendment_applied": true,
     "last_reviewed": "2026-12-04",
     "article_912_official_image_verified": false,
-    "estate_debts_acceptance_rejection_reviewed": true
+    "estate_debts_acceptance_rejection_reviewed": true,
+    "articles_931_935_official_image_verified": false
   },
   "sources": [
     "https://www.vakilatazare.ir/laws/ghanoon-madani?page=9",
@@ -299,7 +390,11 @@
     "https://hoghogh.ai/advisory-opinions/a-af1cbf76",
     "https://asbahi-lawyer.ir/vahdat/رای-وحدت-رویه-شماره-۵۴-مورخ-۱۳۵۱-۱۰-۱۳-ه",
     "https://advisea.ir/assets/files/f202205100516201497.pdf",
-    "https://law-ir.ir/advisory-opinions/cat/1379/"
+    "https://law-ir.ir/advisory-opinions/cat/1379/",
+    "https://haghparvar.ir/laws/civil-code",
+    "https://www.iranrights.org/attachments/library/doc_830.pdf",
+    "https://parsamadani.ir/articles/931/",
+    "https://parsamadani.ir/articles/935/"
   ],
   "cautions_fa": [
     "ترکه خالص پس از حقوق و دیون مقدم مبنای محاسبه است.",
@@ -307,6 +402,8 @@
     "مواد ۹۱۲ و ۹۳۱ تا ۹۳۵ تا تطبیق رسمی نهایی، نیازمند بررسی متن تصویری‌اند.",
     "مثال‌های عددی آموزشی‌اند و جایگزین محاسبه شجره واقعی وراث نیستند.",
     "نظریات مشورتی ۷/۱۴۰۰/۱۲۷۹ و ۷/۱۴۰۳/۸۸۰ تفسیری و غیرالزام‌آورند؛ رأی وحدت رویه محسوب نمی‌شوند.",
-    "اسقاط حق ارث پیش از فوت مورث معتبر نیست؛ نظریه مشورتی ۱۰۶۱/۷ مؤید تفسیر مواد ۸۶۷ و ۸۶۸ است، اما الزام‌آور نیست."
+    "اسقاط حق ارث پیش از فوت مورث معتبر نیست؛ نظریه مشورتی ۱۰۶۱/۷ مؤید تفسیر مواد ۸۶۷ و ۸۶۸ است، اما الزام‌آور نیست.",
+    "در مواد ۹۳۱ تا ۹۳۵ باید شاخه اعمام از اخوال و قرابت ابوینی/ابی/امی از یکدیگر تفکیک شود؛ قاعده دو برابر بودن سهم مرد در شاخه اعمام به اخوال تسری ندارد.",
+    "متن مواد ۹۳۱ تا ۹۳۵ در متن تنقیح‌شده بازنشرشده با ارجاع به qavanin.ir بررسی شده، اما تصویر روزنامه رسمی برای این مواد هنوز مقابله نشده است."
   ]
 }
