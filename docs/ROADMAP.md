@@ -614,3 +614,13 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Add privacy, personal data, chain-of-custody, metadata, forensic imaging and hash-verification checklist.
 - [ ] Obtain official Gazette / official issuer copies and verify all amendments and fine adjustments.
 - [ ] Expand research on privacy offences, electronic evidence exclusion/weight, intermediary liability and cross-border/cloud evidence.
+
+
+### Phase 35 — Public morality, privacy and family-related offences — 2026-12-04
+- [x] Map Penal Code Book Five Articles 637–648, 668–669 and cybercrime Articles 744–746.
+- [x] Record repeal of Articles 642, 645 and 646 by the Family Protection Act 1391.
+- [x] Add Advisory Opinion 7/1403/694 on the content-based assessment of text messages/calls under Article 637.
+- [x] Add Advisory Opinion 7/1401/70 on the meaning of private images under Article 745.
+- [x] Map Child and Adolescent Protection Act 1399 Articles 17–22, including identity and privacy protections.
+- [x] Distinguish harassment, threat, extortion, coercion to sign documents, professional secrecy and non-consensual publication.
+- [ ] Obtain official issuer copies and Gazette consolidation; expand verified case-law research.
