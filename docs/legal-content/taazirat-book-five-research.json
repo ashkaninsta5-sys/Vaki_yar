@@ -1,0 +1,285 @@
+{
+  "title": "پرونده پژوهشی کتاب پنجم قانون مجازات اسلامی: تعزیرات و مجازات‌های بازدارنده",
+  "phase": 26,
+  "law": {
+    "name": "کتاب پنجم قانون مجازات اسلامی (تعزیرات و مجازات‌های بازدارنده)",
+    "adoption_date": "1375/03/02",
+    "status": "research_dossier",
+    "official_consolidation_verified": false
+  },
+  "updated_at": "2026-12-04",
+  "status": "research_dossier_not_consolidated_official_text",
+  "related_laws": [
+    {
+      "name": "قانون کاهش مجازات حبس تعزیری",
+      "date": "1399/02/23",
+      "effects": [
+        "اصلاح مجازات مواد 614، 621 و 677 در حدود ماده 1",
+        "اصلاح ماده 104 قانون مجازات اسلامی",
+        "نسخ ماده 666 کتاب پنجم و تبصره آن"
+      ],
+      "verification": "secondary_text_checked_official_gazette_check_pending"
+    },
+    {
+      "name": "قانون اصلاح ماده 104 قانون مجازات اسلامی",
+      "date": "1403/02/25",
+      "effects": [
+        "حذف عبارت مربوط به کلاهبرداری و انتقال مال غیر از فهرست قابل گذشت",
+        "حذف جرایم در حکم کلاهبرداری و سرقت‌های موضوع مواد 656،657،661،665 از شمول فهرست ماده 104"
+      ],
+      "verification": "law_text_cross_checked_secondary_sources_official_image_pending"
+    },
+    {
+      "name": "قانون جرایم رایانه‌ای",
+      "date": "1388/03/05",
+      "articles": "56 ماده؛ مواد 729 تا 782 در مجموعه تعزیرات",
+      "verification": "secondary_text_checked_official_gazette_check_pending"
+    },
+    {
+      "name": "قانون تشدید مجازات مرتکبین ارتشاء و اختلاس و کلاهبرداری",
+      "date": "1367/09/15",
+      "verification": "separate_consolidation_required"
+    },
+    {
+      "name": "قانون مجازات راجع به انتقال مال غیر",
+      "date": "1308",
+      "verification": "separate_consolidation_required"
+    }
+  ],
+  "sections": [
+    {
+      "id": "security_public_order",
+      "title": "جرایم علیه امنیت و آسایش عمومی",
+      "articles": [
+        "498-505",
+        "607",
+        "610"
+      ],
+      "topics": [
+        "دسته و جمعیت",
+        "تبانی",
+        "تمرد",
+        "اسرار و اسناد"
+      ]
+    },
+    {
+      "id": "dignity_freedom",
+      "title": "حیثیت، آبرو و آزادی اشخاص",
+      "articles": [
+        "608",
+        "609",
+        "621",
+        "641",
+        "669",
+        "694",
+        "697",
+        "698"
+      ],
+      "topics": [
+        "توهین",
+        "تهدید",
+        "مزاحمت تلفنی",
+        "آدم‌ربایی",
+        "ورود به عنف",
+        "افترا",
+        "نشر اکاذیب"
+      ]
+    },
+    {
+      "id": "bodily_integrity",
+      "title": "تمامیت جسمانی و اشخاص",
+      "articles": [
+        "613",
+        "614",
+        "615",
+        "622"
+      ],
+      "topics": [
+        "شروع به قتل",
+        "ضرب و جرح",
+        "منازعه",
+        "سقط جنین",
+        "قانون حمایت از اطفال و نوجوانان"
+      ]
+    },
+    {
+      "id": "property",
+      "title": "اموال و مالکیت",
+      "articles": [
+        "651-667",
+        "674-689",
+        "690-694"
+      ],
+      "topics": [
+        "سرقت",
+        "خیانت در امانت",
+        "تخریب",
+        "تصرف عدوانی",
+        "کلاهبرداری و انتقال مال غیر در قوانین خاص"
+      ]
+    },
+    {
+      "id": "forgery",
+      "title": "جعل و استفاده از سند مجعول",
+      "articles": [
+        "523-542",
+        "536"
+      ],
+      "topics": [
+        "جعل مادی و مفادی",
+        "اسناد رسمی و عادی",
+        "علم به جعلیت",
+        "استفاده از سند مجعول"
+      ]
+    },
+    {
+      "id": "cyber",
+      "title": "جرایم رایانه‌ای",
+      "articles": [
+        "729-782"
+      ],
+      "topics": [
+        "دسترسی غیرمجاز",
+        "شنود",
+        "جعل و تخریب داده",
+        "سرقت داده",
+        "کلاهبرداری رایانه‌ای",
+        "هتک حیثیت و نشر اکاذیب رایانه‌ای"
+      ]
+    }
+  ],
+  "amendment_alerts": [
+    {
+      "law": "قانون کاهش مجازات حبس تعزیری",
+      "date": "1399/02/23",
+      "provisions": [
+        "614",
+        "621",
+        "677",
+        "104",
+        "666"
+      ],
+      "note": "ماده 666 نسخ شده؛ تبصره ماده 621 نیز نسخ و شروع به جرم تابع ماده 122 قانون مجازات اسلامی است."
+    },
+    {
+      "law": "قانون اصلاح ماده 104 قانون مجازات اسلامی",
+      "date": "1403/02/25",
+      "provisions": [
+        "104"
+      ],
+      "note": "کلاهبرداری، انتقال مال غیر، جرایم در حکم کلاهبرداری و سرقت‌های مواد 656،657،661 و 665 از عبارت قابل‌گذشت ماده 104 حذف شده‌اند. اثر زمانی بر پرونده‌های سابق نیازمند تحلیل مستقل است."
+    }
+  ],
+  "key_articles": [
+    {
+      "articles": "498-505",
+      "topic": "جرایم امنیتی",
+      "verification": "article_by_article_review_pending"
+    },
+    {
+      "articles": "523-542",
+      "topic": "جعل و تزویر",
+      "verification": "article_by_article_review_pending"
+    },
+    {
+      "articles": "607-615",
+      "topic": "تمرد، توهین، شروع به قتل، ضرب و جرح و منازعه",
+      "verification": "article_by_article_review_pending"
+    },
+    {
+      "articles": "621",
+      "topic": "آدم‌ربایی؛ اصلاح 1399",
+      "verification": "amendment_flagged"
+    },
+    {
+      "articles": "641",
+      "topic": "مزاحمت تلفنی",
+      "verification": "article_by_article_review_pending"
+    },
+    {
+      "articles": "651-667",
+      "topic": "سرقت؛ ماده 666 نسخ شده",
+      "verification": "amendment_flagged"
+    },
+    {
+      "articles": "669",
+      "topic": "تهدید",
+      "verification": "article_by_article_review_pending"
+    },
+    {
+      "articles": "674",
+      "topic": "خیانت در امانت",
+      "verification": "article_by_article_review_pending"
+    },
+    {
+      "articles": "677",
+      "topic": "تخریب؛ اصلاح 1399",
+      "verification": "amendment_flagged"
+    },
+    {
+      "articles": "690-700",
+      "topic": "تصرف، افترا و نشر اکاذیب",
+      "verification": "article_by_article_review_pending"
+    },
+    {
+      "articles": "729-782",
+      "topic": "جرایم رایانه‌ای",
+      "verification": "secondary_text_checked_official_gazette_check_pending"
+    }
+  ],
+  "precedents": [],
+  "advisory_opinions": [
+    {
+      "number": "7/1403/752",
+      "date": "1404/01/17",
+      "topic": "اثر زمانی اصلاح ماده 104 قانون مجازات اسلامی 1403 بر جرایم کلاهبرداری، انتقال مال غیر و سرقت‌های خارج‌شده از فهرست قابل گذشت",
+      "status": "research_lead_only_full_issuer_original_and_complete_conclusion_pending",
+      "binding": false
+    }
+  ],
+  "analysis_checklist": [
+    "متن لازم‌الاجرا در تاریخ رفتار",
+    "عنصر مادی و نتیجه",
+    "موضوع جرم و تعلق مال یا حق",
+    "سوءنیت عام و خاص",
+    "سببیت و انتساب",
+    "شروع، مشارکت، معاونت و تعدد",
+    "قابل‌گذشت بودن بر مبنای ماده 104 اصلاحی 1403",
+    "درجه مجازات و قواعد تخفیف و تعلیق",
+    "صلاحیت و مهلت‌های شکلی",
+    "تفکیک اختلاف حقوقی از رفتار مجرمانه"
+  ],
+  "sources": [
+    {
+      "id": "law-ir-taazirat",
+      "url": "https://adlio.ir/law/قانون-مجازات-اسلامی-مصوب-1392-02-01/کتاب-پنجم-تعزیرات-و-مجازات‌های-بازدارنده",
+      "type": "secondary_legal_database",
+      "note": "متن برخط مواد کتاب پنجم"
+    },
+    {
+      "id": "reduction-1399",
+      "url": "https://law-ir.ir/law/cat/1654/",
+      "type": "secondary_legal_database",
+      "note": "قانون کاهش مجازات حبس تعزیری"
+    },
+    {
+      "id": "amendment-104-1403",
+      "url": "https://amagestate.com/legal/fraud-law-amendment-illegal-transfer/",
+      "type": "secondary_legal_database",
+      "note": "متن قانون اصلاح ماده 104"
+    },
+    {
+      "id": "cybercrime-1388",
+      "url": "https://law-ir.ir/law/cat/1644/",
+      "type": "secondary_legal_database",
+      "note": "قانون جرایم رایانه‌ای"
+    }
+  ],
+  "verification": {
+    "official_gazette_article_by_article": false,
+    "national_law_database_crosscheck": false,
+    "full_text_transcription": false,
+    "unity_precedents_verified": false,
+    "advisory_opinions_issuer_original_verified": false
+  }
+}
