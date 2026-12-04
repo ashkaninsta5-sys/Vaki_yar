@@ -1,0 +1,87 @@
+{
+  "title": "اجرای احکام مدنی و اعتراض به عملیات اجرایی",
+  "slug": "civil-enforcement-execution-and-third-party-objections",
+  "reviewed_on": "2026-12-04",
+  "status": "research_dossier_official_source_collation_pending",
+  "related_dossiers": [
+    "financial-judgments-enforcement",
+    "civil-procedure-code"
+  ],
+  "statutes": [
+    {
+      "name": "قانون اجرای احکام مدنی",
+      "date": "۱۳۵۶/۰۸/۰۱",
+      "scope": "صدور اجراییه، توقیف، ارزیابی، فروش، مزایده، اعتراض ثالث اجرایی، اجرای عین و عمل"
+    },
+    {
+      "name": "قانون نحوه اجرای محکومیت‌های مالی",
+      "date": "۱۳۹۴",
+      "scope": "اعسار، تقسیط، شناسایی اموال، مستثنیات دین، ضمانت اجرا؛ پرونده مستقل مرتبط"
+    }
+  ],
+  "key_topics": [
+    "شرایط اجرا و اجراییه",
+    "صلاحیت واحد اجرای احکام",
+    "شناسایی و توقیف اموال",
+    "مستثنیات دین",
+    "ارزیابی و مزایده",
+    "اعتراض ثالث اجرایی مواد ۱۴۶ و ۱۴۷",
+    "شکایت از عملیات اجرایی",
+    "اجرای احکام مالی و غیرمالی"
+  ],
+  "precedents": [
+    {
+      "type": "رأی وحدت رویه",
+      "number": "۸۴۵",
+      "date": "۱۴۰۲/۱۲/۰۸",
+      "authority": "هیأت عمومی دیوان عالی کشور",
+      "topic": "امکان استماع دعوای ابطال مزایده و سند انتقال اجرایی در صورت تخلفات مؤثر",
+      "status": "identified_secondary_full_text_official_copy_pending",
+      "binding": true
+    },
+    {
+      "type": "نظریه مشورتی",
+      "number": "۷/۱۴۰۵/۴۵",
+      "date": "۱۴۰۵/۰۳/۱۳",
+      "topic": "مستثنیات دین و اثر آن بر تأیید مزایده",
+      "status": "secondary_copy_official_issuer_copy_pending",
+      "binding": false
+    },
+    {
+      "type": "نظریه مشورتی",
+      "number": "۷/۱۴۰۴/۵۷۸",
+      "date": null,
+      "topic": "اختیارات دادرس اجرای احکام مدنی",
+      "status": "secondary_copy_exact_date_and_official_copy_pending",
+      "binding": false
+    },
+    {
+      "type": "نظریه مشورتی",
+      "number": "۷/۱۳۷۶/۵۳۰",
+      "date": "۱۳۷۶/۰۳/۰۳",
+      "topic": "اجرا و مزایده مال در اجاره",
+      "status": "secondary_reference_official_copy_pending",
+      "binding": false
+    },
+    {
+      "type": "نظریه مشورتی",
+      "number": "۷/۱۳۸۶/۷۱۶۳",
+      "date": "۱۳۸۶/۱۰/۲۶",
+      "topic": "اعتراض ثالث اجرایی ماده ۱۴۷",
+      "status": "secondary_reference_official_copy_pending",
+      "binding": false
+    }
+  ],
+  "verification": {
+    "official_gazette_full_text_checked": false,
+    "official_images_checked": false,
+    "advisory_opinions_primary_copies_checked": false,
+    "case_law_primary_copies_checked": false
+  },
+  "warnings": [
+    "قانون نحوه اجرای محکومیت‌های مالی در پرونده مستقل موجود است و این پرونده از تکرار متن کامل آن خودداری می‌کند.",
+    "اعتراض ثالث اجرایی مواد ۱۴۶ و ۱۴۷ از اعتراض ثالث نسبت به اصل رأی مواد ۴۱۷ به بعد آیین دادرسی مدنی جداست.",
+    "نظریات مشورتی الزام‌آور نیستند.",
+    "رأی وحدت رویه ۸۴۵ فقط در حدود تخلفات مؤثر مزایده تفسیر شود."
+  ]
+}
