@@ -523,3 +523,11 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Add verified Unity Precedents by offence category; do not add unverified case numbers or confuse ordinary chamber judgments with Unity Precedents.
 - [ ] Obtain issuer-original advisory opinions, including complete text and conclusion of Advisory Opinion 7/1403/752 (1404/01/17), and preserve their non-binding status.
 - [ ] Build a separate consolidated-text archive and article-level amendment/effective-date history before describing this dossier as current consolidated law.
+
+
+### Phase 26 supplementary update — advisory opinions and precedents — 2026-12-04
+- [x] Add Advisory Opinions 7/1403/752 (1404/01/17), 7/1403/319 (1403/11/07) and 7/1402/953 (1402/11/29), with non-binding status and issuer-original verification flags.
+- [x] Record the temporal effect of the 1403 Article 104 amendment on pre-amendment offences, including limitation, offence grading, jurisdiction, withdrawal/request to discontinue, suspension of prosecution and exemption from punishment.
+- [x] Add distinctions among defamation (Article 697), falsehood publication (Article 698), cyber falsehood publication (Article 746), threat (Article 669) and insult (Article 608).
+- [ ] Obtain issuer-original copies of all three advisory opinions and verify their complete text.
+- [ ] Continue official archive research for directly relevant Unity Precedents on fraud, breach of trust, forgery, threat, defamation and falsehood publication; no unverified precedent was inserted.
