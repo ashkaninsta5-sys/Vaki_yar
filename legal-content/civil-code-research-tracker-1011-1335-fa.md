@@ -377,3 +377,15 @@ https://github.com/ashkaninsta5-sys/Vaki_yar/blob/main/docs/legal-content/civil-
 
 سند مادر:
 https://github.com/ashkaninsta5-sys/Vaki_yar/blob/main/docs/legal-content/civil-code-and-unity-precedents-master-register-fa.md
+
+
+## نمایه‌سازی سراسری مخزن
+- [x] نمایه جامع محتوای حقوقی مخزن ایجاد و در `docs/legal-content/legal-research-master-index-fa.md` ثبت شد.
+- [x] پیوند نمایه به README و بانک مادر آرای وحدت رویه اضافه شد.
+- [x] موجودی دو مسیر اصلی در زمان تهیه نمایه شمارش شد: ۲۰۶ فایل در `docs/legal-content/` و ۴۸ فایل در `legal-content/`، جمعاً ۲۵۴ فایل.
+- [x] الحاقیه‌های پیشین آرای وحدت رویه ۰۱ تا ۱۴ و بانک مادر پیشین از طریق نمایه به بانک جاری متصل شدند؛ اسناد قبلی بدون حذف حفظ شده‌اند.
+- [ ] تطبیق رکوردبه‌رکورد برای حذف تکرارهای احتمالی آرای وحدت رویه.
+- [ ] ادامه بررسی آرشیو عمومی از رأی ۸۷۲ به عقب و مقابله همه متن‌ها با نسخه رسمی.
+
+نمایه جامع:
+https://github.com/ashkaninsta5-sys/Vaki_yar/blob/main/docs/legal-content/legal-research-master-index-fa.md
