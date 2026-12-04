@@ -604,3 +604,13 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Distinguish criminal smuggling from regulatory violations, bank supervision breaches from crimes, and tax offences from tax non-compliance.
 - [ ] Obtain official Gazette copies and perform article-by-article consolidation for the laws and precedents.
 - [ ] Expand precedent and advisory-opinion research on banking offences, tax crimes, and economic disruption.
+
+
+### Phase 34 — Cybercrime, privacy and electronic evidence — 2026-12-04
+- [x] Map the Computer Crimes Act 1388 and its corresponding Penal Code numbering (Articles 729–782).
+- [x] Map Criminal Procedure Code Articles 664–687 on preservation, production, search, seizure, interception and admissibility of electronic evidence.
+- [x] Add Advisory Opinions 7/1401/1308 (VPN preparation/use is not criminal per se) and 7/99/1494 (Article 741 computer-related fraud is distinct from traditional fraud for Article 4 of the Intensification Act).
+- [x] Record selected non-binding judicial decisions separately from binding Unity Precedents.
+- [x] Add privacy, personal data, chain-of-custody, metadata, forensic imaging and hash-verification checklist.
+- [ ] Obtain official Gazette / official issuer copies and verify all amendments and fine adjustments.
+- [ ] Expand research on privacy offences, electronic evidence exclusion/weight, intermediary liability and cross-border/cloud evidence.
