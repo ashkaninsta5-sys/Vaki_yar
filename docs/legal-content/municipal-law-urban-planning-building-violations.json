@@ -1,0 +1,146 @@
+{
+  "dossier_id": "municipal-law-urban-planning-building-violations-fa",
+  "title_fa": "پرونده جامع قانون شهرداری، تخلفات ساختمانی و مقررات شهرسازی",
+  "prepared_date": "2026-12-04",
+  "status": "compiled_with_selected_precedents_official_collation_pending",
+  "laws": [
+    {
+      "name_fa": "قانون شهرداری",
+      "year": 1334,
+      "focus": [
+        "55",
+        "77",
+        "99",
+        "100",
+        "101"
+      ],
+      "amendments_collation_pending": true
+    },
+    {
+      "name_fa": "قانون تأسیس شورای عالی شهرسازی و معماری ایران",
+      "year": 1351
+    },
+    {
+      "name_fa": "قانون تغییر نام وزارت آبادانی و مسکن به وزارت مسکن و شهرسازی و تعیین وظایف آن",
+      "year": 1353
+    },
+    {
+      "name_fa": "قانون حفظ کاربری اراضی زراعی و باغ‌ها",
+      "year": 1374,
+      "amended": true
+    },
+    {
+      "name_fa": "قانون تعاریف محدوده و حریم شهر، روستا و شهرک و نحوه تعیین آنها",
+      "year": 1384
+    },
+    {
+      "name_fa": "قانون تعیین وضعیت املاک واقع در طرح‌های دولتی و شهرداری‌ها",
+      "year": 1367,
+      "amended": true
+    },
+    {
+      "name_fa": "لایحه قانونی نحوه خرید و تملک اراضی و املاک برای اجرای برنامه‌های عمومی، عمرانی و نظامی دولت",
+      "year": 1358
+    },
+    {
+      "name_fa": "قانون دیوان عدالت اداری",
+      "year": 1392,
+      "major_amendment_year": 1402
+    }
+  ],
+  "jurisdiction": [
+    {
+      "commission": "ماده 100",
+      "scope_fa": "تخلفات ساختمانی در محدوده و حریم شهرها طبق قانون"
+    },
+    {
+      "commission": "تبصره 2 بند 3 ماده 99",
+      "scope_fa": "تخلفات ساختمانی خارج از حریم مصوب شهرها"
+    },
+    {
+      "commission": "ماده 77",
+      "scope_fa": "اختلاف مؤدی و شهرداری درباره عوارض و بهای خدمات"
+    },
+    {
+      "commission": "کمیسیون ماده 5",
+      "scope_fa": "بررسی و تصویب طرح تفصیلی و تغییرات آن در حدود قوانین"
+    }
+  ],
+  "precedents": [
+    {
+      "type": "unification",
+      "number": "121",
+      "date": "1385-03-07",
+      "court": "هیات عمومی دیوان عدالت اداری",
+      "topic_fa": "صرف احداث بدون پروانه با رعایت اصول سه‌گانه لزوماً موجب قلع نیست؛ متن رسمی برای استناد مستقل تطبیق شود.",
+      "verified_official_text": false
+    },
+    {
+      "type": "unification",
+      "number": "577",
+      "date": "1393-04-23",
+      "court": "هیات عمومی دیوان عدالت اداری",
+      "topic_fa": "مؤید تفکیک فقدان پروانه از ضرورت قلع؛ متن رسمی برای استناد مستقل تطبیق شود.",
+      "verified_official_text": false
+    },
+    {
+      "type": "general_court_decision",
+      "number": "140331390001065297",
+      "date": null,
+      "court": "هیات عمومی دیوان عدالت اداری",
+      "topic_fa": "حدود صلاحیت کمیسیون ماده ۹۹ و عدم تسری معیارهای تبصره ۱ ماده ۱۰۰ به تخلفات خارج از حریم.",
+      "verified_official_text_pending": true
+    },
+    {
+      "type": "unification",
+      "number": "646865",
+      "date": "1404-03-13",
+      "court": "هیات عمومی دیوان عدالت اداری",
+      "topic_fa": "در نظریه ۷/۱۴۰۴/۶۸۱ به‌عنوان رأی مرتبط با ماده ۱۰۰ ذکر شده؛ موضوع و منطوق باید مستقلاً بررسی شود.",
+      "verified_official_text": false
+    }
+  ],
+  "advisory_opinions": [
+    {
+      "number": "7/1401/1073",
+      "date": "1402-04-25",
+      "topic_fa": "فقدان پروانه و اصول سه‌گانه، کاربری ملک در برابر پهنه، طرح جامع و تفصیلی، احراز مساحت تخلف",
+      "binding": false,
+      "source": "https://mehdigoudarzi.com/post/نظریه-مشورتی-شماره-7-1401-1073-مورخ-1402-04-25"
+    },
+    {
+      "number": "7/1404/681",
+      "date": "1404-10-28",
+      "topic_fa": "آثار رأی وحدت رویه 646865 مورخ 1404/03/13 در رسیدگی کمیسیون ماده 100",
+      "binding": false,
+      "official_text_pending": true
+    },
+    {
+      "number": "7/1405/261",
+      "date": null,
+      "topic_fa": "اجرای رأی قطعی قلع ماده 100 و منع توسعه عملیات تخریب به بخش‌های خارج از رأی؛ تاریخ دقیق در منبع بررسی‌شده احراز نشد.",
+      "binding": false,
+      "source": "https://hoghogh.ai/advisory-opinions/a-cd5ad656"
+    }
+  ],
+  "procedural_notes": [
+    "شکایت از رأی قطعی کمیسیون در دیوان عدالت اداری به خودی خود اجرای رأی را متوقف نمی‌کند؛ دستور موقت باید جداگانه درخواست شود.",
+    "مهلت شکایت باید با ماده 16 قانون دیوان عدالت اداری اصلاحی 1402 و وضعیت ابلاغ/اقامت شاکی محاسبه شود.",
+    "ماده 99 و ماده 100 صلاحیت‌های متفاوت و جغرافیای متفاوت دارند.",
+    "اعتراض به مطالبه فردی عوارض در ماده 77 از درخواست ابطال مصوبه عام در هیأت عمومی دیوان متفاوت است."
+  ],
+  "sources": [
+    "https://lawlex.ir/laws/shahrdari/100",
+    "https://lawlex.ir/laws/shahrdari/77",
+    "https://www.vakil-edalat.com/articlepage/detail/4436",
+    "https://mehdigoudarzi.com/post/نظریه-مشورتی-شماره-7-1401-1073-مورخ-1402-04-25",
+    "https://hoghogh.ai/case-law/اعلام-تعارض-بین-رای-شماره-۱۴۰۲۳۱۳۹۰۰۰۰۳۸۰۶۳۳-مورخ-۱۴۰۲-۲-۱۹-صادره-از",
+    "https://hoghogh.ai/advisory-opinions/a-cd5ad656"
+  ],
+  "verification": {
+    "official_gazette_full_collation": false,
+    "all_precedents_official_text_verified": false,
+    "municipal_fee_council_precedents_pending": true,
+    "last_reviewed": "2026-12-04"
+  }
+}
