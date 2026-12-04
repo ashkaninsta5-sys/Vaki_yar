@@ -768,3 +768,15 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Update both inheritance dossiers, structured topics, calculation examples, and calculator safeguards.
 - [ ] Compare Articles 936-939 against Official Gazette images and the official consolidated legislation database.
 - [ ] Resolve, with authoritative case-law or official interpretive material, the interaction between Article 936's exclusivity wording and a surviving spouse under Article 938; do not extend the exception by assumption.
+
+
+## Inheritance: Civil Code Articles 940-949 detailed review (2026-12-04)
+- [x] Add permanent-marriage requirement and cross-references for spouse shares under Articles 940-941.
+- [x] Add collective equal division of the surviving wives' quarter/eighth share under Article 942.
+- [x] Distinguish revocable divorce during iddah, bain divorce, divorce during illness, and marriage during illness under Articles 943-945.
+- [x] Apply the 1387 amendment to Article 946, the 1389 transitional proviso, repeal of Article 947, and Article 948's remedy after heirs refuse payment.
+- [x] Add Article 949's asymmetric sole-spouse outcomes and exact-fraction examples.
+- [x] Add non-binding Advisory Opinions 7/1402/14 and 7/1403/1137 on the transitional scope of Article 946 and recovery under Article 948.
+- [x] Update both inheritance dossiers, structured topics, calculations and calculator safeguards.
+- [ ] Collate Official Gazette images of the 1387 amendment, 1389 proviso and current Articles 940-949; verify official issuer copies of the advisory opinions.
+- [ ] Review the temporal application of Article 946 in partially partitioned estates and valuation-date disputes through primary case-law and official opinions.
