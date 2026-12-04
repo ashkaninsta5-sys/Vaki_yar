@@ -1,0 +1,130 @@
+{
+  "dossier_id": "iran-property-registration-deeds-cadastre-official-transactions",
+  "title_fa": "پرونده جامع قانون ثبت اسناد و املاک، کاداستر و ثبت رسمی معاملات",
+  "prepared_date": "2026-12-04",
+  "status": "research_compiled_official_sources_and_secondary_consolidation_pending",
+  "laws": [
+    {
+      "name_fa": "قانون ثبت اسناد و املاک",
+      "year": 1310,
+      "articles": "1-157",
+      "focus": [
+        "22",
+        "24",
+        "25",
+        "46",
+        "47",
+        "48",
+        "70",
+        "71",
+        "72",
+        "73",
+        "105-117"
+      ],
+      "official_collation_pending": true
+    },
+    {
+      "name_fa": "قانون افراز و فروش املاک مشاع",
+      "year": 1357,
+      "approval_date": "1357-08-22",
+      "articles": "1-6",
+      "focus": [
+        "1",
+        "2",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "name_fa": "قانون تعیین تکلیف وضعیت ثبتی اراضی و ساختمان‌های فاقد سند رسمی",
+      "year": 1390,
+      "approval_date": "1390-09-20",
+      "articles": "1-18",
+      "tabs": 19
+    },
+    {
+      "name_fa": "قانون جامع حدنگار (کاداستر) کشور",
+      "year": 1393,
+      "approval_date": "1393-11-12",
+      "articles": "1-20",
+      "tabs": 11,
+      "effective_date": "1394-01-01"
+    },
+    {
+      "name_fa": "قانون الزام به ثبت رسمی معاملات اموال غیرمنقول",
+      "year": 1403,
+      "approval_date": "1401-09-06",
+      "maturity_confirmation_date": "1403-02-26",
+      "official_gazette_number": "23068",
+      "official_gazette_date": "1403-03-17",
+      "articles": "1-15",
+      "focus": [
+        "1",
+        "3",
+        "4",
+        "5",
+        "6",
+        "10"
+      ]
+    }
+  ],
+  "key_distinctions": [
+    {
+      "term_fa": "سند مالکیت معارض",
+      "definition_fa": "وضعیت فنی و ثبتی صدور اسناد مالکیت متعارض، متمایز از صرف تعارض قراردادها."
+    },
+    {
+      "term_fa": "معامله معارض",
+      "definition_fa": "عنوان کیفری موضوع ماده ۱۱۷ قانون ثبت با ارکان خاص خود."
+    },
+    {
+      "term_fa": "افراز",
+      "definition_fa": "پایان اشاعه و تخصیص سهم مفروز؛ در شرایط قانون ۱۳۵۷ اصولاً در صلاحیت واحد ثبتی."
+    },
+    {
+      "term_fa": "تفکیک",
+      "definition_fa": "تقسیم هندسی/ثبتی ملک که لزوماً اشاعه را پایان نمی‌دهد."
+    },
+    {
+      "term_fa": "اصلاح سند",
+      "definition_fa": "اصلاح اشتباه ثبتی در حدود صلاحیت قانونی، متمایز از ابطال سند و دعوای مالکیت."
+    }
+  ],
+  "article1_1403": {
+    "launch_announcement_date": "1405-03-01",
+    "phase1_scope_fa": "املاکی که سند رسمی حدنگار آنها از 1396-01-01 تا 1405-02-31 صادر شده است.",
+    "phase1_claim_registration_deadline": "1407-03-01 (calculated as two years from 1405-03-01; individual procedural facts must be checked)",
+    "post_1405_03_01_cadastre_fa": "برای اسنادی که از 1405-03-01 تا اعلان شمول سایر املاک صادر می‌شوند، راه‌اندازی رسمی از تاریخ صدور سند حدنگار است.",
+    "other_properties_fa": "تاریخ شمول سایر املاک باید با اعلان عمومی جداگانه احراز شود.",
+    "article1_effective_rule_fa": "یک سال پس از راه‌اندازی رسمی سامانه برای گروه مربوط؛ تبصره ۴ ماده ۱ برای املاک دارای سند حدنگار صادرشده پس از لازم‌الاجرا شدن قانون، اجرای ماده ۱ را از تاریخ صدور سند مقرر می‌کند.",
+    "source": "https://hoghogh.ai/laws/قانون-الزام-به-ثبت-رسمی-معاملات-اموال-غیرمنقول/10",
+    "verification": "Official launch announcement reported and reproduced by legal source; retain source document/Official Gazette notice in future verification."
+  },
+  "precedents": [
+    {
+      "number": "672",
+      "date": "1383-10-01",
+      "topic_fa": "خلع ید از مال غیرمنقول و لزوم احراز مالکیت؛ مرتبط با بحث آثار ثبت اما نه رأی اختصاصی قانون الزام یا صلاحیت هیئت نظارت.",
+      "status": "topic_identified_full_text_to_verify"
+    }
+  ],
+  "advisory_opinions": [],
+  "sources": [
+    "https://law-ir.ir/law/cat/1814/",
+    "https://law-ir.ir/law/cat/155/",
+    "https://law-ir.ir/law/cat/149/",
+    "https://www.irancodify.com/b/قانون_تعیین_تکلیف_وضعیت_ثبتی_اراضی_و_ساختمان_های_فاقد_سند_رسمی_مصوب_1390-09-20",
+    "https://hoghogh.ai/circulars/c-26036870",
+    "https://www.irancodify.com/b/قانون_جامع_حدنگار_%28کاداستر%29_کشور_مصوب_1393-11-12",
+    "https://avaye-edalat.com/wp-content/uploads/2024/07/قانون-الزام-به-ثبت-رسمی-اموال-غیر-منقول.pdf",
+    "https://hoghogh.ai/laws/قانون-الزام-به-ثبت-رسمی-معاملات-اموال-غیرمنقول/10"
+  ],
+  "verification": {
+    "official_gazette_full_collation": false,
+    "unification_precedents_full_text_verified": false,
+    "all_advisory_opinions_verified": false,
+    "other_property_system_launch_date_verified": false,
+    "last_reviewed": "2026-12-04"
+  }
+}
