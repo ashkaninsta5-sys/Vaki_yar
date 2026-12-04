@@ -541,3 +541,12 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Review Advisory Opinion 7/1403/332 against 7/1403/752; available full secondary texts are consistent on non-retroactivity of the 1403 Article 104 amendment for pre-amendment conduct.
 - [ ] Obtain official Gazette/official collection copy of Unity Precedent 594 and issuer-original copies of the advisory opinions added in this phase.
 - [ ] Continue targeted official archive search for Unity Precedents on fraud, breach of trust, forgery and illegal transfer; keep ordinary chamber judgments separate.
+
+
+### Phase 28 — Thematic criminal precedents: forgery and use of forged documents — 2026-12-04
+- [x] Add Unity Precedent 624 (1377/01/18) on the independence of use of forged documents from forgery, expressly limiting its direct statutory context to the Armed Forces Crimes Act provisions considered; official Gazette image pending.
+- [x] Record historical General Assembly ruling 1188 (1336/03/30) as a separate research lead on use by the forger, with classification and official-copy verification caution.
+- [x] Add Advisory Opinions 7/1405/167, 1450/99/7, 7/96/2466, 7/1400/1013, 7/1400/547 and 7/4288, all marked non-binding and issuer-original verification pending.
+- [x] Add an evidence checklist covering document type, fraudulent intent, potential harm, moral forgery, knowledge of falsity, use, expert examination and multiplicity.
+- [ ] Obtain official Gazette/official collection copies for Unity Precedents 624 and 1188 and issuer-original copies for all advisory opinions.
+- [ ] Verify the current text and amendment history of Articles 523–536, especially the applicable penalties and Article 104 status, against official sources.
