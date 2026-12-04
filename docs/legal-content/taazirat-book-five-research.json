@@ -1,6 +1,6 @@
 {
   "title": "پرونده پژوهشی کتاب پنجم قانون مجازات اسلامی: تعزیرات و مجازات‌های بازدارنده",
-  "phase": 39,
+  "phase": 40,
   "law": {
     "name": "کتاب پنجم قانون مجازات اسلامی (تعزیرات و مجازات‌های بازدارنده)",
     "adoption_date": "1375/03/02",
@@ -8,7 +8,7 @@
     "official_consolidation_verified": false
   },
   "updated_at": "2026-12-04",
-  "status": "research_dossier_phase_39_added_official_consolidation_pending",
+  "status": "research_dossier_phase_40_added_official_consolidation_pending",
   "related_laws": [
     {
       "name": "قانون کاهش مجازات حبس تعزیری",
@@ -153,6 +153,45 @@
         "نسخه و اصلاحات لازم‌الاجرا در تاریخ تخلف باید با متن رسمی تطبیق شود"
       ],
       "verification": "secondary_text_checked_amendments_and_official_text_pending"
+    },
+    {
+      "name": "قانون بانک مرکزی جمهوری اسلامی ایران",
+      "date": "1402/03/30",
+      "effects": [
+        "مواد 21 تا 26: ساختار نظارت و هیأت انتظامی بانک مرکزی، تخلفات اشخاص تحت نظارت و مدیران/سهامداران مؤثر و ضمانت اجراهای انتظامی",
+        "مواد 36 تا 42: دادسرای ویژه جرایم پولی و بانکی، فعالیت بدون مجوز، ارائه خدمت به فعالان غیرمجاز، تبلیغات، خبر کذب، صلاحیت مدیران، گزارش مظنون به پولشویی و محدودیت خدمات",
+        "ماده 67: مقررات نسخ‌شده و انتقالی باید در پرونده‌های مربوط به تاریخ رفتار تطبیق داده شود"
+      ],
+      "verification": "secondary_full_text_checked_official_gazette_and_effective_date_check_pending"
+    },
+    {
+      "name": "قانون استفاده از خدمات تخصصی و حرفه‌ای حسابداران ذی‌صلاح به عنوان حسابدار رسمی",
+      "date": "1372/10/21",
+      "effects": [
+        "ماده واحده و تبصره‌ها: استفاده از حسابداران رسمی در حسابرسی و بازرسی قانونی شرکت‌ها و حسابرسی مالیاتی؛ تشکیل جامعه حسابداران رسمی و نظارت حرفه‌ای",
+        "مسئولیت مدنی، انتظامی یا کیفری حسابرس باید بر پایه تکلیف مشخص، نوع تقصیر/عمد، گزارش خلاف واقع و رابطه سببیت تحلیل شود؛ قانون به‌خودی‌خود هر اشتباه حسابرسی را جرم نمی‌سازد"
+      ],
+      "verification": "secondary_text_checked_official_gazette_check_pending"
+    },
+    {
+      "name": "قانون تأسیس بیمه مرکزی ایران و بیمه‌گری",
+      "date": "1350/03/30",
+      "effects": [
+        "مواد 1 تا 4: تأسیس و هدف نظارت بیمه مرکزی و حمایت از بیمه‌گذاران و بیمه‌شدگان",
+        "مواد 63 تا 66: انتشار ترازنامه، ممنوعیت تصدی مدیران دارای محکومیت‌های معین، مسئولیت تضامنی مدیران در ورشکستگی ناشی از تقصیر/تقلب و ضوابط عرضه بیمه",
+        "مواد و اصلاحات لازم‌الاجرا درباره مجوز، نظارت، نمایندگی، دلالی و عرضه بیمه باید با متن رسمی تنقیح شود"
+      ],
+      "verification": "secondary_full_text_checked_official_gazette_and_amendment_consolidation_pending"
+    },
+    {
+      "name": "آیین‌نامه اجرایی ماده ۱۴ الحاقی قانون مبارزه با پولشویی",
+      "date": "1398/07/21",
+      "effects": [
+        "مواد 42 و 46: ارزیابی اجرای الزامات مبارزه با پولشویی توسط اشخاص حقوقی و تکالیف حسابرسان در ارزیابی و گزارش معاملات و عملیات مشکوک",
+        "ماده 135 و تبصره‌ها: سازوکار گزارش‌دهی داخلی و ارسال گزارش مشکوک؛ حمایت از گزارش‌دهنده با حسن نیت در حدود مقررات",
+        "اصلاحات منتشرشده در 1404 از جمله اصلاح ماده 149 و توسعه شمول برخی مشاغل حرفه‌ای باید در نسخه تنقیحی رسمی مقابله شود"
+      ],
+      "verification": "secondary_text_checked_1404_amendment_original_publication_and_consolidated_version_pending"
     }
   ],
   "sections": [
@@ -361,6 +400,29 @@
         "ساخت، ورود، توزیع و عرضه غیرمجاز دارو و تجهیزات پزشکی",
         "داروی تقلبی، فاسد یا تاریخ‌گذشته و مسئول فنی"
       ]
+    },
+    {
+      "id": "financial_institution_audit_insurance_professional_liability",
+      "title": "نظارت بر مؤسسات مالی، مسئولیت حسابرسان رسمی و تخلفات صنعت بیمه",
+      "articles": [
+        "Central Bank Act 1402: 21-26, 36-42, 67",
+        "Certified Public Accountants Act 1372: single article and notes",
+        "Central Insurance and Insurance Activities Act 1350: 1-4, 63-66 and amendments",
+        "AML Executive Regulation: 42, 46, 135 and amendments",
+        "Direct Taxes Act: 250-251, 263-267, 274-279 (cross-reference to phase 33)"
+      ],
+      "topics": [
+        "تخلفات انتظامی اشخاص تحت نظارت بانک مرکزی",
+        "مسئولیت مدیران و سهامداران مؤثر مؤسسات اعتباری",
+        "فعالیت بانکی و ارائه خدمات پولی بدون مجوز",
+        "مسئولیت تبلیغ‌کنندگان و ارائه‌دهندگان خدمت به مؤسسات غیرمجاز",
+        "صلاحیت دادسرای ویژه جرایم پولی و بانکی",
+        "گزارش‌دهی پولشویی و تکالیف حسابرسان",
+        "مسئولیت حرفه‌ای و انتظامی حسابداران رسمی",
+        "نظارت بیمه مرکزی و عرضه بیمه بدون مجوز",
+        "مسئولیت مدیران بیمه در ورشکستگی ناشی از تقصیر یا تقلب",
+        "تفکیک تخلف انتظامی، جرم و مسئولیت مدنی"
+      ]
     }
   ],
   "amendment_alerts": [
@@ -411,6 +473,17 @@
       ],
       "alert": "در هر پرونده باید نسخه لازم‌الاجرا در تاریخ درمان، موازین فنی رشته و زمان وقوع، وضعیت رضایت/برائت، تقصیر و رابطه سببیت احراز شود. برائت‌نامه کلی یا فرم چاپی، جایگزین اثبات آگاهی بیمار و رعایت موازین فنی نیست؛ رأی وحدت رویه 804 نیز فقط در محدوده جراحات ایجادشده در معالجات و شرایط رعایت مقررات پزشکی اعمال می‌شود.",
       "verification": "legal_text_secondary_checked_official_gazette_and_current_regulatory_consolidation_pending"
+    },
+    {
+      "law": "قانون بانک مرکزی 1402 و آیین‌نامه اجرایی ماده 14 الحاقی قانون مبارزه با پولشویی",
+      "articles": [
+        "21-26",
+        "36-42",
+        "46 آیین‌نامه",
+        "149 آیین‌نامه"
+      ],
+      "alert": "در رسیدگی به تخلفات مؤسسات تحت نظارت، ابتدا مسیر انتظامی بانک مرکزی و مواعد اعتراض ماده 22 بررسی شود؛ جرم پولی/بانکی تابع مسیر قضایی مواد 36 به بعد است. برای حسابرسان، اصلاحات آیین‌نامه پولشویی در سال 1404 و نسخه لازم‌الاجرا در زمان حسابرسی باید کنترل شود. جریمه انتظامی یا الزام گزارش‌دهی را نباید بدون نص مستقل به عنوان جرم کیفری معرفی کرد.",
+      "verification": "secondary_text_checked_1404_amendment_date_and_official_gazette_confirmation_pending"
     }
   ],
   "key_articles": [
@@ -638,6 +711,31 @@
       "articles": "1-2 و 11-14 قانون مسئولیت مدنی 1339",
       "topic": "جبران خسارت مادی و معنوی، مسئولیت کارمند، مؤسسه و کارفرما",
       "verification": "secondary_text_checked_official_gazette_check_pending"
+    },
+    {
+      "articles": "21-26 قانون بانک مرکزی 1402",
+      "topic": "نظارت انتظامی بانک مرکزی بر اشخاص تحت نظارت، مدیران و سهامداران مؤثر؛ انواع تخلف و تنبیهات",
+      "verification": "secondary_full_text_checked_official_gazette_and_effective_date_pending"
+    },
+    {
+      "articles": "36-42 قانون بانک مرکزی 1402",
+      "topic": "جرایم پولی و بانکی، فعالیت بدون مجوز، خدمات‌رسانی آگاهانه به فعال غیرمجاز، تبلیغات، صلاحیت مدیران و گزارش مظنون به پولشویی",
+      "verification": "secondary_full_text_checked_official_gazette_and_effective_date_pending"
+    },
+    {
+      "articles": "ماده واحده قانون حسابداران رسمی 1372 و مواد 42 و 46 آیین‌نامه اجرایی ماده 14 قانون مبارزه با پولشویی",
+      "topic": "تکلیف حسابرسی مستقل، ارزیابی کنترل‌های ضدپولشویی و گزارش معاملات مشکوک",
+      "verification": "secondary_text_checked_amendments_and_professional_standards_pending"
+    },
+    {
+      "articles": "1-4 و 63-66 قانون تأسیس بیمه مرکزی و بیمه‌گری 1350",
+      "topic": "نظارت بیمه مرکزی، حمایت از بیمه‌گذار، انتشار ترازنامه، صلاحیت مدیران و مسئولیت مدیران در ورشکستگی تقصیری/متقلبانه",
+      "verification": "secondary_text_checked_official_gazette_and_amendment_consolidation_pending"
+    },
+    {
+      "articles": "250-251 و 263-267 قانون مالیات‌های مستقیم",
+      "topic": "ارسال تخلفات مأموران مالیاتی برای دادستان انتظامی و وظایف دادستانی؛ صرفاً ارجاع تکمیلی به پرونده مالیاتی مرحله 33",
+      "verification": "secondary_text_checked_no_duplicate_criminal_tax_coverage"
     }
   ],
   "precedents": [
@@ -1207,7 +1305,21 @@
     "مسئولیت کیفری/دیه، جبران مدنی و تخلف انتظامی به‌عنوان مسیرهای متمایز و قابل اجتماعِ مشروط تحلیل شده‌اند؟",
     "آیا مرکز درمانی مجوز معتبر، مسئول فنی واجد شرایط و تجهیزات/داروهای مجاز داشته است؟",
     "در پرونده دارویی، نسخه، دوز، تداخل، زنجیره تأمین، شماره بچ، تاریخ انقضا، اصالت و شرایط نگهداری حفظ شده‌اند؟",
-    "آیا عنوان خاص مربوط به تولید، ورود، توزیع یا عرضه غیرمجاز دارو و تجهیزات پزشکی بر عنوان عمومی مقدم است؟"
+    "آیا عنوان خاص مربوط به تولید، ورود، توزیع یا عرضه غیرمجاز دارو و تجهیزات پزشکی بر عنوان عمومی مقدم است؟",
+    "در پرونده بانکی، شخص یا مؤسسه در تاریخ رفتار در فهرست اشخاص تحت نظارت و دارای مجوز بانک مرکزی بوده است؟",
+    "رفتار مورد شکایت مشمول تخلف انتظامی مواد 22 تا 26 است یا جرم مستقل مواد 36 تا 42؟ عنصر قانونی و مادی هر عنوان جداگانه چیست؟",
+    "آیا مدیر، عضو هیأت عامل یا سهامدار مؤثر، شخصاً تصمیم‌گیر یا آگاه به رفتار بوده و رابطه انتساب فردی با دلیل اثبات می‌شود؟",
+    "آیا عملیات بانکی/صرافی/لیزینگ/پرداخت بدون مجوز انجام شده و وجوه دریافتی، ذی‌نفعان، تبلیغات و ساختار شخص حقوقی قابل ردیابی است؟",
+    "در اتهام ارائه خدمت به فعال غیرمجاز، علم و عمد به وضعیت فقدان مجوز و نقش واقعی خدمت در تداوم فعالیت اثبات شده است؟",
+    "آیا مواعد ده‌روزه اعتراض به تصمیمات انتظامی ماده 22 و مرجع ویژه قضایی دیوان عدالت اداری رعایت شده است؟",
+    "در پرونده حسابرسی، موضوع قرارداد، استاندارد حرفه‌ای لازم‌الاجرا، اسناد در دسترس، محدودیت دامنه رسیدگی و مبنای اظهارنظر حسابرس چیست؟",
+    "آیا گزارش حسابرس عمداً خلاف واقع تنظیم شده یا اختلاف حرفه‌ای/برآوردی/خطای غیرعمدی است؟ سوءنیت و قصد فریب با دلیل مستقل احراز شده است؟",
+    "آیا حسابرس یا مؤسسه حسابرسی در حدود تکالیف آیین‌نامه مبارزه با پولشویی، ارزیابی کنترل‌ها و گزارش عملیات مشکوک را انجام داده است؟",
+    "آیا افشای اطلاعات مشتری برای گزارش قانونی به مرکز اطلاعات مالی بوده یا افشای غیرمجاز خارج از مجوز قانونی؟",
+    "در بیمه، شرکت، نماینده یا دلال دارای پروانه بوده و عرضه بیمه از مسیر مجاز صورت گرفته است؟",
+    "آیا ورشکستگی شرکت بیمه به تقصیر یا تقلب مدیران با حکم دادگاه احراز شده و دارایی شرکت برای مطالبات بیمه‌گذاران کافی نیست؟",
+    "آیا دعوا در واقع اختلاف قراردادی/مطالبه خسارت بیمه‌ای است یا رفتار مستقلی چون جعل، کلاهبرداری، خیانت در امانت یا فعالیت بدون مجوز نیز با ارکان خود احراز می‌شود؟",
+    "آیا مسیرهای انتظامی، اداری، مدنی و کیفری از حیث موضوع، صلاحیت و اثر رأی از یکدیگر تفکیک شده‌اند؟"
   ],
   "sources": [
     {
@@ -1755,6 +1867,54 @@
       "url": "https://www.tasnimnews.ir/fa/news/1405/09/11/3763636/پزشکان-نمی‌توانند-با-یک-برائت‌نامه-کلی-از-مسئولیت-فرار-کنند",
       "type": "news_report",
       "note": "گزارش خبری از نظریه مشورتی درباره برائت آگاهانه؛ شماره و متن کامل نظریه احراز نشده"
+    },
+    {
+      "id": "central-bank-law-1402",
+      "url": "https://www.irancodify.com/b/قانون_بانک_مرکزی_مصوب_1402-03-30",
+      "type": "secondary_legal_database",
+      "note": "متن قانون بانک مرکزی 1402؛ فصل پنجم و مواد 21-42، با تمرکز بر هیأت انتظامی و جرایم پولی/بانکی"
+    },
+    {
+      "id": "central-bank-oversight-22-26",
+      "url": "https://www.irancodify.com/Blog/BlogSingle/قانون_بانک_مرکزی_مصوب_1402-03-30?articleId=67736",
+      "type": "secondary_legal_database",
+      "note": "متن مواد 22-26 درباره تخلفات، تنبیهات و اعتراض به تصمیمات انتظامی بانک مرکزی"
+    },
+    {
+      "id": "central-bank-crimes-36-42",
+      "url": "https://www.irancodify.com/Blog/BlogSingle/قانون_بانک_مرکزی_مصوب_1402-03-30?articleId=67742",
+      "type": "secondary_legal_database",
+      "note": "متن مواد 36-42 درباره جرایم پولی و بانکی و فعالیت بدون مجوز"
+    },
+    {
+      "id": "certified-accountants-law-1372",
+      "url": "https://hoghogh.ai/laws/قانون-استفاده-از-خدمات-تخصصی-و-حرفه-ای-حسابداران-ذیصلاح-به-عنوان-حسابدار-رسمی/1",
+      "type": "secondary_legal_database",
+      "note": "قانون حسابداران رسمی 1372، ماده واحده و تبصره‌ها"
+    },
+    {
+      "id": "insurance-central-law-1350",
+      "url": "https://www.irancodify.com/b/قانون_تاسیس_بیمه_مرکزی_ایران_و_بیمه_گری_مصوب_1350-03-30",
+      "type": "secondary_legal_database",
+      "note": "قانون تأسیس بیمه مرکزی و بیمه‌گری؛ به‌ویژه مواد 1-4 و 63-66"
+    },
+    {
+      "id": "aml-regulation-amendments-1404",
+      "url": "https://hoghogh.ai/circulars/c-3f75dac7",
+      "type": "secondary_regulatory_database",
+      "note": "گزارش اصلاح آیین‌نامه اجرایی ماده 14 الحاقی قانون مبارزه با پولشویی در 1404؛ تاریخ و نسخه رسمی باید مقابله شود"
+    },
+    {
+      "id": "aml-regulation-auditors-46",
+      "url": "https://hoghogh.ai/laws/آیین-نامه-اجرایی-مقابله-و-پیشگیری-از-جرائم-پولشویی-و-تأمین-مالی-تروریسم/46",
+      "type": "secondary_regulatory_database",
+      "note": "ماده 46 درباره تکالیف حسابرسان و نظارت جامعه حسابداران رسمی"
+    },
+    {
+      "id": "direct-tax-law-current-reference",
+      "url": "https://dadyar.org/library/laws/direct-taxes-law-1366",
+      "type": "secondary_legal_database",
+      "note": "ارجاع تکمیلی به مواد 250-251 و 263-267 درباره دادستان انتظامی مالیاتی؛ جرایم مواد 274 به بعد در مرحله 33 ثبت شده‌اند"
     }
   ],
   "verification": {
@@ -1765,7 +1925,11 @@
     "advisory_opinions_issuer_original_verified": false,
     "phase_39_official_gazette_article_by_article": false,
     "phase_39_unity_precedent_804_official_copy": false,
-    "phase_39_advisory_opinion_news_lead_number_unverified": true
+    "phase_39_advisory_opinion_news_lead_number_unverified": true,
+    "phase_40_central_bank_official_gazette": false,
+    "phase_40_insurance_law_official_consolidation": false,
+    "phase_40_accountants_law_official_gazette": false,
+    "phase_40_aml_1404_amendment_official_text": false
   },
   "precedents_status": {
     "search_completed_for_topics": [
@@ -1844,10 +2008,16 @@
       "مسئولیت مدنی پزشک و مؤسسه درمانی",
       "صلاحیت انتظامی نظام پزشکی و اظهارنظر کارشناسی قضایی",
       "برائت‌نامه و رضایت آگاهانه بیمار",
-      "دارو و تجهیزات پزشکی غیرمجاز و مسئول فنی"
+      "دارو و تجهیزات پزشکی غیرمجاز و مسئول فنی",
+      "نظارت انتظامی بانک مرکزی و مواد 21 تا 26 قانون 1402",
+      "جرایم پولی و بانکی مواد 36 تا 42 قانون بانک مرکزی 1402",
+      "فعالیت بدون مجوز بانکی و ارائه خدمت به فعال غیرمجاز",
+      "مسئولیت حرفه‌ای حسابداران رسمی و گزارش‌دهی پولشویی",
+      "مسئولیت مدیران شرکت بیمه در ورشکستگی تقصیری یا متقلبانه",
+      "دادستانی انتظامی مالیاتی و مواد 250 تا 267 قانون مالیات‌های مستقیم"
     ],
     "verified_unity_precedents_added": 11,
-    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back. Phase 33: Unity Precedents 736 and 785 added; 676 retained as a historical, non-general current-jurisdiction reference. Advisory Opinion 7/1401/395 added. Official Gazette copies remain pending. Phase 34: Added two advisory opinions (7/1401/1308 and 7/99/1494). Selected branch-level decisions are separately identified as non-binding. No new Unity Precedent was added because none was verified as directly relevant. Phase 35: Added Advisory Opinions 7/1403/694 and 7/1401/70 as non-binding secondary-source records. No Unity Precedent added; official issuer copies remain pending. Phase 36: Added Unity Precedents 738, 772, 783 and 846. The 846 holding separates sentencing-stage mitigation from post-judgment correctional/leniency institutions. Added four non-binding advisory opinions; issuer originals and Gazette copies remain pending. Phase 37: No Unity Precedent added; no directly relevant and verifiable holding was established. Four non-binding advisory opinions on corporate liability and procedure were added with issuer-original verification pending. Phase 38: no Unity Precedent added; no directly relevant binding holding with sufficiently verified identity and text was established. Three non-binding advisory opinions 7/1403/735, 7/98/947 and 7/1404/264 were added; issuer originals remain pending. Phase 39: Unity Precedent 804 (1399/10/02) added on injuries arising in medical treatment, with a limited holding and official Gazette copy pending. An unnumbered news report dated 1405/09/11 about informed and specific medical discharge was retained only as an unverified research lead, not as a numbered advisory opinion."
+    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back. Phase 33: Unity Precedents 736 and 785 added; 676 retained as a historical, non-general current-jurisdiction reference. Advisory Opinion 7/1401/395 added. Official Gazette copies remain pending. Phase 34: Added two advisory opinions (7/1401/1308 and 7/99/1494). Selected branch-level decisions are separately identified as non-binding. No new Unity Precedent was added because none was verified as directly relevant. Phase 35: Added Advisory Opinions 7/1403/694 and 7/1401/70 as non-binding secondary-source records. No Unity Precedent added; official issuer copies remain pending. Phase 36: Added Unity Precedents 738, 772, 783 and 846. The 846 holding separates sentencing-stage mitigation from post-judgment correctional/leniency institutions. Added four non-binding advisory opinions; issuer originals and Gazette copies remain pending. Phase 37: No Unity Precedent added; no directly relevant and verifiable holding was established. Four non-binding advisory opinions on corporate liability and procedure were added with issuer-original verification pending. Phase 38: no Unity Precedent added; no directly relevant binding holding with sufficiently verified identity and text was established. Three non-binding advisory opinions 7/1403/735, 7/98/947 and 7/1404/264 were added; issuer originals remain pending. Phase 39: Unity Precedent 804 (1399/10/02) added on injuries arising in medical treatment, with a limited holding and official Gazette copy pending. An unnumbered news report dated 1405/09/11 about informed and specific medical discharge was retained only as an unverified research lead, not as a numbered advisory opinion. Phase 40: no new Unity Precedent was added and no numbered advisory opinion was added because no directly relevant binding decision or issuer-original opinion was verified for the focused scope. Central Bank Act 1402, certified accountants, insurance supervision and auditor AML duties were mapped; official consolidation remains pending."
   },
   "topic_distinctions": [
     {
@@ -2089,6 +2259,30 @@
     {
       "topic": "داروی تقلبی/غیرمجاز و قصور نسخه‌نویسی",
       "elements": "خطای تجویز یا مصرف دارو با تولید، ورود، توزیع یا عرضه غیرمجاز دارو یکسان نیست؛ باید نقش تجویزکننده، داروساز، مسئول فنی، توزیع‌کننده، تولیدکننده و مرکز درمانی جداگانه بررسی شود."
+    },
+    {
+      "topic": "تخلف انتظامی بانکی در برابر جرم پولی و بانکی",
+      "elements": "مواد 22 تا 26 قانون بانک مرکزی، تخلفات اشخاص تحت نظارت و مدیران/سهامداران مؤثر را در مسیر انتظامی قرار می‌دهد؛ مواد 36 تا 42 عناوین و سازوکارهای قضایی/کیفری جداگانه دارند. هر تخلف نظارتی به‌تنهایی جرم نیست."
+    },
+    {
+      "topic": "فعالیت بدون مجوز و ارائه خدمت",
+      "elements": "ماده 37 فعالیت‌های پولی/بانکی نیازمند مجوز را جرم‌انگاری می‌کند؛ ماده 38 ارائه خدمت آگاهانه به فعال غیرمجاز را جداگانه ممنوع و مجازات‌پذیر می‌داند. علم، نوع خدمت و نقش آن در تداوم فعالیت باید احراز شود."
+    },
+    {
+      "topic": "حسابرسی حرفه‌ای و گزارش خلاف واقع",
+      "elements": "خطای حسابرسی، اختلاف برآورد یا نقص حرفه‌ای لزوماً جرم نیست. مسئولیت کیفری نیازمند انطباق رفتار با عنوان مجرمانه مستقل و اثبات عناصر آن، از جمله سوءنیت در جرایم عمدی است؛ مسئولیت انتظامی و مدنی مبانی جداگانه دارند."
+    },
+    {
+      "topic": "تکلیف گزارش‌دهی حسابرس در مبارزه با پولشویی",
+      "elements": "مواد 42 و 46 آیین‌نامه اجرایی ماده 14 الحاقی، ارزیابی اجرای مقررات و گزارش عملیات مشکوک را برای حسابرسان و نهادهای حرفه‌ای مقرر می‌کند؛ گزارش با حسن نیت در حدود مقررات، به‌خودی‌خود اتهام به شخص گزارش‌شده یا افشای غیرمجاز اسرار نیست."
+    },
+    {
+      "topic": "مسئولیت مدیران شرکت بیمه در ورشکستگی",
+      "elements": "ماده 65 قانون تأسیس بیمه مرکزی و بیمه‌گری، مسئولیت تضامنی مدیران را در فرض احراز قضایی ورشکستگی ناشی از تقصیر و تقلب مدیران و عدم کفایت دارایی شرکت مقرر می‌کند؛ صرف زیان‌دهی یا ناتوانی مالی برای تحقق این فرض کافی نیست."
+    },
+    {
+      "topic": "مالیات در برابر حسابرسی و انتظام مالیاتی",
+      "elements": "جرایم مالیاتی مواد 274 تا 279 در مرحله 33 پوشش داده شده‌اند؛ این مرحله فقط به‌صورت ارجاعی مواد 250-251 و 263-267 درباره ارسال تخلفات مأموران و دادستانی انتظامی مالیاتی را یادآوری می‌کند و تکرار پرونده جرایم مالیاتی نیست."
     }
   ],
   "phase_notes": [
@@ -2243,6 +2437,19 @@
         "Mapped Civil Liability Act Articles 1-2 and 11-14, and the Medical and Pharmaceutical Affairs Act 1334 with licensing and drug/device regulatory cross-references.",
         "Added an unnumbered 1405 news report as an explicitly unverified research lead only; it is not counted as an authenticated advisory opinion.",
         "No other advisory opinion was added as a numbered authority because the source found did not establish a verified opinion number or issuer-original text."
+      ]
+    },
+    {
+      "phase": 40,
+      "date": "2026-12-04",
+      "title": "نظارت بر مؤسسات مالی، مسئولیت حسابرسان رسمی و تخلفات صنعت بیمه",
+      "notes": [
+        "Avoided duplicating tax crimes Articles 274-279 and the banking/currency/economic crime coverage already indexed in Phase 33; only added cross-references to tax disciplinary review provisions.",
+        "Mapped Central Bank Act 1402 Articles 21-26 on administrative/disciplinary enforcement and Articles 36-42 on monetary/banking crimes, licensing, services, advertising, management qualification and suspicious-account controls.",
+        "Mapped the Certified Public Accountants Act 1372 and AML Executive Regulation Articles 42 and 46 for auditors' professional and suspicious-transaction reporting duties.",
+        "Mapped Central Insurance and Insurance Activities Act 1350 Articles 1-4 and 63-66, including director disqualification, publication of financial statements, and the conditional joint liability in Article 65.",
+        "No new Unity Precedent or numbered advisory opinion was added: the research did not establish a directly relevant binding holding or authenticated issuer-original opinion specific to this scope.",
+        "Official Gazette confirmation, consolidated amendments and the precise effective version of 1404 AML regulation changes remain pending."
       ]
     }
   ]
