@@ -512,3 +512,14 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Obtain official Gazette copies of the selected Unity Precedents and issuer-original Advisory Opinion 7/1402/754.
 - [ ] Expand the precedent and advisory-opinion index by each procedural stage, including arrest, counsel, digital evidence, jurisdiction, detention, appeals and execution.
 - [ ] Add article-level version history and effective-date metadata before presenting the dataset as a consolidated current law.
+
+
+## Phase 26 — Islamic Penal Code, Book Five: Ta'zirat and deterrent punishments — 2026-12-04
+- [x] Add a dedicated Persian research dossier for the 1375 Book Five, covering public security, dignity and liberty, bodily integrity, property, forgery and cybercrime.
+- [x] Map key provisions and cross-references to the General Part of the 2013 Islamic Penal Code, Criminal Procedure Code, the 1399 reduction law, the 1403 amendment to Article 104, the 1367 aggravation law and the 1388 Computer Crimes Act.
+- [x] Flag the 1399 changes to Articles 614, 621 and 677, repeal of Article 666, and the 1403 removal of fraud, illegal transfer of property and specified theft offences from the Article 104 list of privately prosecutable offences.
+- [x] Add a structured JSON manifest, analytical checklist and source/verification metadata.
+- [ ] Verify the complete current Book Five text and every amendment/repeal article-by-article against Official Gazette images and the national legislation database.
+- [ ] Add verified Unity Precedents by offence category; do not add unverified case numbers or confuse ordinary chamber judgments with Unity Precedents.
+- [ ] Obtain issuer-original advisory opinions, including complete text and conclusion of Advisory Opinion 7/1403/752 (1404/01/17), and preserve their non-binding status.
+- [ ] Build a separate consolidated-text archive and article-level amendment/effective-date history before describing this dossier as current consolidated law.
