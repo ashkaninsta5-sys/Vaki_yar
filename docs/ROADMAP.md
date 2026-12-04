@@ -453,3 +453,14 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Verify full official texts and exact identifiers for precedents 121 (1385/03/07), 577 (1393/04/23), 646865 (1404/03/13), and the Article 99/100 general-board decision.
 - [ ] Complete the current official case law on municipal charges, density, land-use changes and city council resolutions.
 - [ ] Prepare model objections to Article 100 decisions, Article 77 claims, interim relief requests, municipal bylaw challenges and public-plan property compensation claims.
+
+
+## Civil enforcement and third-party execution objections dossier — 2026-12-04
+- [x] Add a dedicated research dossier for the Civil Judgment Enforcement Act, distinct from the existing Financial Judgments Enforcement Act dossier.
+- [x] Cover enforcement orders, execution-unit authority, asset discovery and attachment, valuation, auction, third-party objections under Articles 146–147, and execution of specific acts/non-monetary judgments.
+- [x] Cross-link the existing Financial Judgments Enforcement Law dossier for insolvency, installment plans, asset disclosure, debtor imprisonment, exit bans and exemptions; avoid duplicating its full text.
+- [x] Record Unity Precedent 845 (1402/12/08) on effective auction defects and the admissibility of a challenge to the auction and transfer deed.
+- [x] Record selected advisory-opinion leads with non-binding status and explicit primary-source verification flags.
+- [ ] Compare the Civil Judgment Enforcement Act and all relevant amendments against Official Gazette images.
+- [ ] Obtain issuing-authority originals for advisory opinions and official full text of Unity Precedent 845.
+- [ ] Add verified precedent/opinion index on attachment priority, third-party claims, exemptions, valuation, auction and enforcement of non-monetary judgments.
