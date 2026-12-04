@@ -228,7 +228,22 @@
       ]
     }
   ],
-  "official_precedents": [],
+  "official_precedents": [
+    {
+      "number": "54",
+      "date": "1351/10/13",
+      "court": "هیأت عمومی دیوان عالی کشور",
+      "subject_fa": "وصیت‌نامه عادی که به شکل رسمی، خودنوشت یا سری تنظیم نشده است، در صورت تصدیق برخی ذی‌نفعان قابل رسیدگی است؛ عدم تصدیق دیگر وراث مانع نفوذ آن نسبت به سهم وراث تصدیق‌کننده نیست. اگر وصیت بیش از ثلث باشد، نفوذ مازاد فقط نسبت به سهم وراثی است که اجازه داده‌اند.",
+      "binding_status": "binding_unity_precedent",
+      "legal_basis": [
+        "ماده ۲۹۱ قانون امور حسبی",
+        "مواد ۸۳۲ و ۸۴۳ قانون مدنی",
+        "مواد ۱۲۷۵ و ۱۲۷۸ قانون مدنی"
+      ],
+      "source": "https://asbahi-lawyer.ir/vahdat/رای-وحدت-رویه-شماره-۵۴-مورخ-۱۳۵۱-۱۰-۱۳-ه",
+      "official_gazette_verified": false
+    }
+  ],
   "advisory_opinions": [
     {
       "number": "7/1400/1279",
@@ -245,6 +260,14 @@
       "subject_fa": "در توقیف و مزایده سهم‌الارث وارث محکوم‌علیه، فقط قدرالسهم مشاعی او توقیف می‌شود و حق زوجه از ترکه غیرمنقول باید با لحاظ مواد ۸۹۴ و ۹۴۸ و ترتیبات استیفای آن رعایت شود.",
       "binding_status": "non_binding_advisory_opinion",
       "source": "https://hoghogh.ai/advisory-opinions/a-cc237d3a"
+    },
+    {
+      "number": "7/1403/800",
+      "date": "1403/10/23",
+      "issuer": "اداره کل حقوقی قوه قضاییه",
+      "subject_fa": "تفکیک دعوای تقسیم ترکه از دعوای مطالبه سهم‌الارث؛ دعوای مطالبه سهم‌الارث پس از تصفیه ترکه قابل استماع است و لزوماً فرع بر تقسیم ترکه نیست. زوجه پیش از استیفای حق از عین طبق ماده ۹۴۸، اصولاً نمی‌تواند دعوای تقسیم ترکه نسبت به عین غیرمنقول مطرح کند.",
+      "binding_status": "non_binding_advisory_opinion",
+      "source": "https://hoghogh.ai/advisory-opinions/a-af1cbf76"
     }
   ],
   "verification": {
@@ -263,7 +286,9 @@
     "https://haghparvar.ir/laws/civil-code",
     "https://hoghogh.ai/advisory-opinions/a-8c8111b3",
     "https://hoghogh.ai/advisory-opinions/a-cc237d3a",
-    "https://adlio.ir/law/قانون-مدنی-مصوب-1307-02-18/"
+    "https://adlio.ir/law/قانون-مدنی-مصوب-1307-02-18/",
+    "https://hoghogh.ai/advisory-opinions/a-af1cbf76",
+    "https://asbahi-lawyer.ir/vahdat/رای-وحدت-رویه-شماره-۵۴-مورخ-۱۳۵۱-۱۰-۱۳-ه"
   ],
   "cautions_fa": [
     "ترکه خالص پس از حقوق و دیون مقدم مبنای محاسبه است.",
