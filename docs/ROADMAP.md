@@ -501,3 +501,14 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Obtain official publication images/full texts for the selected Unity Precedents and expand the precedent index by each statutory chapter.
 - [ ] Add verified advisory opinions with issuing-authority originals; advisory opinions must remain clearly distinguished from binding Unity Precedents.
 - [ ] Build article-level structured records for all current provisions and a separate historical/amended-text archive.
+
+## Criminal Procedure Code research dossier — 2026-12-04
+- [x] Add a dedicated end-to-end procedural map from crime discovery and prosecution through preliminary investigation, trial, remedies and execution.
+- [x] Cover defense guarantees, jurisdiction, direct-to-court exceptions, prosecutorial decisions, detention and other precautionary measures, objections to orders, appeals and enforcement.
+- [x] Add structured key-article index for Articles 79, 80, 270–278, 285, 302, 306, 311, 340, 427–428 and 471.
+- [x] Record Unity Precedents 754 (1395/08/25), 833 (1402/04/27) and 863 (1404/03/20), and Advisory Opinion 7/1402/754 (1402/10/04), with binding/non-binding status and official-copy verification flags.
+- [x] Add Markdown research dossier and structured JSON manifest.
+- [ ] Transcribe the complete current text of the Code article-by-article and reconcile all notes, amendments and repeals against Official Gazette images and the national legislation database.
+- [ ] Obtain official Gazette copies of the selected Unity Precedents and issuer-original Advisory Opinion 7/1402/754.
+- [ ] Expand the precedent and advisory-opinion index by each procedural stage, including arrest, counsel, digital evidence, jurisdiction, detention, appeals and execution.
+- [ ] Add article-level version history and effective-date metadata before presenting the dataset as a consolidated current law.
