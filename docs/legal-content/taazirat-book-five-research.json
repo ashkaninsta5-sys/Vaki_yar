@@ -1,6 +1,6 @@
 {
   "title": "پرونده پژوهشی کتاب پنجم قانون مجازات اسلامی: تعزیرات و مجازات‌های بازدارنده",
-  "phase": 40,
+  "phase": 41,
   "law": {
     "name": "کتاب پنجم قانون مجازات اسلامی (تعزیرات و مجازات‌های بازدارنده)",
     "adoption_date": "1375/03/02",
@@ -192,6 +192,26 @@
         "اصلاحات منتشرشده در 1404 از جمله اصلاح ماده 149 و توسعه شمول برخی مشاغل حرفه‌ای باید در نسخه تنقیحی رسمی مقابله شود"
       ],
       "verification": "secondary_text_checked_1404_amendment_original_publication_and_consolidated_version_pending"
+    },
+    {
+      "name": "لایحه قانونی اصلاح قسمتی از قانون تجارت",
+      "date": "1347/12/24",
+      "effects": [
+        "مواد 107 تا 143: اداره شرکت سهامی، مدیرعامل، تعارض منافع، معاملات مدیران، منع وام و رقابت و مسئولیت مدیران",
+        "مواد 142 و 143: مسئولیت مدنی مدیران و مدیرعامل در برابر شرکت و اشخاص ثالث برای تخلف از قانون یا اساسنامه و قصور در انجام وظایف؛ امکان مسئولیت تضامنی در حدود شرایط قانونی",
+        "مواد 232 تا 240: صورت‌های مالی، سود قابل تقسیم و ممنوعیت تقسیم سود موهوم؛ مواد کیفری فصل‌های پایانی باید با متن کامل و عنصر قانونی مستقل بررسی شوند"
+      ],
+      "verification": "secondary_full_text_checked_official_gazette_article_by_article_and_current_amendments_pending"
+    },
+    {
+      "name": "قانون تجارت",
+      "date": "1311/02/13",
+      "effects": [
+        "مواد 412 تا 417: مفهوم توقف، تکلیف اظهار توقف و آثار ورشکستگی تاجر و شرکت تجارتی",
+        "مواد 541 تا 548: ورشکستگی به تقصیر و موارد و تشریفات تعقیب؛ ماده 543 متن تاریخی مجازات دارد و مجازات فعلی باید با قوانین کیفری لاحق تطبیق شود",
+        "مواد 549 تا 554: ورشکستگی به تقلب، مخفی کردن دارایی، معاملات صوری و مسئولیت اشخاص ثالث؛ تحقق عنوان نیازمند اثبات عناصر مقرر است"
+      ],
+      "verification": "secondary_full_text_checked_historical_penalty_and_later_amendments_require_official_consolidation"
     }
   ],
   "sections": [
@@ -423,6 +443,27 @@
         "مسئولیت مدیران بیمه در ورشکستگی ناشی از تقصیر یا تقلب",
         "تفکیک تخلف انتظامی، جرم و مسئولیت مدنی"
       ]
+    },
+    {
+      "id": "corporate_governance_director_liability_and_insolvency",
+      "title": "حقوق شرکت‌ها، حاکمیت شرکتی و مسئولیت مدیران و سهامداران",
+      "articles": [
+        "Amendments to Part of Commercial Code Act 1347: 1-300, especially 107-143, 129-133, 142-143, 232-240, 258-269 (article-specific offence scope requires official text check)",
+        "Commercial Code 1311: 412-417, 541-554",
+        "Companies Registration Act 1310: 1-12, as amended",
+        "Securities Market Act 1384: 40-52 (listed issuers and disclosure; avoid duplicating phase 33/40)",
+        "Civil Liability Act 1339: 1-2, 11-14"
+      ],
+      "topics": [
+        "انتخاب، مدت، عزل و اختیارات هیأت مدیره و مدیرعامل شرکت سهامی",
+        "معاملات مدیران با شرکت و تعارض منافع مواد 129 تا 131",
+        "وام و اعتبار مدیران و رقابت با فعالیت شرکت مواد 132 و 133",
+        "مسئولیت مدنی تضامنی مدیران و مدیرعامل در برابر شرکت و اشخاص ثالث مواد 142 و 143",
+        "تهیه و تصویب صورت‌های مالی، تقسیم سود موهوم و حفظ سرمایه مواد 232 تا 240",
+        "ورشکستگی به تقصیر و تقلب و نقش مدیران در پنهان‌سازی دارایی یا دفاتر",
+        "ثبت شرکت، تغییرات و انتشار اطلاعات و مسئولیت ناشی از اظهار خلاف واقع",
+        "تفکیک مسئولیت مدنی، انتظامی/ثبتی و کیفری؛ ارجاع جرایم عمومی به مراحل پیشین"
+      ]
     }
   ],
   "amendment_alerts": [
@@ -484,6 +525,26 @@
       ],
       "alert": "در رسیدگی به تخلفات مؤسسات تحت نظارت، ابتدا مسیر انتظامی بانک مرکزی و مواعد اعتراض ماده 22 بررسی شود؛ جرم پولی/بانکی تابع مسیر قضایی مواد 36 به بعد است. برای حسابرسان، اصلاحات آیین‌نامه پولشویی در سال 1404 و نسخه لازم‌الاجرا در زمان حسابرسی باید کنترل شود. جریمه انتظامی یا الزام گزارش‌دهی را نباید بدون نص مستقل به عنوان جرم کیفری معرفی کرد.",
       "verification": "secondary_text_checked_1404_amendment_date_and_official_gazette_confirmation_pending"
+    },
+    {
+      "law": "لایحه قانونی اصلاح قسمتی از قانون تجارت 1347",
+      "articles": [
+        "129-133",
+        "142-143",
+        "232-240",
+        "258-269"
+      ],
+      "alert": "در معاملات مدیران، مواد 129 تا 131 را جداگانه اعمال کنید: اجازه هیأت مدیره، گزارش بازرس، رأی ندادن مدیر ذی‌نفع، اعتبار معامله در برابر ثالث و مسئولیت تضامنی در فرض مقرر. مواد 142 و 143 مبنای مسئولیت مدنی‌اند و نباید بدون نص خاص به جرم تبدیل شوند. مواد کیفری پایانی فقط پس از مقابله متن دقیق و احراز عنصر مادی و روانی اعمال شوند.",
+      "verification": "secondary_text_checked_official_gazette_and_article_by_article_penalty_status_pending"
+    },
+    {
+      "law": "قانون تجارت 1311، ورشکستگی",
+      "articles": [
+        "412-417",
+        "541-554"
+      ],
+      "alert": "توقف از پرداخت، ورشکستگی قضایی، ورشکستگی به تقصیر و ورشکستگی به تقلب مفاهیم متفاوت‌اند. ماده 543 دارای مجازات تاریخی است؛ مجازات جاری را نباید از متن اولیه استنتاج کرد. مسئولیت مدیر شرکت نیز مستلزم احراز سمت، رفتار منتسب و نص حاکم است.",
+      "verification": "secondary_text_checked_current_penalty_and_official_consolidation_pending"
     }
   ],
   "key_articles": [
@@ -736,6 +797,41 @@
       "articles": "250-251 و 263-267 قانون مالیات‌های مستقیم",
       "topic": "ارسال تخلفات مأموران مالیاتی برای دادستان انتظامی و وظایف دادستانی؛ صرفاً ارجاع تکمیلی به پرونده مالیاتی مرحله 33",
       "verification": "secondary_text_checked_no_duplicate_criminal_tax_coverage"
+    },
+    {
+      "articles": "107-110، 114-143 لایحه اصلاح قسمتی قانون تجارت",
+      "topic": "انتخاب و مدت مدیران، مدیرعامل، معاملات با شرکت، منع وام و رقابت، و مسئولیت مدنی",
+      "verification": "secondary_full_text_checked_official_consolidation_pending"
+    },
+    {
+      "articles": "129-131 لایحه اصلاح قسمتی قانون تجارت",
+      "topic": "معاملات دارای تعارض منافع: اجازه، گزارش بازرس، عدم مشارکت مدیر ذی‌نفع در رأی، قابلیت ابطال در فرض ماده 131 و مسئولیت تضامنی مقرر در ماده 130",
+      "verification": "secondary_full_text_checked"
+    },
+    {
+      "articles": "132-133 لایحه اصلاح قسمتی قانون تجارت",
+      "topic": "ممنوعیت وام/اعتبار و تضمین دیون مدیران با استثنای قانونی؛ منع رقابت و مسئولیت جبران خسارت و تفویت منفعت",
+      "verification": "secondary_full_text_checked"
+    },
+    {
+      "articles": "142-143 لایحه اصلاح قسمتی قانون تجارت",
+      "topic": "مسئولیت مدنی مدیران و مدیرعامل در برابر شرکت و اشخاص ثالث؛ لزوم اثبات تخلف یا قصور و رابطه سببیت و قواعد تضامن در فرض مقرر",
+      "verification": "secondary_text_checked_full_text_article_by_article_pending"
+    },
+    {
+      "articles": "232-240 لایحه اصلاح قسمتی قانون تجارت",
+      "topic": "تهیه و تصویب صورت‌های مالی، سود قابل تقسیم، اندوخته و ممنوعیت تقسیم سود موهوم",
+      "verification": "secondary_full_text_checked_official_consolidation_pending"
+    },
+    {
+      "articles": "412-417 و 541-554 قانون تجارت",
+      "topic": "توقف و ورشکستگی، ورشکستگی به تقصیر و تقلب، و مسئولیت اشخاصی که در اختفای دارایی یا طلب موهوم نقش دارند",
+      "verification": "secondary_full_text_checked_current_penalty_and_amendments_pending"
+    },
+    {
+      "articles": "مواد 40 و 41 لایحه اصلاح قسمتی قانون تجارت و رأی وحدت رویه 856",
+      "topic": "ثبت انتقال سهام و اعتبار شرط موافقت هیأت مدیره در اساسنامه شرکت سهامی خاص؛ ماده 41 ناظر به سهامی عام است",
+      "verification": "unity_precedent_secondary_full_text_checked_official_gazette_image_pending"
     }
   ],
   "precedents": [
@@ -870,6 +966,15 @@
       "holding": "جراحات ایجادشده در معالجات پزشکی به رفتار واردکننده صدمه اولیه مستند نمی‌شود تا وی از این جهت ضامن دیه یا ارش باشد؛ معالجه‌کننده اعم از پزشک یا پرستار نیز در صورت رعایت مقررات پزشکی و موازین قانونی، مسئول پرداخت دیه یا ارش جراحات درمانی نیست. رأی ناظر به همین فرض و مشروط به رعایت مقررات و موازین است و مصونیت عام برای هر نتیجه نامطلوب درمان ایجاد نمی‌کند.",
       "binding": true,
       "source_status": "full_text_seen_on_multiple_secondary_legal_databases; official_gazette_image_pending"
+    },
+    {
+      "number": "856",
+      "date": "1403/10/04",
+      "court": "هیأت عمومی دیوان عالی کشور",
+      "subject": "اعتبار شرط مندرج در اساسنامه شرکت سهامی خاص مبنی بر لزوم موافقت هیأت مدیره با انتقال سهام",
+      "holding": "اگر اساسنامه شرکت سهامی خاص انتقال سهام را به موافقت هیأت مدیره مشروط کرده باشد، انتقال بدون رعایت شرط، غیرنافذ است و در صورت عدم تنفیذ هیأت مدیره باطل خواهد بود؛ ماده 41 لایحه اصلاح قسمتی قانون تجارت صرفاً ناظر به شرکت سهامی عام است.",
+      "binding": true,
+      "verification": "full_secondary_text_checked_official_gazette_copy_pending"
     }
   ],
   "advisory_opinions": [
@@ -1319,7 +1424,17 @@
     "در بیمه، شرکت، نماینده یا دلال دارای پروانه بوده و عرضه بیمه از مسیر مجاز صورت گرفته است؟",
     "آیا ورشکستگی شرکت بیمه به تقصیر یا تقلب مدیران با حکم دادگاه احراز شده و دارایی شرکت برای مطالبات بیمه‌گذاران کافی نیست؟",
     "آیا دعوا در واقع اختلاف قراردادی/مطالبه خسارت بیمه‌ای است یا رفتار مستقلی چون جعل، کلاهبرداری، خیانت در امانت یا فعالیت بدون مجوز نیز با ارکان خود احراز می‌شود؟",
-    "آیا مسیرهای انتظامی، اداری، مدنی و کیفری از حیث موضوع، صلاحیت و اثر رأی از یکدیگر تفکیک شده‌اند؟"
+    "آیا مسیرهای انتظامی، اداری، مدنی و کیفری از حیث موضوع، صلاحیت و اثر رأی از یکدیگر تفکیک شده‌اند؟",
+    "آیا نوع شرکت (سهامی عام/خاص، با مسئولیت محدود، تضامنی و...) و قانون خاص حاکم دقیقاً تعیین شده است؟",
+    "آیا مدیر یا مدیرعامل در زمان رفتار، سمت معتبر و اختیار قانونی/اساسنامه‌ای داشته است؟",
+    "در معامله با شرکت، آیا اجازه هیأت مدیره، گزارش فوری به بازرس و گزارش به مجمع طبق مواد 129 تا 131 رعایت شده و مدیر ذی‌نفع از رأی‌گیری کنار گذاشته شده است؟",
+    "آیا منع وام و اعتبار مدیران در ماده 132 یا منع رقابت ماده 133 نقض شده و خسارت یا تفویت منفعت اثبات می‌شود؟",
+    "آیا دعوا بر پایه مواد 142 و 143 مسئولیت مدنی است یا نص کیفری مستقل و عناصر آن نیز وجود دارد؟",
+    "آیا صورت‌های مالی و سود قابل تقسیم مطابق مواد 232 تا 240 تنظیم شده و تقسیم سود موهوم رخ داده است؟",
+    "در ادعای ورشکستگی، تاریخ توقف، حکم ورشکستگی، تکالیف اظهار و رفتار منطبق با مواد 541 یا 542 یا 549 دقیقاً احراز شده است؟",
+    "آیا مجازات‌های قدیمی مواد 543 و 549 با قوانین کیفری لاحق و مقررات مساعدتر تطبیق داده شده‌اند؟",
+    "در انتقال سهام شرکت سهامی خاص، متن اساسنامه، حق تقدم، تشریفات ثبت و رأی وحدت رویه 856 بررسی شده است؟",
+    "آیا تخلفات ثبت و انتشار اطلاعات به‌درستی از جعل، کلاهبرداری و سایر جرایم عمومی که قبلاً پوشش داده شده‌اند تفکیک شده‌اند؟"
   ],
   "sources": [
     {
@@ -1915,6 +2030,30 @@
       "url": "https://dadyar.org/library/laws/direct-taxes-law-1366",
       "type": "secondary_legal_database",
       "note": "ارجاع تکمیلی به مواد 250-251 و 263-267 درباره دادستان انتظامی مالیاتی؛ جرایم مواد 274 به بعد در مرحله 33 ثبت شده‌اند"
+    },
+    {
+      "id": "amendments-company-law-1347",
+      "url": "https://www.ekhtebar.ir/لایحه-قانونی-اصلاح-قسمتی-از-قانون-تجارت/",
+      "type": "secondary_legal_database",
+      "note": "متن لایحه اصلاح قسمتی قانون تجارت؛ برای مواد 129 تا 131 و ساختار مدیران. تطبیق روزنامه رسمی همچنان لازم است."
+    },
+    {
+      "id": "commercial-code-bankruptcy-541-554",
+      "url": "https://fa.wikisource.org/wiki/قانون_تجارت_ایران/در_ورشکستگی_به_تقصیر_و_ورشکستگی_به_تقلب",
+      "type": "secondary_reproduction",
+      "note": "متن مواد 541 تا 554؛ مجازات‌های تاریخی و اصلاحات بعدی باید جداگانه بررسی شوند."
+    },
+    {
+      "id": "companies-registration-law-1310",
+      "url": "https://lawlex.ir/laws/sbt-shrkt-ha",
+      "type": "secondary_legal_database",
+      "note": "قانون راجع به ثبت شرکت‌ها مصوب 1310، 12 ماده؛ متن روزآمد ماده 2 و ضمانت اجراها باید با منبع رسمی تطبیق شود."
+    },
+    {
+      "id": "unity-precedent-856-company-share-transfer",
+      "url": "https://www.ekhtebar.ir/رای-وحدت-رویه-شماره-۸۵۶-۱۴۰۳-۱۰-۴-هیئت-عمومی-دیوان-ع/",
+      "type": "secondary_full_text",
+      "note": "رأی وحدت رویه 856 مورخ 1403/10/04 درباره اعتبار شرط اساسنامه شرکت سهامی خاص در محدودیت انتقال سهام؛ نسخه روزنامه رسمی باید بایگانی شود."
     }
   ],
   "verification": {
@@ -1929,7 +2068,10 @@
     "phase_40_central_bank_official_gazette": false,
     "phase_40_insurance_law_official_consolidation": false,
     "phase_40_accountants_law_official_gazette": false,
-    "phase_40_aml_1404_amendment_official_text": false
+    "phase_40_aml_1404_amendment_official_text": false,
+    "phase_41_official_gazette_article_by_article": false,
+    "phase_41_unity_precedent_856_official_copy": false,
+    "phase_41_current_bankruptcy_penalties": false
   },
   "precedents_status": {
     "search_completed_for_topics": [
@@ -2014,10 +2156,15 @@
       "فعالیت بدون مجوز بانکی و ارائه خدمت به فعال غیرمجاز",
       "مسئولیت حرفه‌ای حسابداران رسمی و گزارش‌دهی پولشویی",
       "مسئولیت مدیران شرکت بیمه در ورشکستگی تقصیری یا متقلبانه",
-      "دادستانی انتظامی مالیاتی و مواد 250 تا 267 قانون مالیات‌های مستقیم"
+      "دادستانی انتظامی مالیاتی و مواد 250 تا 267 قانون مالیات‌های مستقیم",
+      "حقوق شرکت‌ها، معاملات مدیران و تعارض منافع مواد 129 تا 133",
+      "مسئولیت مدنی مدیران و مدیرعامل مواد 142 و 143",
+      "صورت‌های مالی و سود موهوم مواد 232 تا 240",
+      "ورشکستگی به تقصیر و تقلب مواد 541 تا 554",
+      "اعتبار شرط اساسنامه شرکت سهامی خاص درباره انتقال سهام، رأی وحدت رویه 856"
     ],
-    "verified_unity_precedents_added": 11,
-    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back. Phase 33: Unity Precedents 736 and 785 added; 676 retained as a historical, non-general current-jurisdiction reference. Advisory Opinion 7/1401/395 added. Official Gazette copies remain pending. Phase 34: Added two advisory opinions (7/1401/1308 and 7/99/1494). Selected branch-level decisions are separately identified as non-binding. No new Unity Precedent was added because none was verified as directly relevant. Phase 35: Added Advisory Opinions 7/1403/694 and 7/1401/70 as non-binding secondary-source records. No Unity Precedent added; official issuer copies remain pending. Phase 36: Added Unity Precedents 738, 772, 783 and 846. The 846 holding separates sentencing-stage mitigation from post-judgment correctional/leniency institutions. Added four non-binding advisory opinions; issuer originals and Gazette copies remain pending. Phase 37: No Unity Precedent added; no directly relevant and verifiable holding was established. Four non-binding advisory opinions on corporate liability and procedure were added with issuer-original verification pending. Phase 38: no Unity Precedent added; no directly relevant binding holding with sufficiently verified identity and text was established. Three non-binding advisory opinions 7/1403/735, 7/98/947 and 7/1404/264 were added; issuer originals remain pending. Phase 39: Unity Precedent 804 (1399/10/02) added on injuries arising in medical treatment, with a limited holding and official Gazette copy pending. An unnumbered news report dated 1405/09/11 about informed and specific medical discharge was retained only as an unverified research lead, not as a numbered advisory opinion. Phase 40: no new Unity Precedent was added and no numbered advisory opinion was added because no directly relevant binding decision or issuer-original opinion was verified for the focused scope. Central Bank Act 1402, certified accountants, insurance supervision and auditor AML duties were mapped; official consolidation remains pending."
+    "verified_unity_precedents_added": 12,
+    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back. Phase 33: Unity Precedents 736 and 785 added; 676 retained as a historical, non-general current-jurisdiction reference. Advisory Opinion 7/1401/395 added. Official Gazette copies remain pending. Phase 34: Added two advisory opinions (7/1401/1308 and 7/99/1494). Selected branch-level decisions are separately identified as non-binding. No new Unity Precedent was added because none was verified as directly relevant. Phase 35: Added Advisory Opinions 7/1403/694 and 7/1401/70 as non-binding secondary-source records. No Unity Precedent added; official issuer copies remain pending. Phase 36: Added Unity Precedents 738, 772, 783 and 846. The 846 holding separates sentencing-stage mitigation from post-judgment correctional/leniency institutions. Added four non-binding advisory opinions; issuer originals and Gazette copies remain pending. Phase 37: No Unity Precedent added; no directly relevant and verifiable holding was established. Four non-binding advisory opinions on corporate liability and procedure were added with issuer-original verification pending. Phase 38: no Unity Precedent added; no directly relevant binding holding with sufficiently verified identity and text was established. Three non-binding advisory opinions 7/1403/735, 7/98/947 and 7/1404/264 were added; issuer originals remain pending. Phase 39: Unity Precedent 804 (1399/10/02) added on injuries arising in medical treatment, with a limited holding and official Gazette copy pending. An unnumbered news report dated 1405/09/11 about informed and specific medical discharge was retained only as an unverified research lead, not as a numbered advisory opinion. Phase 40: no new Unity Precedent was added and no numbered advisory opinion was added because no directly relevant binding decision or issuer-original opinion was verified for the focused scope. Central Bank Act 1402, certified accountants, insurance supervision and auditor AML duties were mapped; official consolidation remains pending. Phase 41: Unity Precedent 856 (1403/10/04) added on restrictions on transfer of shares in private joint-stock companies under the articles of association; secondary full text checked, Official Gazette image pending. No numbered advisory opinion added. Company director civil liability and bankruptcy provisions mapped; current penalty reconciliation and official consolidation remain pending."
   },
   "topic_distinctions": [
     {
@@ -2283,6 +2430,26 @@
     {
       "topic": "مالیات در برابر حسابرسی و انتظام مالیاتی",
       "elements": "جرایم مالیاتی مواد 274 تا 279 در مرحله 33 پوشش داده شده‌اند؛ این مرحله فقط به‌صورت ارجاعی مواد 250-251 و 263-267 درباره ارسال تخلفات مأموران و دادستانی انتظامی مالیاتی را یادآوری می‌کند و تکرار پرونده جرایم مالیاتی نیست."
+    },
+    {
+      "topic": "مسئولیت مدنی مدیران در برابر جرم شرکتی",
+      "elements": "مواد 142 و 143 لایحه اصلاح قسمتی قانون تجارت مبنای مسئولیت مدنی مدیران و مدیرعامل در فرض تخلف از قانون/اساسنامه یا قصور در انجام وظایف‌اند؛ تحقق مسئولیت مدنی به‌خودی‌خود اثبات‌کننده جرم نیست و برای محکومیت کیفری نص مستقل و ارکان همان جرم لازم است."
+    },
+    {
+      "topic": "معاملات مدیران با شرکت",
+      "elements": "مواد 129 تا 131 تشریفات تعارض منافع، اطلاع‌رسانی و آثار معامله را تنظیم می‌کنند؛ اعتبار معامله در برابر ثالث، قابلیت ابطال در فرض ماده 131 و مسئولیت مدیران باید جداگانه تحلیل شود."
+    },
+    {
+      "topic": "ورشکستگی شرکت و مسئولیت مدیر",
+      "elements": "اعلان توقف/ورشکستگی شرکت به‌تنهایی موجب مسئولیت کیفری همه مدیران نیست؛ باید رفتار شخصی مدیر با عناصر ورشکستگی به تقصیر یا تقلب و مقررات کیفری جاری منطبق شود."
+    },
+    {
+      "topic": "سود موهوم و تقسیم دارایی",
+      "elements": "مواد 232 تا 240 درباره صورت‌های مالی و سود قابل تقسیم چارچوب شرکتی دارند؛ برای عنوان کیفری باید ماده جزایی خاص و شرایط آن احراز شود و صرف اختلاف حسابداری یا زیان بعدی کافی نیست."
+    },
+    {
+      "topic": "رأی وحدت رویه 856",
+      "elements": "رأی وحدت رویه 856 مورخ 1403/10/04 لازم‌الاتباع است و ماده 41 لایحه اصلاح قسمتی قانون تجارت را مختص شرکت سهامی عام دانسته؛ شرط اساسنامه شرکت سهامی خاص درباره لزوم موافقت هیأت مدیره با انتقال سهام را در حدود رأی معتبر می‌شمارد."
     }
   ],
   "phase_notes": [
@@ -2450,6 +2617,19 @@
         "Mapped Central Insurance and Insurance Activities Act 1350 Articles 1-4 and 63-66, including director disqualification, publication of financial statements, and the conditional joint liability in Article 65.",
         "No new Unity Precedent or numbered advisory opinion was added: the research did not establish a directly relevant binding holding or authenticated issuer-original opinion specific to this scope.",
         "Official Gazette confirmation, consolidated amendments and the precise effective version of 1404 AML regulation changes remain pending."
+      ]
+    },
+    {
+      "phase": 41,
+      "date": "2026-12-04",
+      "title": "حقوق شرکت‌ها، حاکمیت شرکتی و مسئولیت مدیران و سهامداران",
+      "notes": [
+        "Mapped the 1347 Companies Act amendments on board governance, related-party transactions, director loans/competition, civil liability, financial statements and distributable profits.",
+        "Mapped Commercial Code Articles 412-417 and 541-554 on suspension and culpable/fraudulent bankruptcy; historic penalty text is not treated as current without later-law reconciliation.",
+        "Added binding Unity Precedent 856 (1403/10/04) on share-transfer restrictions in the articles of association of private joint-stock companies; official Gazette image remains pending.",
+        "Cross-referenced, without duplicating, general fraud, forgery, breach of trust, public corruption, securities/banking crimes and legal-person liability already covered in prior phases.",
+        "No numbered advisory opinion was added because no directly relevant issuer-original opinion was established for this phase.",
+        "Official Gazette confirmation, current consolidated company-law text, registration-law amendments and current bankruptcy penalty reconciliation remain pending."
       ]
     }
   ]
