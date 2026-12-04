@@ -1,6 +1,6 @@
 {
   "title": "پرونده پژوهشی کتاب پنجم قانون مجازات اسلامی: تعزیرات و مجازات‌های بازدارنده",
-  "phase": 30,
+  "phase": 31,
   "law": {
     "name": "کتاب پنجم قانون مجازات اسلامی (تعزیرات و مجازات‌های بازدارنده)",
     "adoption_date": "1375/03/02",
@@ -277,6 +277,26 @@
       "binding": true,
       "source_status": "full_text_seen_on_multiple_secondary_legal_databases; official_gazette_or_official_database_copy_pending",
       "scope_note": "رأی ناظر به قابلیت فرجام‌خواهی است و قاعده ماهوی درباره احراز عمد، قصاص یا محاسبه اصل دیه وضع نمی‌کند."
+    },
+    {
+      "number": "799",
+      "date": "1399/07/15",
+      "court": "هیأت عمومی دیوان عالی کشور",
+      "topic": "مسئولیت شرکای سرقت در رد مال موضوع ماده 667 تعزیرات",
+      "holding": "هر شریک در سرقت به میزان مالی که تحصیل کرده مسئول رد مال است؛ اگر میزان مال تحصیل‌شده هر شریک معلوم نباشد، مسئولیت رد مال به‌طور مساوی تعیین می‌شود.",
+      "binding": true,
+      "source_status": "full_text_seen_on_secondary_legal_databases; official_gazette_copy_pending",
+      "scope_note": "ناظر به رد مال و حدود مسئولیت مدنی/مالی شرکا است؛ سهم مجازات کیفری یا اصل تحقق مشارکت را تعیین نمی‌کند."
+    },
+    {
+      "number": "10",
+      "date": "1355/07/21",
+      "court": "هیأت عمومی دیوان عالی کشور",
+      "topic": "تخریب مال مشاع با قصد اضرار یا جلب منافع غیرمجاز",
+      "holding": "در منابع ثانویه، قاعده رأی چنین نقل شده که تخریب مال مشاع با قصد اضرار یا جلب منافع غیرمجاز یا سوءنیت می‌تواند جرم باشد، هرچند مال مشاع باشد.",
+      "binding": true,
+      "source_status": "holding_reproduced_on_secondary_legal_sources; official_text_and_scope_verification_pending",
+      "scope_note": "تا زمان مقابله رسمی، فقط به‌عنوان سرنخ رویه‌ای محدود درباره تخریب مال مشاع استفاده شود و به همه دعاوی تصرفی تعمیم داده نشود."
     }
   ],
   "advisory_opinions": [
@@ -447,6 +467,54 @@
       "holding": "جنایت عمدی با دیه نصف یا بیشتر در صلاحیت کیفری یک و کمتر از نصف در صلاحیت کیفری دو است؛ جرایم دارای مجازات قانونی قطع عضو در صلاحیت کیفری یک‌اند؛ مرجع تجدیدنظر جنایات عمدی با دیه کمتر از نصف، دادگاه تجدیدنظر استان است.",
       "binding": false,
       "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/1401/4",
+      "date": "1401/03/09",
+      "topic": "ارکان کیفری تصرف عدوانی ماده 690، ضرورت احراز مالکیت و عدوانی بودن و عدم لزوم سبق تصرف",
+      "holding": "در جنبه کیفری ماده 690 احراز مالکیت شاکی و عدوانی بودن تصرف لازم است و سبق تصرف شرط نیست؛ اختلاف واقعی در مالکیت می‌تواند موجب قرار اناطه طبق ماده 21 آیین دادرسی کیفری شود.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/99/1323",
+      "date": "1399 (exact issue date not confirmed)",
+      "topic": "سمت شاکی در ماده 690 و شمول حق انتفاع مأذون و حقوق قانونی دیگر",
+      "holding": "عبارت «متعلق به» منحصر به مالکیت عین یا منفعت نیست؛ مأذون در انتفاع و دارنده حق قانونی دیگر نیز ممکن است حق شکایت و گذشت داشته باشد.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; exact_issue_date_and_issuer_original_pending"
+    },
+    {
+      "number": "7/274",
+      "date": "1381/02/14",
+      "topic": "تفاوت دعوای حقوقی تصرف عدوانی با شکایت کیفری ماده 690",
+      "holding": "در دعوای کیفری ماده 690 احراز مالکیت شاکی لازم دانسته شده و سبق تصرف و مهلت‌های دعاوی حقوقی شرط نیست؛ دو مسیر از حیث مبنا و ارکان باید تفکیک شوند.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/1400/1178",
+      "date": "1401/04/15",
+      "topic": "تحقق تخریب ماده 677 با ترک فعل یا فعل مثبت",
+      "holding": "عبارات ماده 677 ناظر به فعل مثبت مادی است؛ صرف ترک تعمیر یا خودداری از رفع عیب، به‌تنهایی تخریب کیفری نیست؛ فعل مثبت همراه سوءنیت و قصد تخریب می‌تواند حسب مورد مشمول ماده باشد.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/99/1225",
+      "date": "1399 (exact issue date not confirmed)",
+      "topic": "مبنای تعیین ارزش مال تخریب‌شده و خسارت ماده 677",
+      "holding": "ارزش مال تخریب‌شده حسب مورد با مستندات شاکی، توافق طرفین، کارشناسی یا تشخیص مقام قضایی تعیین می‌شود؛ معیار ارزش مال در زمان وقوع جرم است.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; exact_issue_date_and_issuer_original_pending"
+    },
+    {
+      "number": "7/92/1399",
+      "date": "1392/07/20",
+      "topic": "تصرف عدوانی ملک مشاع توسط شریک علیه متصرف سابق",
+      "holding": "تصرف عدوانی ملک مشاع توسط یکی از شرکا علیه متصرف سابق، حسب اوضاع و احوال و با احراز ارکان، می‌تواند واجد وصف کیفری باشد؛ صرف مشاع بودن مانع مطلق تحقق جرم نیست.",
+      "binding": false,
+      "source_status": "secondary_pdf_copy_seen; issuer_original_pending"
     }
   ],
   "analysis_checklist": [
@@ -629,6 +697,42 @@
       "url": "https://asbahi-lawyer.ir/nazariyeh/نظریه-مشورتی-شماره-۷-۱۴۰۳-۱۹۶-مورخ-۱۴۰۳/",
       "type": "secondary_legal_database",
       "note": "نظریه درباره صلاحیت کیفری یک و دو و قطع عضو"
+    },
+    {
+      "id": "book-five-theft-destruction-possession",
+      "url": "https://law-ir.ir/law/cat/644/",
+      "type": "secondary_legal_database",
+      "note": "متن مواد سرقت، تخریب و اتلاف کتاب پنجم تعزیرات"
+    },
+    {
+      "id": "unity-precedent-799",
+      "url": "https://www.ekhtebar.ir/رای-وحدت-رویه-شماره-۷۹۹-۱۳۹۹-۷-۱۵-هیئت-عمومی-دیوان-عالی-کشور/",
+      "type": "secondary_legal_database",
+      "note": "رأی 799 درباره مسئولیت رد مال شرکای سرقت"
+    },
+    {
+      "id": "opinion-7-1401-4",
+      "url": "https://hoghogh.ai/advisory-opinions/a-75dc012c",
+      "type": "secondary_legal_database",
+      "note": "نظریه درباره ارکان تصرف عدوانی کیفری ماده 690"
+    },
+    {
+      "id": "opinion-7-99-1323",
+      "url": "https://www.hoshyarvakil.ir/opinion/7-99-1323/",
+      "type": "secondary_legal_database",
+      "note": "نظریه درباره سمت شاکی و حق انتفاع در ماده 690"
+    },
+    {
+      "id": "opinion-7-1400-1178",
+      "url": "https://hoghogh.ai/advisory-opinions/a-4d659faf",
+      "type": "secondary_legal_database",
+      "note": "نظریه درباره فعل مثبت در تخریب موضوع ماده 677"
+    },
+    {
+      "id": "opinion-7-99-1225",
+      "url": "https://hoshyarvakil.ir/opinion/7-99-1225/",
+      "type": "secondary_legal_database",
+      "note": "نظریه درباره ارزش مال تخریب‌شده در زمان وقوع جرم"
     }
   ],
   "verification": {
@@ -660,10 +764,17 @@
       "دیه و تداخل دیات",
       "ضرب و جرح و ماده 614",
       "منازعه ماده 615",
-      "صلاحیت و فرجام جنایات علیه تمامیت جسمانی"
+      "صلاحیت و فرجام جنایات علیه تمامیت جسمانی",
+      "سرقت تعزیری مواد 651 تا 667",
+      "رد مال شرکای سرقت",
+      "تخریب و اتلاف ماده 677",
+      "تخریب مال مشاع",
+      "تصرف عدوانی کیفری ماده 690",
+      "مزاحمت و ممانعت از حق ملکی",
+      "تحصیل و معامله مال مسروقه ماده 662"
     ],
-    "verified_unity_precedents_added": 1,
-    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending."
+    "verified_unity_precedents_added": 3,
+    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags."
   },
   "topic_distinctions": [
     {
@@ -717,6 +828,30 @@
     {
       "topic": "قابلیت فرجام صدمات متعدد",
       "elements": "رأی وحدت رویه 808: در صدمات متعدد عمدی از یک مرتکب، مجموع دیات برای آستانه نصف دیه کامل ماده 428 سنجیده می‌شود؛ موضوع رأی شکلی و ناظر به فرجام است."
+    },
+    {
+      "topic": "سرقت و ربایش ماده 665",
+      "elements": "سرقت مستلزم تحقق عناصر خاص ربایش مال غیر است؛ ماده 665 فرض ربایش مال غیر را که مشمول عنوان سرقت نیست پوشش می‌دهد و نباید این دو عنوان خلط شوند."
+    },
+    {
+      "topic": "تحصیل مال مسروقه ماده 662",
+      "elements": "تحصیل، اختفا، قبول یا معامله مال مسروقه با علم یا قرائن اطمینان‌آور به منشأ سرقت، جرم مستقل است."
+    },
+    {
+      "topic": "تخریب ماده 677",
+      "elements": "تخریب/اتلاف عمدی مال دیگری مستلزم فعل مثبت مادی و سوءنیت است؛ ترک فعل محض به‌تنهایی کافی نیست."
+    },
+    {
+      "topic": "تصرف عدوانی کیفری ماده 690",
+      "elements": "با دعوای حقوقی تصرف عدوانی تفاوت دارد؛ در نظر مشورتی 7/1401/4 احراز مالکیت شاکی و عدوانی بودن لازم است ولی سبق تصرف شرط کیفری نیست."
+    },
+    {
+      "topic": "رد مال شرکای سرقت",
+      "elements": "رأی وحدت رویه 799: مسئولیت هر شریک به میزان مال تحصیل‌شده؛ در صورت نامعلوم بودن سهم، رد مال به‌طور مساوی."
+    },
+    {
+      "topic": "تخریب مال مشاع",
+      "elements": "رأی وحدت رویه 10 مورخ 1355/07/21 در منابع ثانویه درباره تخریب مال مشاع با قصد اضرار/سوءنیت نقل شده؛ دامنه آن نیازمند مقابله رسمی است."
     }
   ],
   "phase_notes": [
@@ -763,6 +898,18 @@
         "Added non-binding Advisory Opinions 7/1400/1104, 7/99/1283 (including majority/minority views), and 7/1403/196.",
         "Added practical checklist for intent classification, causation, medical-forensic proof, qisas conditions, diyah multiplicity/overlap, public aspects and jurisdiction.",
         "Official Gazette and issuer-original verification remain pending; this is a research dossier, not an official consolidated text."
+      ]
+    },
+    {
+      "phase": 31,
+      "date": "2026-12-04",
+      "title": "Thematic criminal law research: theft, destruction, unlawful possession and property rights",
+      "notes": [
+        "Mapped Articles 651-667, 675-689 and 690; expressly flagged repeal of Article 666 by the 1399 Reduction of Imprisonment Punishments Act.",
+        "Added Unity Precedent 799 (1399/07/15) on restitution liability among co-thieves, and recorded Unity Precedent 10 (1355/07/21) as a scoped lead on destruction of jointly owned property, pending official verification.",
+        "Added six advisory opinions on criminal possession, claimant standing, jointly owned property, positive act in destruction and valuation of damage.",
+        "Added checklist separating civil possession remedies from criminal Article 690 and differentiating theft, robbery, receiving stolen property and destruction.",
+        "Official Gazette and issuer-original verification remain pending."
       ]
     }
   ]
