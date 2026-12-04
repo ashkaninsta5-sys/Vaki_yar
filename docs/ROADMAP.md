@@ -426,3 +426,17 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Expand verified case law on parking, storage, common areas and nuisance.
 - [ ] Reconcile current jurisdiction rules for claims concerning common expenses with the latest courts and dispute-resolution legislation.
 - [ ] Add model notices, registration enforcement applications, charge claims and common-area remedies.
+
+
+## Property registration, deeds and cadastre dossier — 2026-12-04
+- [x] Add a consolidated research dossier for the Registration of Deeds and Property Act (1310), with focus on Articles 22, 24–25, 46–48, 70–73 and 105–117.
+- [x] Cover the Partition and Sale of Co-owned Property Act (1357) and its registration procedure.
+- [x] Cover the 2011 Act on Determining the Registration Status of Lands and Buildings without Official Deeds.
+- [x] Cover the National Cadastre Act (1393).
+- [x] Cover the 2023/1403 Compulsory Official Registration of Immovable Property Transactions Act, including Articles 1 and 10 and the transitional system.
+- [x] Record the 1405/03/01 official launch announcement for the first phase of the Article 10 system and distinguish it from the immediate Article 1 effect for certain newly issued cadastral titles under Note 4.
+- [ ] Collate all amendments to the 1310 Registration Act, related regulations and rules on conflicting title deeds against official sources.
+- [ ] Verify full official texts of Supreme Court unification precedents relevant to Articles 22, 24, 25, 46–48 and 117.
+- [ ] Add verified advisory opinions on supervisory board jurisdiction, title cancellation, conflicting titles and compulsory registration.
+- [ ] Verify the separate launch announcement/date for the Article 10 system's coverage of other properties.
+- [ ] Add model pleadings for title cancellation, deed registration, appeal against registration decisions, partition and sale of indivisible property.
