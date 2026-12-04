@@ -440,3 +440,16 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Add verified advisory opinions on supervisory board jurisdiction, title cancellation, conflicting titles and compulsory registration.
 - [ ] Verify the separate launch announcement/date for the Article 10 system's coverage of other properties.
 - [ ] Add model pleadings for title cancellation, deed registration, appeal against registration decisions, partition and sale of indivisible property.
+
+
+## Municipal law, urban planning and building violations dossier — 2026-12-04
+- [x] Add a consolidated dossier on the Municipal Act, focusing on Articles 55, 77, 99, 100 and 101.
+- [x] Distinguish Article 100 building violations within city limits/urban boundaries from Article 99 jurisdiction outside approved city boundaries.
+- [x] Cover municipal charges and service fees under Article 77, including the distinction between individual tax disputes and general municipal bylaw challenges.
+- [x] Cover Article 101 urban land subdivision, Comprehensive and Detailed Plans, Article 5 Commission, public acquisition and agricultural land-use preservation.
+- [x] Add judicial review and interim relief routes under the Administrative Justice Court Act, as amended in 1402.
+- [x] Record selected precedents and advisory opinions with explicit flags where full official text remains to be checked.
+- [ ] Collate the full amended Municipal Act and all Article 100 notes against Official Gazette sources.
+- [ ] Verify full official texts and exact identifiers for precedents 121 (1385/03/07), 577 (1393/04/23), 646865 (1404/03/13), and the Article 99/100 general-board decision.
+- [ ] Complete the current official case law on municipal charges, density, land-use changes and city council resolutions.
+- [ ] Prepare model objections to Article 100 decisions, Article 77 claims, interim relief requests, municipal bylaw challenges and public-plan property compensation claims.
