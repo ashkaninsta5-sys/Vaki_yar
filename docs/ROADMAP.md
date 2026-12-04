@@ -689,3 +689,15 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Verify official Gazette copies and current consolidated text of the 1347 Companies Act amendments, Commercial Code and Companies Registration Act.
 - [ ] Reconcile current penalties and later amendments affecting Commercial Code Articles 543 and 549 onward.
 - [ ] Obtain and archive the Official Gazette copy of Unity Precedent 856 and search for directly relevant issuer-original advisory opinions; do not add unverified opinions.
+
+
+### Phase 42 — Commercial contracts, agency, brokerage, commission agency and carriage — 2026-12-04
+- [x] Map Commercial Code Articles 335–356 on brokerage, 357–376 on commission agency and 377–394 on carriage.
+- [x] Map Civil Code Articles 219–230 on contractual obligations/damages and 656–683 on agency.
+- [x] Add binding Unity Precedent 29 (1363/08/28) on carrier liability and the limits of claims against a commercial agent; printed reproduction checked, Official Gazette copy pending.
+- [x] Add non-binding Advisory Opinion 7/98/209 (1398/09/05) on adding a second agent and the need for acceptance where the first agent's authority is restricted; issuer original pending.
+- [x] Highlight Commercial Code Article 391's notice rule for non-apparent damage and Article 393's one-year limitation period, subject to special carriage regimes.
+- [x] Add a practical checklist distinguishing brokerage, commission agency, carriage, agency and contractual damages from criminal offences.
+- [ ] Obtain the Official Gazette copy of Unity Precedent 29 and issuer-original copy of Advisory Opinion 7/98/209.
+- [ ] Verify the current consolidated text and amendments of the Commercial Code and Civil Code against official databases.
+- [ ] Reconcile special domestic/international carriage laws and conventions with the general Commercial Code rules.
