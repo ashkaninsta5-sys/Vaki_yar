@@ -376,3 +376,15 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Add practical litigation checklist and link to the prior child custody/guardianship dossier.
 - [ ] Verify the full texts and dates of both precedents against official publication.
 - [ ] Verify all Civil Code amendments and current official consolidated text; gather official advisory opinions on maturity and transactions during lucid intervals.
+
+
+## Inheritance, wills and estate administration — 2026-12-04
+- [x] Add Persian dossier for Civil Code Articles 825–860 (wills) and 861–949 (inheritance).
+- [x] Cover testamentary dispositions, revocation, one-third limit, legatee, executor and testamentary supervision.
+- [x] Explain inheritance grounds, three kinship classes, estate debts and priority rights, impediments and heir shares.
+- [x] Record the 1387/11/06 amendments to Civil Code Articles 946 and 948, repeal of Article 947, and the 1389/05/26 Article 946 proviso.
+- [x] Cross-reference Affairs of Hesbi Act Articles 162–224 (preservation and inventory), 225–259 (acceptance/rejection and debts), 260–275 (liquidation), and 300 onward (partition).
+- [x] Add a practical probate checklist and links to the child-capacity and guardianship dossiers.
+- [ ] Verify all statutory text and amendments against official Gazette images and the current official consolidated text.
+- [ ] Verify the current authority and procedure for inheritance certificates and tax/registry steps.
+- [ ] Add verified Supreme Court unification precedents and advisory opinions on inheritance, wills and estate procedure; do not add unverified citations.
