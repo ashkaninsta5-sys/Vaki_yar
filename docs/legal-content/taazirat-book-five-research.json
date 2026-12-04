@@ -1,6 +1,6 @@
 {
   "title": "پرونده پژوهشی کتاب پنجم قانون مجازات اسلامی: تعزیرات و مجازات‌های بازدارنده",
-  "phase": 26,
+  "phase": 27,
   "law": {
     "name": "کتاب پنجم قانون مجازات اسلامی (تعزیرات و مجازات‌های بازدارنده)",
     "adoption_date": "1375/03/02",
@@ -227,7 +227,17 @@
       "verification": "secondary_text_checked_official_gazette_check_pending"
     }
   ],
-  "precedents": [],
+  "precedents": [
+    {
+      "number": "594",
+      "date": "1373/09/01",
+      "court": "هیأت عمومی دیوان عالی کشور",
+      "topic": "قانون حاکم بر تعیین کیفر انتقال مال غیر که به موجب ماده 1 قانون 1308 کلاهبرداری محسوب می‌شود",
+      "holding": "جرایمی که به موجب قانون کلاهبرداری محسوب می‌شوند از حیث تعیین کیفر مشمول قانون تشدید مجازات مرتکبین ارتشاء و اختلاس و کلاهبرداری مصوب 1367 هستند.",
+      "binding": true,
+      "source_status": "full_text_seen_on_secondary_legal_database; official_copy_pending"
+    }
+  ],
   "advisory_opinions": [
     {
       "number": "7/1403/752",
@@ -252,6 +262,54 @@
       "holding": "شرط فقدان سابقه مؤثر کیفری در زمان وقوع سرقت سنجیده می‌شود؛ محکومیت مؤثر قطعی پس از وقوع، وصف قابل گذشت بودن سرقت واجد شرایط را تغییر نمی‌دهد.",
       "binding": false,
       "source_status": "text_seen_on_secondary_legal_site; issuer_original_pending"
+    },
+    {
+      "number": "7/1401/625",
+      "date": "1401/06/15",
+      "topic": "تعدد کلاهبرداری با جرایم در حکم کلاهبرداری یا دارای مجازات کلاهبرداری از جمله انتقال مال غیر",
+      "holding": "در فرض استعلام، کلاهبرداری و جرایمی که به موجب قانون کلاهبرداری محسوب می‌شوند یا مجازات کلاهبرداری درباره آنها مقرر شده، جرایم غیرمختلف تلقی می‌شوند.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/1401/1348",
+      "date": "1402/02/09",
+      "topic": "تمایز احاله صرف به مجازات جرم دیگر با محسوب شدن مرتکب به عنوان کلاهبردار",
+      "holding": "احاله صرف به مجازات، اصولاً فقط مجازات را منتقل می‌کند؛ عبارت کلاهبردار محسوب می‌شود می‌تواند موجب ترتب آثار و احکام عنوان کلاهبرداری نیز باشد.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/1400/411",
+      "date": "1400/05/31",
+      "topic": "رابطه امانی قراردادی، قانونی یا عرفی و استعمال چک تضمینی برخلاف توافق",
+      "holding": "با احراز رابطه امانت‌آور و سایر ارکان، ارائه چک تضمینی برخلاف توافق و اخذ گواهی عدم پرداخت می‌تواند استعمال غیرمجاز موضوع ماده 674 باشد.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/1400/1611",
+      "date": "1400/12/03",
+      "topic": "عدم استرداد یا استفاده از چک پس از تسویه حساب",
+      "holding": "در صورت احراز رابطه امانی و سایر شرایط ماده 674، عدم استرداد یا استفاده از چک تسویه‌شده می‌تواند خیانت در امانت باشد.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/1404/170",
+      "date": "1404/08/18",
+      "topic": "تعدد کلاهبرداری سنتی و رایانه‌ای از حیث جرایم مختلف موضوع ماده 134",
+      "holding": "نظریه معیار جرایم غیرمختلف را در ارتکاب متعدد با عنصر قانونی واحد بیان می‌کند؛ انطباق نهایی بر ترکیب عناوین سنتی و رایانه‌ای نیازمند تطبیق کامل عناصر قانونی و متن کامل پاسخ است.",
+      "binding": false,
+      "source_status": "text_seen_on_secondary_legal_database; full_issuer_original_pending"
+    },
+    {
+      "number": "7/1403/332",
+      "date": "1404/10/30",
+      "topic": "اثر زمانی اصلاح ماده 104 قانون مجازات اسلامی 1403 بر جرایم پیش از لازم‌الاجرا شدن اصلاحیه",
+      "holding": "غیرقابل‌گذشت شدن جرایم در اصلاحیه 1403 به جرایم سابق تسری نمی‌یابد؛ وصف قابل گذشت بودن، مجازات قانونی، درجه، صلاحیت و مرور زمان بر مبنای قانون زمان وقوع بررسی می‌شود. با نظریه 7/1403/752 از حیث نتیجه اصلی همسو است.",
+      "binding": false,
+      "source_status": "complete_text_seen_on_two_secondary_legal_databases; issuer_original_pending"
     }
   ],
   "analysis_checklist": [
@@ -290,6 +348,48 @@
       "url": "https://law-ir.ir/law/cat/1644/",
       "type": "secondary_legal_database",
       "note": "قانون جرایم رایانه‌ای"
+    },
+    {
+      "id": "unity-594-transfer-nonowner",
+      "url": "https://asbahi-lawyer.ir/vahdat/رای-وحدت-رویه-شماره-۵۹۴-مورخ-۱۳۷۳-۰۹-۰۱/",
+      "type": "secondary_legal_database",
+      "note": "بازنشر متن رأی وحدت رویه 594؛ نسخه رسمی در انتظار"
+    },
+    {
+      "id": "advisory-7-1403-332",
+      "url": "https://lawlex.ir/opinions/opinion-7-1403-332",
+      "type": "secondary_legal_database",
+      "note": "متن نظریه 7/1403/332؛ نسخه صادره رسمی در انتظار"
+    },
+    {
+      "id": "advisory-7-1401-625",
+      "url": "https://hoghogh.ai/advisory-opinions/a-07ee96aa",
+      "type": "secondary_legal_database",
+      "note": "متن نظریه درباره تعدد کلاهبرداری و جرایم در حکم کلاهبرداری"
+    },
+    {
+      "id": "advisory-7-1401-1348",
+      "url": "https://mehdigoudarzi.com/post/نظریه-مشورتی-شماره-7-1401-1348-مورخ-1402-02-09",
+      "type": "secondary_legal_database",
+      "note": "تمایز احاله به مجازات و محسوب شدن به عنوان کلاهبردار"
+    },
+    {
+      "id": "advisory-7-1400-411",
+      "url": "https://vakilan.net/Vots/Show/101709",
+      "type": "secondary_legal_database",
+      "note": "رابطه امانی و چک تضمینی در ماده 674"
+    },
+    {
+      "id": "advisory-7-1400-1611",
+      "url": "https://dadpluss.ir/advisory-opinions/7-1400-1611/",
+      "type": "secondary_legal_database",
+      "note": "عدم استرداد چک پس از تسویه و ماده 674"
+    },
+    {
+      "id": "advisory-7-1404-170",
+      "url": "https://hoghogh.ai/advisory-opinions/a-e85f6072",
+      "type": "secondary_legal_database",
+      "note": "تعدد کلاهبرداری سنتی و رایانه‌ای"
     }
   ],
   "verification": {
@@ -305,10 +405,13 @@
       "خیانت در امانت",
       "جعل و استفاده از سند مجعول",
       "تهدید",
-      "افترا و نشر اکاذیب"
+      "افترا و نشر اکاذیب",
+      "انتقال مال غیر و تعیین کیفر",
+      "تعدد کلاهبرداری و جرایم در حکم کلاهبرداری",
+      "رابطه امانی و خیانت در امانت"
     ],
     "verified_unity_precedents_added": 0,
-    "note": "No directly relevant Unity Precedent with adequately verified text and metadata was confirmed in this research pass; this does not establish that none exists."
+    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification."
   },
   "topic_distinctions": [
     {
@@ -330,6 +433,18 @@
     {
       "topic": "توهین ماده 608",
       "elements": "احراز عرفی اهانت و قصد با توجه به مخاطب، بافت و اوضاع و احوال؛ تفکیک از نقد و اعتراض"
+    }
+  ],
+  "phase_notes": [
+    {
+      "phase": 27,
+      "date": "2026-12-04",
+      "title": "بانک موضوعی کلاهبرداری، انتقال مال غیر و خیانت در امانت",
+      "notes": [
+        "Unity Precedent 594 was added with official-copy verification pending.",
+        "Advisory Opinions 7/1401/625, 7/1401/1348, 7/1400/411, 7/1400/1611, 7/1404/170 and 7/1403/332 were added as non-binding opinions with issuer-original verification pending.",
+        "The apparent conflict between 7/1403/752 and 7/1403/332 was reviewed; the available full secondary text indicates consistency on the central temporal rule."
+      ]
     }
   ]
 }
