@@ -351,3 +351,15 @@ https://github.com/ashkaninsta5-sys/Vaki_yar/blob/main/docs/legal-content/civil-
 
 دفتر تفصیلی:
 https://github.com/ashkaninsta5-sys/Vaki_yar/blob/main/docs/legal-content/civil-code-evidence-unity-precedents-fa.md
+
+
+### بانک مادر آرای وحدت رویه ـ دسته ۸۷۸ تا ۸۸۲
+- [x] آرای ۸۷۸، ۸۷۹، ۸۸۰، ۸۸۱ و ۸۸۲ از آرشیو شماره‌ای کشف و رکوردهای مستقل آن‌ها در سند مادر بانک قوانین ثبت شد.
+- [x] رأی ۸۸۲ به‌عنوان رویه مرتبط با انتقال رسمی ملک واقع‌شده در طرح شهرداری و انتقال حق مطالبه بهای پرداخت‌نشده شناسایی شد؛ پیوند موضوعی آن با مالکیت رسمی و قواعد اثبات مالکیت مدنی مشخص شد.
+- [x] آرای ۸۷۸ تا ۸۸۱ از نمایه مستقیم قانون مدنی جدا نگه داشته شدند، ولی در بانک مادر عمومی باقی ماندند.
+- [ ] مقابله نسخه رسمی/روزنامه رسمی هر پنج رأی؛ فعلاً وضعیت منبع discovered_secondary است.
+- [ ] ادامه ورود صفحات ۱ تا ۱۳ آرشیو، با استخراج تک‌تک متن‌ها و کنترل مرجع و تاریخ.
+- [ ] تطبیق نهایی همه رکوردها با سامانه ملی آرای قضایی.
+
+سند مادر:
+https://github.com/ashkaninsta5-sys/Vaki_yar/blob/main/docs/legal-content/civil-code-and-unity-precedents-master-register-fa.md
