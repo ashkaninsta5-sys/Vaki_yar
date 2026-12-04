@@ -490,3 +490,14 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Verify current local jurisdiction and operational establishment of Peace Courts in each judiciary district before using procedural templates.
 - [ ] Obtain issuer-original copies of the advisory opinion and circular; expand verified case-law index on guardianship, curator conflicts, unauthorized transactions and missing persons.
 - [ ] Add article-level JSON records for the complete Act and procedural deadlines, with explicit current/repealed/historical status.
+
+## Islamic Penal Code: limits, qisas and diyat dossier — 2026-12-04
+- [x] Add a dedicated research dossier for Books II–IV of the Islamic Penal Code 1392, with cross-links to Book I general criminal-law principles.
+- [x] Map the four-book structure and core practice checklists for hudud, qisas and diyat.
+- [x] Cover attribution, causation, direct/perpetrator liability, qisas conditions, rights-holders, waiver/settlement, diyat/ارش, medical expert evidence, payment deadlines and yawm al-ada.
+- [x] Record selected Unity Precedents 815 (1400/08/18), 864 (1404/03/20) and 869 (1404/06/25), and cross-reference 781 (1398/06/26), with explicit official-copy verification flags.
+- [x] Add structured JSON source manifest and precedent records.
+- [ ] Verify the full current statute text, every amendment and repeal against Official Gazette images and the national legislation database.
+- [ ] Obtain official publication images/full texts for the selected Unity Precedents and expand the precedent index by each statutory chapter.
+- [ ] Add verified advisory opinions with issuing-authority originals; advisory opinions must remain clearly distinguished from binding Unity Precedents.
+- [ ] Build article-level structured records for all current provisions and a separate historical/amended-text archive.
