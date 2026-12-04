@@ -1,0 +1,132 @@
+{
+  "dossier_id": "capacity-incapacity-minors-transactions",
+  "title_fa": "اهلیت، حجر و اعتبار معاملات اشخاص محجور",
+  "prepared_date": "2026-12-04",
+  "status": "research_dossier_secondary_text_collation_official_verification_pending",
+  "law_articles": {
+    "civil_code": [
+      "190",
+      "191",
+      "195",
+      "210-212",
+      "956-958",
+      "1180-1184",
+      "1207-1217",
+      "1235-1247",
+      "1253-1256"
+    ],
+    "affairs_of_hesbi": [
+      "65",
+      "70-73",
+      "79-87"
+    ]
+  },
+  "topics": [
+    {
+      "id": "capacity",
+      "fa": "اهلیت تمتع و استیفا",
+      "articles": [
+        "956-958"
+      ]
+    },
+    {
+      "id": "incapacity",
+      "fa": "صغر، سفه، جنون و اثبات رشد",
+      "articles": [
+        "1207-1211"
+      ]
+    },
+    {
+      "id": "transactions",
+      "fa": "آثار معاملات صغیر، مجنون و غیررشید",
+      "articles": [
+        "1212-1214"
+      ]
+    },
+    {
+      "id": "tort",
+      "fa": "مسئولیت مدنی محجور",
+      "articles": [
+        "1215-1216"
+      ]
+    },
+    {
+      "id": "representatives",
+      "fa": "اختیارات ولی و قیم و محدودیت معاملات",
+      "articles": [
+        "1217",
+        "1184",
+        "1235-1247"
+      ]
+    },
+    {
+      "id": "procedural",
+      "fa": "تاریخ اثر حجر و بررسی اهلیت در زمان معامله",
+      "articles": [
+        "Affairs of Hesbi 70-72"
+      ]
+    }
+  ],
+  "transaction_effects": [
+    {
+      "status": "minor",
+      "rule_fa": "اعمال مالی صغیر باطل و بلااثر است؛ تملک بلاعوض صغیر ممیز استثناست.",
+      "article": "1212"
+    },
+    {
+      "status": "permanent_insanity",
+      "rule_fa": "تصرف مالی شخص مجنون دائمی بی‌اثر است.",
+      "article": "1213"
+    },
+    {
+      "status": "intermittent_insanity_during_episode",
+      "rule_fa": "تصرف در حال جنون بی‌اثر است.",
+      "article": "1213"
+    },
+    {
+      "status": "intermittent_insanity_during_lucid_interval",
+      "rule_fa": "عمل در افاقه با اثبات افاقه نافذ است.",
+      "article": "1213"
+    },
+    {
+      "status": "prodigal",
+      "rule_fa": "معامله مالی غیررشید غیرنافذ است و با اجازه ولی یا قیم تنفیذ می‌شود؛ تملک بلاعوض استثناست.",
+      "article": "1214"
+    }
+  ],
+  "precedents": [
+    {
+      "number": "30",
+      "date": "1364/10/03",
+      "court": "هیات عمومی دیوان عالی کشور",
+      "type": "رأی وحدت رویه",
+      "holding_fa": "بلوغ به‌تنهایی برای تصرف مستقل در اموال کافی نیست؛ رشد مالی باید اثبات شود. برای افراد فاقد ولی خاص پیش از اثبات رشد، نصب قیم برای اداره امور مالی ضروری است.",
+      "scope_fa": "محدود به تصرفات مالی و موضوع رأی؛ نباید به اهلیت غیرمالی تعمیم داده شود.",
+      "source_url": "https://law-ir.ir/votes-precedents/cat/1252/"
+    },
+    {
+      "number": "668",
+      "date": "1383/07/14",
+      "court": "هیات عمومی دیوان عالی کشور",
+      "type": "رأی وحدت رویه",
+      "holding_fa": "استماع دعوای اعسار از پرداخت دیه توسط شخص بالغ کمتر از هجده سال در موضوع خاص رأی پذیرفته شد.",
+      "scope_fa": "این رأی مجوز عام معاملات مالی برای افراد زیر هجده سال نیست.",
+      "source_url": "https://asbahi-lawyer.ir/vahdat/رای-وحدت-رویه-شماره-۶۶۸-مورخ-۱۳۸۳-۰۷-۱۴/"
+    }
+  ],
+  "advisory_opinions": [],
+  "verification": {
+    "secondary_texts_compared": true,
+    "official_gazette_copy_verified": false,
+    "official_consolidated_civil_code_verified": false,
+    "precedent_full_text_checked_against_official_gazette": false,
+    "last_reviewed": "2026-12-04"
+  },
+  "related_dossier": "child-custody-guardianship-curatorship-minors-rights",
+  "cautions_fa": [
+    "بلوغ، رشد مالی و هجده سال تمام مترادف نیستند.",
+    "بطلان و عدم نفوذ دو وضعیت متفاوت‌اند.",
+    "وحدت رویه ۶۶۸ فقط در موضوع اعسار از دیه قابل استناد است.",
+    "وضعیت اهلیت باید در زمان انجام عمل حقوقی احراز شود."
+  ]
+}
