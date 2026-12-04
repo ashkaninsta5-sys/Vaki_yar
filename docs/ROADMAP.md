@@ -593,3 +593,14 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Obtain official Gazette/official consolidated copies of Unity Precedent 571 and all advisory opinions.
 - [ ] Verify the 1403 monetary adjustment instrument and current consolidated text of the Money Laundering Act against official sources.
 - [ ] Resolve Article 4 network scope against full original texts and any later binding precedent.
+
+
+### Phase 33 — Banking, currency, smuggling, economic disruption and tax crimes — 2026-12-04
+- [x] Map the amended Anti-Smuggling of Goods and Currency Act, including Articles 1, 2, 2 bis, 18, 44, 47, 50, 57–63.
+- [x] Add Unity Precedents 736 (1393/09/04) and 785 (1398/10/10); retain 676 (1384/03/10) as a historical jurisdiction rule only.
+- [x] Add Advisory Opinion 7/1401/395 (1401/06/19) on non-repatriation of currency commitments and the temporal boundary between regulatory violation and later criminalization.
+- [x] Map the Economic Disruption Act 1369 and later amendments, including the 1403 amendment connected with the Seventh Development Plan and large bank facilities.
+- [x] Map Central Bank Act 1402, Direct Taxes Act Articles 274–277, VAT and taxpayer-systems laws as related frameworks.
+- [x] Distinguish criminal smuggling from regulatory violations, bank supervision breaches from crimes, and tax offences from tax non-compliance.
+- [ ] Obtain official Gazette copies and perform article-by-article consolidation for the laws and precedents.
+- [ ] Expand precedent and advisory-opinion research on banking offences, tax crimes, and economic disruption.
