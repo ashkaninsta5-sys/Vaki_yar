@@ -712,3 +712,12 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Verify all Civil Code and Non-Contentious Matters Law provisions against Official Gazette images / authoritative consolidated text.
 - [ ] Verify inheritance tax, registration and operational Civil Registry procedures against current primary sources.
 - [ ] Add only directly relevant, fully verified Unity Precedents; no new binding Unity Precedent was established in this audit.
+
+
+## Inheritance: further case-law and tax audit (2026-12-04)
+- [x] Add binding Unity Precedent 54 (1351/10/13) on ordinary wills acknowledged by some heirs; flag Official Gazette image verification as pending.
+- [x] Add non-binding Advisory Opinion 7/1403/800 (1403/10/23) distinguishing estate partition from a claim for inheritance share and addressing the surviving spouse's claim to immovables.
+- [x] Add non-binding Advisory Opinion 7/1402/527 (1402/09/05) on disputed estate assets, proof of ownership, and validation of an ordinary will.
+- [x] Add the Tax Administration circular dated 1405/05/31: no separate tax on partition among heirs, while later transfers may be taxed under the relevant rules.
+- [ ] Verify Unity Precedent 54 and the tax circular against Official Gazette / primary official scans.
+- [ ] Complete review of all post-Aban 1404 inheritance-tax circulars and applicable date-of-death rules.
