@@ -633,3 +633,13 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Distinguish narcotics, non-pharmaceutical industrial psychotropics, precursors, paraphernalia, proceeds and instrumentalities for confiscation analysis.
 - [x] Map court jurisdiction, sentencing proportionality, recidivism, electronic monitoring, treatment and evidentiary chain of custody.
 - [ ] Obtain official Gazette/issuer-original copies and complete article-by-article consolidation.
+
+
+### Phase 37 — Human trafficking, child exploitation and corporate criminal liability — 2026-12-04
+- [x] Map the Anti-Human Trafficking Act 1383 Articles 1–8, including consent exceptions, cross-border conduct, specific purposes, penalties, public officials and confiscation.
+- [x] Record repeals affecting Article 3 provisos: Child and Adolescent Protection Act 1399 Article 51 and Reduction of Imprisonment Act 1399 Article 115.
+- [x] Map Child and Adolescent Protection Act 1399 Articles 8–24, including sexual/economic exploitation, child sale, trafficking, organ trafficking, reporting, confidentiality, aggravation and confiscation.
+- [x] Add Advisory Opinions 7/98/28, 7/98/973, 7/99/1982 and 7/1402/716 on legal-person liability and criminal procedure.
+- [x] Map Penal Code Articles 20–22 and 143 and Criminal Procedure Code Articles 688–696 for legal entities.
+- [x] Distinguish child organ trafficking from the narrow post-mortem/brain-death organ donation framework.
+- [ ] Obtain official Gazette and issuer-original copies; verify any later amendments and implementing regulations.
