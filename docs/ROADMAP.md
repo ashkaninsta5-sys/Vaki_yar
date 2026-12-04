@@ -653,3 +653,15 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Add three non-binding advisory opinions: 7/1403/735, 7/98/947 and 7/1404/264.
 - [ ] Obtain Official Gazette images and national legislation database confirmation for laws, amendments and adjusted fine schedules.
 - [ ] Obtain issuer-original copies of the three advisory opinions; continue searching for directly relevant Unity Precedents.
+
+
+### Phase 39 — Medical professional liability, malpractice, pharmaceuticals and medical devices — 2026-12-04
+- [x] Map Islamic Penal Code Articles 145, 158, 289–295, 492, 495–497 and 616 for fault, lawful treatment, causation and physician/assistant liability.
+- [x] Add Unity Precedent 804 (1399/10/02) on injuries arising during medical treatment, with a carefully limited holding.
+- [x] Map Medical Council Act Articles 28–38 and distinguish disciplinary jurisdiction, judicial expertise, criminal adjudication and civil compensation.
+- [x] Map Civil Liability Act Articles 1–2 and 11–14 for physicians, public institutions, employers and multiple tortfeasors.
+- [x] Map Medical and Pharmaceutical Affairs Act 1334, licensing, technical responsibility, and regulated manufacture/import/distribution of medicines and devices.
+- [x] Add evidence checklist for informed consent/discharge, clinical records, expert causation, drug traceability and professional licensing.
+- [ ] Obtain Official Gazette/official collection copy of Unity Precedent 804 and verify the complete current texts of all mapped laws and amendments.
+- [ ] Verify the number and issuer-original text of the 1405 advisory opinion reported in the press about informed medical discharge; do not cite it as a numbered opinion until authenticated.
+- [ ] Expand verified advisory opinions on malpractice, prescription errors, medical causation, expert evidence, counterfeit medicines and medical-device offences.
