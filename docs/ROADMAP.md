@@ -364,3 +364,15 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Verify all Civil Code provisions and amendments against Official Gazette images and current official consolidated text.
 - [ ] Verify the complete current Affairs of Hesbi Act and relevant implementing rules.
 - [ ] Retrieve official full texts of advisory opinions and research verified unification precedents on custody, guardianship and curatorship.
+
+
+## Capacity, legal incapacity and transactions of incapacitated persons — 2026-12-04
+- [x] Add dedicated Persian dossier distinguishing capacity to enjoy rights from capacity to exercise rights.
+- [x] Explain minority, prodigality, permanent/intermittent insanity and proof of financial maturity under Civil Code Articles 1207–1217.
+- [x] Map the different legal effects of transactions: void acts of minors, gratuitous acquisitions by discerning minors, acts during insanity, lucid intervals and voidable/non-effective transactions of prodigals.
+- [x] Cross-reference Civil Code Articles 190, 191, 195, 210–212, 956–958, 1180–1184 and 1235–1247; Affairs of Hesbi Articles 70–73 and 79–87.
+- [x] Record Unity Precedent 30 (1364/10/03) on proof of maturity for financial acts after puberty.
+- [x] Record Unity Precedent 668 (1383/07/14) narrowly on admissibility of an insolvency claim for diya by a person under 18; do not generalize it to all transactions.
+- [x] Add practical litigation checklist and link to the prior child custody/guardianship dossier.
+- [ ] Verify the full texts and dates of both precedents against official publication.
+- [ ] Verify all Civil Code amendments and current official consolidated text; gather official advisory opinions on maturity and transactions during lucid intervals.
