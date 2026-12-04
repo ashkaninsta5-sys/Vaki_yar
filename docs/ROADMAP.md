@@ -749,3 +749,12 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Update the inheritance calculation JSON and the main inheritance dossier cross-reference.
 - [ ] Compare the full text of Articles 930–935 with official Gazette images / official consolidated legislation.
 - [ ] Review Article 936's narrow cousin exception and its interaction with spouse inheritance under Article 938.
+
+
+## Inheritance: Civil Code Articles 931-935 detailed review (2026-12-04)
+- [x] Add detailed article-by-article explanation for paternal uncles/aunts and maternal uncles/aunts.
+- [x] Clarify the distinction between one-sixth/one-third of the whole estate under Articles 932 and 934 and one-sixth/one-third of the relevant branch share under Article 935.
+- [x] Add an exact-fraction worked example for Article 935 and calculator implementation notes.
+- [x] Update the calculation dossier's article map and verification metadata; secondary full-text collation completed.
+- [ ] Collate the official Gazette image for Articles 931-935.
+- [ ] Review Articles 936-939, including the narrow paternal-cousin exception and representation by descendants.
