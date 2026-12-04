@@ -1,6 +1,6 @@
 {
   "title": "پرونده پژوهشی کتاب پنجم قانون مجازات اسلامی: تعزیرات و مجازات‌های بازدارنده",
-  "phase": 35,
+  "phase": 36,
   "law": {
     "name": "کتاب پنجم قانون مجازات اسلامی (تعزیرات و مجازات‌های بازدارنده)",
     "adoption_date": "1375/03/02",
@@ -54,6 +54,17 @@
         "مواد 17 تا 22 حسب مورد در جرایم علیه طفل/نوجوان"
       ],
       "verification": "secondary_text_checked_official_gazette_check_pending"
+    },
+    {
+      "name": "قانون مبارزه با مواد مخدر",
+      "date": "1367/08/03؛ اصلاحات مهم 1376/08/17 و 1396/07/12",
+      "effects": [
+        "جرم‌انگاری رفتارهای مربوط به کشت، واردات، صادرات، تولید، حمل، نگهداری، خرید، فروش، توزیع و استعمال در حدود مواد قانونی",
+        "مواد 4، 5 و 8 مجازات‌های مبتنی بر نوع و مقدار ماده و رعایت تناسب",
+        "ماده 28 ضبط اموال حاصل از قاچاق مواد مخدر و روان‌گردان",
+        "ماده 45 الحاقی 1396 درباره شرایط مجازات اعدام/حبس ابد و محدودیت نهادهای ارفاقی"
+      ],
+      "verification": "secondary_text_cross_checked; official_gazette_article_by_article_pending"
     }
   ],
   "sections": [
@@ -180,6 +191,27 @@
         "تصاویر خصوصی و نشر اکاذیب رایانه‌ای",
         "فریب در ازدواج",
         "حمایت از هویت و اسرار طفل و نوجوان"
+      ]
+    },
+    {
+      "id": "narcotics_psychotropics_precursors",
+      "title": "جرایم مواد مخدر، روان‌گردان‌ها و پیش‌سازها",
+      "articles": [
+        "1-14",
+        "15-28",
+        "34",
+        "38",
+        "45"
+      ],
+      "topics": [
+        "کشت و تولید",
+        "واردات، صادرات و ترانزیت",
+        "حمل، نگهداری، خرید، فروش و توزیع",
+        "مواد روان‌گردان صنعتی غیرداروئی",
+        "پیش‌سازها و آلات و ادوات",
+        "اعتیاد و درمان",
+        "تعدد و تکرار",
+        "ضبط اموال و ماده 45"
       ]
     }
   ],
@@ -315,6 +347,41 @@
       "articles": "Child Protection Act 18-21",
       "topic": "حمایت از هویت و اسرار طفل/نوجوان و مسئولیت اشخاص",
       "verification": "secondary_text_checked"
+    },
+    {
+      "articles": "4",
+      "topic": "واردات، صادرات، ارسال، تولید، ساخت، توزیع، فروش و عرضه مواد موضوع ماده",
+      "verification": "secondary_text_checked; amendments and fine adjustments require official check"
+    },
+    {
+      "articles": "5",
+      "topic": "خرید، نگهداری، مخفی کردن، حمل و معامله مواد موضوع ماده",
+      "verification": "secondary_text_checked; amendments and fine adjustments require official check"
+    },
+    {
+      "articles": "8",
+      "topic": "مواد روان‌گردان صنعتی غیرداروئی فهرست‌شده",
+      "verification": "secondary_text_checked; substance list and amendments require date-specific verification"
+    },
+    {
+      "articles": "15-16",
+      "topic": "درمان و ترک اعتیاد در چارچوب قانونی",
+      "verification": "secondary_text_checked"
+    },
+    {
+      "articles": "28",
+      "topic": "ضبط اموال حاصل از قاچاق مواد مخدر و روان‌گردان",
+      "verification": "secondary_text_checked; precursor distinction per Opinion 7/96/3094"
+    },
+    {
+      "articles": "38",
+      "topic": "تخفیف مجازات در مرحله صدور حکم",
+      "verification": "secondary_text_checked; Unity Precedent 846"
+    },
+    {
+      "articles": "45",
+      "topic": "شرایط اعدام/حبس ابد و محدودیت نهادهای ارفاقی پس از حکم",
+      "verification": "secondary_text_checked; Unity Precedents 783 and 846"
     }
   ],
   "precedents": [
@@ -404,6 +471,42 @@
       "binding": true,
       "source_status": "full_text_seen_on_secondary_legal_databases; official_gazette_copy_pending",
       "scope_note": "صرفاً سرنخ تاریخی و محدود به مقررات زمان صدور؛ قاعده جاری عام نیست."
+    },
+    {
+      "number": "738",
+      "date": "1393/10/30",
+      "court": "هیأت عمومی دیوان عالی کشور",
+      "topic": "حاکمیت ماده ۱۳۴ قانون مجازات اسلامی در تعدد جرایم مواد مخدر",
+      "holding": "قانون خاص مواد مخدر درباره تعدد حکم ویژه ندارد؛ بنابراین ماده ۱۳۴ قانون مجازات اسلامی در تعدد بزه‌های مواد مخدر لازم‌الرعایه است.",
+      "binding": true,
+      "source_status": "full_text_seen_on_secondary_legal_database; official_gazette_copy_pending"
+    },
+    {
+      "number": "772",
+      "date": "1397/09/20",
+      "court": "هیأت عمومی دیوان عالی کشور",
+      "topic": "خروج تخفیف ماده ۴۴۲ آیین دادرسی کیفری از ممنوعیت تبصره ماده ۴۵",
+      "holding": "تخفیف ماده ۴۴۲ که در صورت تحقق شرایط قانونی تکلیف دادگاه است، از شمول ممنوعیت نهادهای ارفاقی تبصره ماده ۴۵ خارج است.",
+      "binding": true,
+      "source_status": "full_text_seen_on_secondary_legal_database; official_gazette_copy_pending"
+    },
+    {
+      "number": "783",
+      "date": "1398/09/19",
+      "court": "هیأت عمومی دیوان عالی کشور",
+      "topic": "مبنای محاسبه تخفیف ماده ۴۵ برای مشمولان اعدام و حبس ابد",
+      "holding": "مبنای محاسبه و اعمال تخفیف ماده ۴۵، مجازات موجود و قابل اجراست.",
+      "binding": true,
+      "source_status": "full_text_seen_on_secondary_legal_database; official_gazette_copy_pending"
+    },
+    {
+      "number": "846",
+      "date": "1403/01/28",
+      "court": "هیأت عمومی دیوان عالی کشور",
+      "topic": "تفکیک تخفیف در مرحله صدور حکم از نهادهای ارفاقی مرحله اجرای حکم",
+      "holding": "ممنوعیت تبصره ماده ۴۵ نسبت به نهادهای ارفاقی مانند تعلیق و آزادی مشروط ناظر به مرحله اجرای حکم است و مانع تخفیف مجازات در مرحله صدور حکم نیست.",
+      "binding": true,
+      "source_status": "full_text_seen_on_secondary_legal_database; official_gazette_copy_pending"
     }
   ],
   "advisory_opinions": [
@@ -702,6 +805,38 @@
       "holding": "تصویر خصوصی تصویری است که عمومی منتشر یا افشا نشده و انتشار آن موجب ضرر یا عرفاً هتک حیثیت صاحب تصویر می‌شود و دارنده انتظار دارد بدون رضایت یا اعلام قبلی منتشر نشود.",
       "binding": false,
       "source_status": "full_text_seen_on_multiple_secondary_legal_databases; issuer_original_pending"
+    },
+    {
+      "number": "7/96/3094",
+      "date": "1396/12/15",
+      "topic": "قلمرو ضبط اموال ماده 28 و پیش‌سازها",
+      "holding": "ضبط موضوع ماده 28 ناظر به اموال تحصیل‌شده از قاچاق مواد مخدر و روان‌گردان است و خودبه‌خود پیش‌سازها یا آلات و ادوات تولید را دربرنمی‌گیرد؛ ماده 45 نیز این قلمرو را به پیش‌سازها توسعه نداده است.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/96/2859",
+      "date": "1396/11/17",
+      "topic": "رعایت تناسب مجازات در مواد 4، 5 و 8 و اثر ماده 45",
+      "holding": "دادگاه با توجه به مقدار ماده و عرف، مجازاتی بین حداقل و حداکثر قانونی تعیین می‌کند؛ ماده 45 لزوم رعایت تناسب را نسخ نکرده است.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/99/1841",
+      "date": "1399/12/09",
+      "topic": "تعدد جرایم مواد مخدر و رعایت تناسب",
+      "holding": "در تعدد جرایم متفاوت مواد مخدر، ماده 134 اعمال می‌شود و در تعیین مجازات هر جرم، تناسب با مقدار ماده و اوضاع مرتکب نیز رعایت می‌شود.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/1402/231",
+      "date": "1402/04/09",
+      "topic": "تفسیر نهادهای ارفاقی تبصره ماده 45",
+      "holding": "نهادهای ارفاقی اختیاری پس از صدور حکم مشمول محدودیت‌اند؛ تعلیق بخشی از حبس پس از تحمل حداقل مقرر امکان‌پذیر است؛ آزادی تحت نظارت الکترونیکی از قلمرو ممنوعیت خارج است؛ توبه با شرایط مواد 114 و 115 قابل بررسی است؛ ماده 442 نیز طبق رأی 772 خارج از ممنوعیت است.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
     }
   ],
   "analysis_checklist": [
@@ -716,7 +851,10 @@
     "صلاحیت و مهلت‌های شکلی",
     "تفکیک اختلاف حقوقی از رفتار مجرمانه",
     "در جرایم منافی عفت مواد 102 و 306 آیین دادرسی کیفری و محدودیت‌های تحقیق را رعایت کنید.",
-    "مواد 642، 645 و 646 تعزیرات را که به موجب قانون حمایت خانواده 1391 نسخ صریح شده‌اند، اعمال نکنید."
+    "مواد 642، 645 و 646 تعزیرات را که به موجب قانون حمایت خانواده 1391 نسخ صریح شده‌اند، اعمال نکنید.",
+    "در پرونده مواد مخدر، ماده 45 الحاقی را از حیث شرایط ماهوی و تفکیک مرحله صدور حکم/اجرای حکم با رأی 846 تحلیل کنید.",
+    "در تعدد جرایم مواد مخدر، رأی وحدت رویه 738 و ماده 134 قانون مجازات اسلامی را اعمال کنید.",
+    "در ضبط اموال، عواید جرم، ابزار ارتکاب، پیش‌سازها و حقوق مالک ثالث را تفکیک کنید؛ نظریه 7/96/3094 را بررسی کنید."
   ],
   "sources": [
     {
@@ -1084,6 +1222,60 @@
       "url": "https://lawlex.ir/laws/taazirat/745",
       "type": "secondary_legal_database",
       "note": "مواد 744 تا 746 و اصلاح/تعدیل جزای نقدی ماده 745"
+    },
+    {
+      "id": "anti-narcotics-law-1376",
+      "url": "https://adlio.ir/law/قانون-اصلاح-قانون-مبارزه-با-مواد-مخدر-و/",
+      "type": "secondary_legal_database",
+      "note": "قانون اصلاح قانون مبارزه با مواد مخدر و الحاقات"
+    },
+    {
+      "id": "unity-738",
+      "url": "https://hoghogh.ai/case-law/رای-وحدت-رویه-شماره-۷۳۸-هیات-عمومی-دیوان-عالی-کشور-وحدت-رویه-9240",
+      "type": "secondary_legal_database",
+      "note": "رأی وحدت رویه 738 درباره ماده 134 و تعدد جرایم مواد مخدر"
+    },
+    {
+      "id": "unity-772",
+      "url": "https://parsamadani.ir/unity-opinions/772/",
+      "type": "secondary_legal_database",
+      "note": "رأی وحدت رویه 772 درباره تخفیف ماده 442"
+    },
+    {
+      "id": "unity-783",
+      "url": "https://hoghogh.ai/case-law/رای-وحدت-رویه-شماره-783-هیات-عمومی-دیوان-عالی-کشور",
+      "type": "secondary_legal_database",
+      "note": "رأی وحدت رویه 783 درباره مبنای محاسبه تخفیف ماده 45"
+    },
+    {
+      "id": "unity-846",
+      "url": "https://hoghogh.ai/case-law/رای-وحدت-رویه-شماره-846-1403-01-28-هیات-عمومی-دیوان-عالی-کشور-وحدت-رویه-846",
+      "type": "secondary_legal_database",
+      "note": "رأی وحدت رویه 846 درباره تفکیک مرحله صدور حکم و اجرای حکم"
+    },
+    {
+      "id": "opinion-7-96-3094",
+      "url": "https://vakilan.net/Vots/Show/94609",
+      "type": "secondary_legal_database",
+      "note": "نظریه 7/96/3094 درباره ضبط اموال و پیش‌سازها"
+    },
+    {
+      "id": "opinion-7-1402-231",
+      "url": "https://asbahi-lawyer.ir/nazariyeh/نظریه-مشورتی-شماره-۷-۱۴۰۲-۲۳۱-مورخ-۱۴۰۲/",
+      "type": "secondary_legal_database",
+      "note": "نظریه 7/1402/231 درباره نهادهای ارفاقی تبصره ماده 45"
+    },
+    {
+      "id": "opinion-7-99-1841",
+      "url": "https://hoghogh.ai/advisory-opinions/a-a93a2aea",
+      "type": "secondary_legal_database",
+      "note": "نظریه 7/99/1841 درباره تعدد و تناسب مجازات"
+    },
+    {
+      "id": "opinion-7-96-2859",
+      "url": "https://asbahi-lawyer.ir/nazariyeh/نظریه-مشورتی-شماره-۷-۹۶-۲۸۵۹-مورخ-۱۳۹۶/",
+      "type": "secondary_legal_database",
+      "note": "نظریه 7/96/2859 درباره تناسب مجازات مواد مخدر"
     }
   ],
   "verification": {
@@ -1147,10 +1339,16 @@
       "تهدید به افشای اسرار و انتشار بالفعل تصاویر خصوصی",
       "افشای اسرار حرفه‌ای ماده 648",
       "فریب در ازدواج ماده 647 و نسخ مواد 642 و 645 و 646",
-      "حمایت از هویت و اسرار طفل و نوجوان مواد 18 و 19 قانون 1399"
+      "حمایت از هویت و اسرار طفل و نوجوان مواد 18 و 19 قانون 1399",
+      "جرایم مواد مخدر و روان‌گردان قانون 1367 و اصلاحات 1376",
+      "تعدد جرایم مواد مخدر و ماده 134 قانون مجازات اسلامی",
+      "ماده 45 الحاقی 1396 و نهادهای ارفاقی",
+      "مبنای تخفیف ماده 45 و مجازات موجود قابل اجرا",
+      "ضبط اموال ناشی از قاچاق و تمایز پیش‌سازها",
+      "رعایت تناسب مجازات در مواد 4، 5 و 8"
     ],
-    "verified_unity_precedents_added": 6,
-    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back. Phase 33: Unity Precedents 736 and 785 added; 676 retained as a historical, non-general current-jurisdiction reference. Advisory Opinion 7/1401/395 added. Official Gazette copies remain pending. Phase 34: Added two advisory opinions (7/1401/1308 and 7/99/1494). Selected branch-level decisions are separately identified as non-binding. No new Unity Precedent was added because none was verified as directly relevant. Phase 35: Added Advisory Opinions 7/1403/694 and 7/1401/70 as non-binding secondary-source records. No Unity Precedent added; official issuer copies remain pending."
+    "verified_unity_precedents_added": 10,
+    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back. Phase 33: Unity Precedents 736 and 785 added; 676 retained as a historical, non-general current-jurisdiction reference. Advisory Opinion 7/1401/395 added. Official Gazette copies remain pending. Phase 34: Added two advisory opinions (7/1401/1308 and 7/99/1494). Selected branch-level decisions are separately identified as non-binding. No new Unity Precedent was added because none was verified as directly relevant. Phase 35: Added Advisory Opinions 7/1403/694 and 7/1401/70 as non-binding secondary-source records. No Unity Precedent added; official issuer copies remain pending. Phase 36: Added Unity Precedents 738, 772, 783 and 846. The 846 holding separates sentencing-stage mitigation from post-judgment correctional/leniency institutions. Added four non-binding advisory opinions; issuer originals and Gazette copies remain pending."
   },
   "topic_distinctions": [
     {
@@ -1316,6 +1514,22 @@
     {
       "topic": "حمایت از طفل و نوجوان",
       "elements": "مواد 18 و 19 قانون حمایت از اطفال و نوجوانان از افشای هویت گزارش‌دهنده و اطلاعات/اسرار طفل یا نوجوان در شرایط مقرر جلوگیری می‌کنند."
+    },
+    {
+      "topic": "تخفیف در صدور حکم و نهادهای ارفاقی در اجرای حکم",
+      "elements": "رأی وحدت رویه 846: ماده 45 مانع تخفیف هنگام تعیین مجازات نیست؛ محدودیت نهادهای ارفاقی ناظر به مرحله اجرای حکم است."
+    },
+    {
+      "topic": "تعدد جرایم مواد مخدر",
+      "elements": "رأی 738 ماده 134 را در تعدد بزه‌های مواد مخدر لازم‌الرعایه می‌داند؛ نظریه 7/99/1841 لزوم تناسب در تعیین مجازات هر جرم را نیز توضیح می‌دهد."
+    },
+    {
+      "topic": "ضبط اموال و پیش‌سازها",
+      "elements": "ماده 28 و نظریه 7/96/3094 ضبط اموال تحصیل‌شده از قاچاق را از پیش‌سازها و آلات/ادوات تفکیک می‌کنند."
+    },
+    {
+      "topic": "مواد روان‌گردان و فهرست قانونی",
+      "elements": "انطباق ماده با مواد 4، 5 یا 8 مستلزم احراز ماهیت آزمایشگاهی و قرار داشتن در فهرست قانونی در تاریخ رفتار است."
     }
   ],
   "phase_notes": [
@@ -1422,6 +1636,17 @@
         "Added Advisory Opinion 7/1401/70 on private images under Article 745.",
         "Mapped Child and Adolescent Protection Act 1399 Articles 17–22, including identity and privacy safeguards.",
         "Separated threats to disclose, actual non-consensual publication, professional secrecy and family-law offences."
+      ]
+    },
+    {
+      "phase": 36,
+      "date": "2026-12-04",
+      "title": "Narcotics, psychotropic substances and precursors",
+      "notes": [
+        "Mapped Anti-Narcotics Law provisions and the 2016 Article 45 amendment.",
+        "Added Unity Precedents 738, 772, 783 and 846 on multiplicity, Article 442, reduction basis and sentencing-stage mitigation.",
+        "Added Advisory Opinions 7/96/3094, 7/96/2859, 7/99/1841 and 7/1402/231.",
+        "Distinguished confiscation of proceeds from precursors and instrumentalities; mapped proportionality and recidivism."
       ]
     }
   ]
