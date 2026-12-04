@@ -478,3 +478,15 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Verify the current Cheque Issuance Act and all amendments against official publication and Bank Central instructions.
 - [ ] Obtain official full copies of Unity Precedent 870 and all advisory opinions; expand verified case law on directors' liability, company dissolution, bankruptcy and negotiable instruments.
 - [ ] Add article-level structured datasets for all currently effective provisions and a separate historical-text archive.
+
+
+## Non-contentious matters, estate administration and guardianship — 2026-12-04
+- [x] Add a separate research dossier for the Non-Contentious Matters Act 1319, guardianship provisions of the Civil Code, and related current jurisdiction rules.
+- [x] Cover sealing and unsealing of estate, inventory, acceptance/rejection, liquidation, estate administration, unknown heirs, partition with absent/incapacitated heirs, and missing persons.
+- [x] Cross-reference existing inheritance/wills and inheritance-share dossiers rather than duplicating substantive inheritance calculations.
+- [x] Incorporate the 1402 Dispute Resolution Councils Act, Article 12(6), assigning certificate of heirs, estate inventory, sealing and unsealing to Peace Courts; distinguish this from the council's conciliation role.
+- [x] Record Advisory Opinion 7/1400/1088 and Tehran Judiciary Circular 8485/106 dated 1403/12/22 with their non-binding/limited-scope status.
+- [ ] Compare the full Non-Contentious Matters Act and Civil Code guardianship provisions against Official Gazette images and all amendments.
+- [ ] Verify current local jurisdiction and operational establishment of Peace Courts in each judiciary district before using procedural templates.
+- [ ] Obtain issuer-original copies of the advisory opinion and circular; expand verified case-law index on guardianship, curator conflicts, unauthorized transactions and missing persons.
+- [ ] Add article-level JSON records for the complete Act and procedural deadlines, with explicit current/repealed/historical status.
