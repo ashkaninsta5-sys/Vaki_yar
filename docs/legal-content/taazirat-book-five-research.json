@@ -1,6 +1,6 @@
 {
   "title": "پرونده پژوهشی کتاب پنجم قانون مجازات اسلامی: تعزیرات و مجازات‌های بازدارنده",
-  "phase": 41,
+  "phase": 42,
   "law": {
     "name": "کتاب پنجم قانون مجازات اسلامی (تعزیرات و مجازات‌های بازدارنده)",
     "adoption_date": "1375/03/02",
@@ -212,6 +212,25 @@
         "مواد 549 تا 554: ورشکستگی به تقلب، مخفی کردن دارایی، معاملات صوری و مسئولیت اشخاص ثالث؛ تحقق عنوان نیازمند اثبات عناصر مقرر است"
       ],
       "verification": "secondary_full_text_checked_historical_penalty_and_later_amendments_require_official_consolidation"
+    },
+    {
+      "name": "قانون تجارت 1311 ـ دلالی، حق‌العمل‌کاری و حمل‌ونقل",
+      "date": "1311/02/13",
+      "effects": [
+        "مواد 335 تا 356: تعریف و تکالیف دلال، صداقت و افشای اطلاعات، حدود اختیار، مسئولیت تقصیر، حق دلالی و موارد عدم استحقاق اجرت",
+        "مواد 357 تا 376: حق‌العمل‌کار معامله را به نام خود و حساب آمر انجام می‌دهد؛ تکالیف اطلاع‌رسانی، رعایت دستور، مسئولیت در فروش نسیه، حق‌العمل و معامله شخصی",
+        "مواد 377 تا 394: قرارداد حمل‌ونقل، تکالیف ارسال‌کننده و متصدی، مسئولیت تلف و نقص، قبول کالا، مهلت اطلاع خسارت و مرور زمان یک‌ساله ماده 393"
+      ],
+      "verification": "secondary_full_text_checked_official_consolidation_and_later_special_transport_laws_pending"
+    },
+    {
+      "name": "قانون مدنی ـ قواعد عمومی تعهدات و وکالت",
+      "date": "1307/02/18",
+      "effects": [
+        "مواد 219 تا 230: لزوم قرارداد، آثار عرفی و قانونی، مسئولیت عدم انجام تعهد، مطالبه خسارت، علت خارجی، وجه التزام",
+        "مواد 656 تا 683: عقد وکالت، حدود اختیار، رعایت مصلحت موکل، حساب‌دهی، توکیل، مسئولیت وکیل، عزل، استعفا و انقضای وکالت"
+      ],
+      "verification": "secondary_consolidated_text_checked_official_version_and_case_law_expansion_pending"
     }
   ],
   "sections": [
@@ -464,6 +483,27 @@
         "ثبت شرکت، تغییرات و انتشار اطلاعات و مسئولیت ناشی از اظهار خلاف واقع",
         "تفکیک مسئولیت مدنی، انتظامی/ثبتی و کیفری؛ ارجاع جرایم عمومی به مراحل پیشین"
       ]
+    },
+    {
+      "id": "commercial_contracts_intermediaries_agency_and_carriage",
+      "title": "قراردادهای تجاری، نمایندگی، دلالی، حق‌العمل‌کاری و حمل‌ونقل",
+      "articles": [
+        "Commercial Code 1311: 335-356 (brokerage), 357-376 (commission agency), 377-394 (carriage)",
+        "Civil Code: 219-230 (contractual obligations and damages), 656-683 (agency)",
+        "Unity Precedent 29 (1363/08/28): carrier liability and commercial agent standing",
+        "Advisory Opinion 7/98/209 (1398/09/05): acceptance required to add a second agent and restrict first agent's powers"
+      ],
+      "topics": [
+        "تمایز دلال از وکیل و حق‌العمل‌کار",
+        "تکلیف دلال به صداقت، افشای اطلاعات و اعلام تعارض منافع",
+        "استحقاق اجرت دلال و اثر فسخ معامله یا انجام نشدن معامله",
+        "حق‌العمل‌کاری: معامله به نام خود و به حساب آمر",
+        "حدود اختیار، دستور آمر، فروش نسیه، خودمعامله‌گری و حساب‌دهی حق‌العمل‌کار",
+        "تعهدات متصدی حمل، تلف یا نقص کالا، تأخیر و موارد معافیت",
+        "مهلت اعلام خسارت و مرور زمان یک‌ساله ماده 393",
+        "مسئولیت قراردادی، وجه التزام، علت خارجی و مطالبه خسارت",
+        "نمایندگی تجاری و تشخیص اصیل، نماینده و متصدی واقعی در دعوا"
+      ]
     }
   ],
   "amendment_alerts": [
@@ -545,6 +585,25 @@
       ],
       "alert": "توقف از پرداخت، ورشکستگی قضایی، ورشکستگی به تقصیر و ورشکستگی به تقلب مفاهیم متفاوت‌اند. ماده 543 دارای مجازات تاریخی است؛ مجازات جاری را نباید از متن اولیه استنتاج کرد. مسئولیت مدیر شرکت نیز مستلزم احراز سمت، رفتار منتسب و نص حاکم است.",
       "verification": "secondary_text_checked_current_penalty_and_official_consolidation_pending"
+    },
+    {
+      "law": "قانون تجارت 1311، باب‌های دلالی، حق‌العمل‌کاری و حمل‌ونقل",
+      "articles": [
+        "335-356",
+        "357-376",
+        "377-394"
+      ],
+      "alert": "در دلالی، حق‌العمل‌کاری و حمل‌ونقل ابتدا نقش واقعی شخص و متن قرارداد را تعیین کنید. دلال صرفاً واسطه است؛ حق‌العمل‌کار به نام خود و حساب آمر معامله می‌کند؛ متصدی حمل، تعهد حمل در برابر اجرت را می‌پذیرد. ماده 393 برای دعوای خسارت علیه متصدی حمل مرور زمان یک‌ساله مقرر کرده و مهلت هشت‌روزه ماده 391 برای اعلام آواری غیرظاهر نیز باید بررسی شود. قوانین خاص حمل‌ونقل و مقررات بین‌المللی ممکن است بر رابطه حاکم باشند.",
+      "verification": "secondary_full_text_checked_special_transport_regimes_and_official_consolidation_pending"
+    },
+    {
+      "law": "قانون مدنی 1307، قواعد عمومی تعهدات و وکالت",
+      "articles": [
+        "219-230",
+        "656-683"
+      ],
+      "alert": "برای مطالبه خسارت، موعد اجرای تعهد یا مطالبه آن طبق ماده 226، انتساب عدم اجرا و دفاع علت خارجی طبق مواد 227 و 229 و شرط وجه التزام ماده 230 بررسی شود. در وکالت، حدود اختیار و رعایت مصلحت موکل (مواد 663، 666 و 667)، حساب‌دهی (668)، توکیل (672-673) و اسباب پایان وکالت (678 به بعد) باید از هم تفکیک شوند.",
+      "verification": "secondary_text_checked_official_consolidated_version_pending"
     }
   ],
   "key_articles": [
@@ -832,6 +891,41 @@
       "articles": "مواد 40 و 41 لایحه اصلاح قسمتی قانون تجارت و رأی وحدت رویه 856",
       "topic": "ثبت انتقال سهام و اعتبار شرط موافقت هیأت مدیره در اساسنامه شرکت سهامی خاص؛ ماده 41 ناظر به سهامی عام است",
       "verification": "unity_precedent_secondary_full_text_checked_official_gazette_image_pending"
+    },
+    {
+      "articles": "335-356 قانون تجارت",
+      "topic": "دلالی: تعریف، صداقت و افشای اطلاعات، حدود اختیار، نگهداری اسناد، تعارض منافع، مسئولیت تقصیر و شرایط استحقاق حق دلالی",
+      "verification": "secondary_full_text_checked"
+    },
+    {
+      "articles": "357-376 قانون تجارت",
+      "topic": "حق‌العمل‌کاری: معامله به نام خود و حساب آمر، اطلاع‌رسانی، اجرای دستور، فروش نسیه، مسئولیت تعهد طرف معامله، هزینه‌ها، حق‌العمل و خودمعامله‌گری",
+      "verification": "secondary_full_text_checked"
+    },
+    {
+      "articles": "377-394 قانون تجارت",
+      "topic": "حمل‌ونقل: تعهد متصدی، اطلاعات لازم ارسال‌کننده، مسئولیت تلف و نقص، تحویل و قبول کالا، اعلام آواری و مرور زمان",
+      "verification": "secondary_full_text_checked"
+    },
+    {
+      "articles": "386-387 قانون تجارت و رأی وحدت رویه 29 مورخ 1363/08/28",
+      "topic": "مسئولیت متصدی حمل در تلف، گم‌شدن، تأخیر یا نقص مال‌التجاره و حدود مسئولیت نماینده تجاری",
+      "verification": "unity_precedent_full_text_secondary_reproduction_checked_official_gazette_image_pending"
+    },
+    {
+      "articles": "391 و 393 قانون تجارت",
+      "topic": "اثر قبول بدون قید کالا، استثنای تدلیس یا تقصیر عمده، مهلت اعلام آواری غیرظاهر و مرور زمان یک‌ساله دعوای خسارت حمل",
+      "verification": "secondary_full_text_checked_special_law_interaction_pending"
+    },
+    {
+      "articles": "219-230 قانون مدنی",
+      "topic": "لزوم قرارداد، آثار عرفی و قانونی، مطالبه خسارت، علت خارجی، تأخیر در پرداخت وجه نقد و وجه التزام",
+      "verification": "secondary_full_text_checked"
+    },
+    {
+      "articles": "656-683 قانون مدنی",
+      "topic": "ماهیت وکالت، حدود اختیار، رعایت مصلحت، حساب‌دهی، توکیل، مسئولیت وکیل، عزل و انقضای وکالت",
+      "verification": "secondary_full_text_checked"
     }
   ],
   "precedents": [
@@ -975,6 +1069,15 @@
       "holding": "اگر اساسنامه شرکت سهامی خاص انتقال سهام را به موافقت هیأت مدیره مشروط کرده باشد، انتقال بدون رعایت شرط، غیرنافذ است و در صورت عدم تنفیذ هیأت مدیره باطل خواهد بود؛ ماده 41 لایحه اصلاح قسمتی قانون تجارت صرفاً ناظر به شرکت سهامی عام است.",
       "binding": true,
       "verification": "full_secondary_text_checked_official_gazette_copy_pending"
+    },
+    {
+      "number": "29",
+      "date": "1363/08/28",
+      "court": "هیأت عمومی دیوان عالی کشور",
+      "subject": "مسئولیت متصدی حمل‌ونقل در تلف یا گم‌شدن مال‌التجاره و قابلیت طرح دعوا علیه نماینده تجاری",
+      "holding": "با توجه به مواد 386 و 387 قانون تجارت، متصدی حمل‌ونقل در حدود مقرر مسئول تلف، گم‌شدن، تأخیر یا نقص مال‌التجاره است. دعوا علیه نماینده تجاری متصدی حمل که مسئولیت و تعهد مستقل او با اسناد و مدارک ثابت نشده، به کیفیت مزبور قابل استماع نیست؛ اما اگر دادگاه اختیارات و تعهدات مستقلی را احراز کند که نماینده را مسئول سازد، دعوا علیه او نیز قابل پذیرش است.",
+      "binding": true,
+      "source_status": "full_text_checked_in_printed_copy_reproduced_by_legal_database; official_gazette_image_pending; date_1363-08-28_confirmed"
     }
   ],
   "advisory_opinions": [
@@ -1369,6 +1472,14 @@
       "holding": "گزارش خبری منتشرشده از نظریه اداره کل حقوقی قوه قضاییه می‌گوید برائت باید آگاهانه و با اطلاع بیمار از جوانب، عواقب و خطرات احتمالی اقدام درمانی اخذ شود و صرف برائت کلی تعیین‌کننده مسئولیت نیست؛ معیار عدم ضمان همچنان نبود قصور یا تقصیر در علم و عمل مطابق ماده 495 است. چون شماره نظریه و متن کامل صادره در منبع قابل دسترس احراز نشد، این مورد فقط سرنخ پژوهشی است و نباید به‌عنوان نظریه شماره‌دار استناد شود.",
       "binding": false,
       "source_status": "news_report_only; opinion_number_and_issuer_original_unverified"
+    },
+    {
+      "number": "7/98/209",
+      "date": "1398/09/05",
+      "topic": "ضم وکیل دوم به وکالت‌نامه و لزوم قبول وکیل نخست برای محدود شدن اختیارات او",
+      "holding": "وکالت عقد است و تحقق آن منوط به قبول وکیل است؛ افزودن وکیل دوم به نحوی که اختیارات وکیل اول را محدود کند، بدون قبول لفظی یا فعلی وکیل اول قابل ترتیب اثر نیست. این نظر ناظر به فرض استعلام است و نظریه مشورتی الزام‌آور محسوب نمی‌شود.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
     }
   ],
   "analysis_checklist": [
@@ -1434,7 +1545,21 @@
     "در ادعای ورشکستگی، تاریخ توقف، حکم ورشکستگی، تکالیف اظهار و رفتار منطبق با مواد 541 یا 542 یا 549 دقیقاً احراز شده است؟",
     "آیا مجازات‌های قدیمی مواد 543 و 549 با قوانین کیفری لاحق و مقررات مساعدتر تطبیق داده شده‌اند؟",
     "در انتقال سهام شرکت سهامی خاص، متن اساسنامه، حق تقدم، تشریفات ثبت و رأی وحدت رویه 856 بررسی شده است؟",
-    "آیا تخلفات ثبت و انتشار اطلاعات به‌درستی از جعل، کلاهبرداری و سایر جرایم عمومی که قبلاً پوشش داده شده‌اند تفکیک شده‌اند؟"
+    "آیا تخلفات ثبت و انتشار اطلاعات به‌درستی از جعل، کلاهبرداری و سایر جرایم عمومی که قبلاً پوشش داده شده‌اند تفکیک شده‌اند؟",
+    "آیا نقش واقعی شخص دلال، وکیل، حق‌العمل‌کار، نماینده تجاری یا متصدی حمل است و قرارداد با رفتار عملی او تطبیق داده شده است؟",
+    "آیا دلال تمام اطلاعات مؤثر را صادقانه افشا کرده و تعارض منافع یا مشارکت خود در معامله را اعلام کرده است؟",
+    "آیا معامله به وساطت دلال واقع شده و شرایط استحقاق اجرت و مخارج مواد 348 تا 354 وجود دارد؟",
+    "آیا حق‌العمل‌کار به نام خود و به حساب آمر اقدام کرده و دستورها و حدود اعتبار/فروش نسیه را رعایت کرده است؟",
+    "آیا حق‌العمل‌کار خود طرف معامله شده و قیمت بازار، افشای معامله و دستور آمر طبق مواد 373 تا 376 رعایت شده است؟",
+    "در حمل‌ونقل، چه کسی در بارنامه یا قرارداد متصدی حمل معرفی شده و چه شخصی صرفاً نماینده یا کارگزار است؟",
+    "آیا تلف، گم‌شدن، تأخیر یا نقص کالا و سبب آن اثبات شده و دفاع‌های ماده 386 بررسی شده‌اند؟",
+    "آیا کالا بدون قید پذیرفته شده و آیا تدلیس، تقصیر عمده یا آواری غیرظاهر وجود دارد؟",
+    "آیا مهلت هشت‌روزه اطلاع آواری غیرظاهر ماده 391 رعایت شده و تاریخ شروع مرور زمان یک‌ساله ماده 393 مشخص است؟",
+    "آیا قوانین خاص حمل‌ونقل زمینی، دریایی، هوایی، ریلی یا کنوانسیون قابل اعمال، نسبت به قواعد عمومی قانون تجارت بررسی شده‌اند؟",
+    "در مطالبه خسارت قراردادی، موعد تعهد یا مطالبه آن، رابطه سببیت، علت خارجی و شرط وجه التزام مواد 226 تا 230 احراز شده‌اند؟",
+    "آیا وکیل در حدود اختیار عمل کرده، مصلحت موکل را رعایت کرده، حساب داده و اختیار توکیل داشته است؟",
+    "آیا عزل یا استعفای وکیل به او ابلاغ شده و زمان اثر آن طبق ماده 680 و سایر مقررات تعیین شده است؟",
+    "آیا نظریه مشورتی 7/98/209 صرفاً به عنوان نظر غیرالزام‌آور و در حدود فرض خود استفاده شده است؟"
   ],
   "sources": [
     {
@@ -2054,6 +2179,42 @@
       "url": "https://www.ekhtebar.ir/رای-وحدت-رویه-شماره-۸۵۶-۱۴۰۳-۱۰-۴-هیئت-عمومی-دیوان-ع/",
       "type": "secondary_full_text",
       "note": "رأی وحدت رویه 856 مورخ 1403/10/04 درباره اعتبار شرط اساسنامه شرکت سهامی خاص در محدودیت انتقال سهام؛ نسخه روزنامه رسمی باید بایگانی شود."
+    },
+    {
+      "id": "commercial-code-brokerage-335-356",
+      "url": "https://fa.wikisource.org/wiki/قانون_تجارت_ایران/دلالی",
+      "type": "secondary_full_text",
+      "note": "مواد 335 تا 356 قانون تجارت درباره دلالی؛ متن ثانویه برای پژوهش، تطبیق رسمی باز است."
+    },
+    {
+      "id": "commercial-code-commission-agent-357-376",
+      "url": "https://fa.wikisource.org/wiki/قانون_تجارت_ایران/حق‌العمل‌کاری",
+      "type": "secondary_full_text",
+      "note": "مواد 357 تا 376 درباره حق‌العمل‌کاری؛ معامله به نام خود و حساب آمر."
+    },
+    {
+      "id": "commercial-code-carriage-377-394",
+      "url": "https://fa.wikisource.org/wiki/قانون_تجارت_ایران/قرارداد_حمل_و_نقل",
+      "type": "secondary_full_text",
+      "note": "مواد 377 تا 394 درباره قرارداد حمل‌ونقل، مسئولیت و مهلت‌ها."
+    },
+    {
+      "id": "civil-code-contractual-damages-219-230",
+      "url": "https://vakilan.net/LegalInformation/Law/2194",
+      "type": "secondary_legal_database",
+      "note": "قواعد خسارت عدم اجرای تعهد، مواد 226 تا 230."
+    },
+    {
+      "id": "civil-code-agency-opinion-7-98-209",
+      "url": "https://vakilan.net/Vots/Show/98939",
+      "type": "secondary_full_text",
+      "note": "نظریه مشورتی 7/98/209 مورخ 1398/09/05 درباره ضم وکیل دوم و لزوم قبول وکیل نخست."
+    },
+    {
+      "id": "unity-precedent-29-carrier-agent",
+      "url": "https://cmlcmidatabase.org/sites/default/files/pdf/No%2029.pdf",
+      "type": "reproduced_printed_decision",
+      "note": "نسخه چاپی رأی وحدت رویه 29 مورخ 1363/08/28؛ متن کامل بازخوانی شده، تصویر روزنامه رسمی باید بایگانی شود."
     }
   ],
   "verification": {
@@ -2071,7 +2232,10 @@
     "phase_40_aml_1404_amendment_official_text": false,
     "phase_41_official_gazette_article_by_article": false,
     "phase_41_unity_precedent_856_official_copy": false,
-    "phase_41_current_bankruptcy_penalties": false
+    "phase_41_current_bankruptcy_penalties": false,
+    "phase_42_official_gazette_article_by_article": false,
+    "phase_42_unity_precedent_29_official_copy": false,
+    "phase_42_advisory_opinion_7_98_209_issuer_original": false
   },
   "precedents_status": {
     "search_completed_for_topics": [
@@ -2161,10 +2325,17 @@
       "مسئولیت مدنی مدیران و مدیرعامل مواد 142 و 143",
       "صورت‌های مالی و سود موهوم مواد 232 تا 240",
       "ورشکستگی به تقصیر و تقلب مواد 541 تا 554",
-      "اعتبار شرط اساسنامه شرکت سهامی خاص درباره انتقال سهام، رأی وحدت رویه 856"
+      "اعتبار شرط اساسنامه شرکت سهامی خاص درباره انتقال سهام، رأی وحدت رویه 856",
+      "دلالی مواد 335 تا 356 قانون تجارت و اجرت/مسئولیت دلال",
+      "حق‌العمل‌کاری مواد 357 تا 376 و معامله به نام خود و حساب آمر",
+      "حمل‌ونقل مواد 377 تا 394، مسئولیت تلف و نقص و مرور زمان",
+      "نمایندگی تجاری متصدی حمل و رأی وحدت رویه 29",
+      "خسارات عدم اجرای تعهد مواد 219 تا 230 قانون مدنی",
+      "وکالت و حدود اختیار، توکیل و انقضای وکالت مواد 656 تا 683",
+      "ضم وکیل دوم و نظریه مشورتی 7/98/209"
     ],
-    "verified_unity_precedents_added": 12,
-    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back. Phase 33: Unity Precedents 736 and 785 added; 676 retained as a historical, non-general current-jurisdiction reference. Advisory Opinion 7/1401/395 added. Official Gazette copies remain pending. Phase 34: Added two advisory opinions (7/1401/1308 and 7/99/1494). Selected branch-level decisions are separately identified as non-binding. No new Unity Precedent was added because none was verified as directly relevant. Phase 35: Added Advisory Opinions 7/1403/694 and 7/1401/70 as non-binding secondary-source records. No Unity Precedent added; official issuer copies remain pending. Phase 36: Added Unity Precedents 738, 772, 783 and 846. The 846 holding separates sentencing-stage mitigation from post-judgment correctional/leniency institutions. Added four non-binding advisory opinions; issuer originals and Gazette copies remain pending. Phase 37: No Unity Precedent added; no directly relevant and verifiable holding was established. Four non-binding advisory opinions on corporate liability and procedure were added with issuer-original verification pending. Phase 38: no Unity Precedent added; no directly relevant binding holding with sufficiently verified identity and text was established. Three non-binding advisory opinions 7/1403/735, 7/98/947 and 7/1404/264 were added; issuer originals remain pending. Phase 39: Unity Precedent 804 (1399/10/02) added on injuries arising in medical treatment, with a limited holding and official Gazette copy pending. An unnumbered news report dated 1405/09/11 about informed and specific medical discharge was retained only as an unverified research lead, not as a numbered advisory opinion. Phase 40: no new Unity Precedent was added and no numbered advisory opinion was added because no directly relevant binding decision or issuer-original opinion was verified for the focused scope. Central Bank Act 1402, certified accountants, insurance supervision and auditor AML duties were mapped; official consolidation remains pending. Phase 41: Unity Precedent 856 (1403/10/04) added on restrictions on transfer of shares in private joint-stock companies under the articles of association; secondary full text checked, Official Gazette image pending. No numbered advisory opinion added. Company director civil liability and bankruptcy provisions mapped; current penalty reconciliation and official consolidation remain pending."
+    "verified_unity_precedents_added": 13,
+    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back. Phase 33: Unity Precedents 736 and 785 added; 676 retained as a historical, non-general current-jurisdiction reference. Advisory Opinion 7/1401/395 added. Official Gazette copies remain pending. Phase 34: Added two advisory opinions (7/1401/1308 and 7/99/1494). Selected branch-level decisions are separately identified as non-binding. No new Unity Precedent was added because none was verified as directly relevant. Phase 35: Added Advisory Opinions 7/1403/694 and 7/1401/70 as non-binding secondary-source records. No Unity Precedent added; official issuer copies remain pending. Phase 36: Added Unity Precedents 738, 772, 783 and 846. The 846 holding separates sentencing-stage mitigation from post-judgment correctional/leniency institutions. Added four non-binding advisory opinions; issuer originals and Gazette copies remain pending. Phase 37: No Unity Precedent added; no directly relevant and verifiable holding was established. Four non-binding advisory opinions on corporate liability and procedure were added with issuer-original verification pending. Phase 38: no Unity Precedent added; no directly relevant binding holding with sufficiently verified identity and text was established. Three non-binding advisory opinions 7/1403/735, 7/98/947 and 7/1404/264 were added; issuer originals remain pending. Phase 39: Unity Precedent 804 (1399/10/02) added on injuries arising in medical treatment, with a limited holding and official Gazette copy pending. An unnumbered news report dated 1405/09/11 about informed and specific medical discharge was retained only as an unverified research lead, not as a numbered advisory opinion. Phase 40: no new Unity Precedent was added and no numbered advisory opinion was added because no directly relevant binding decision or issuer-original opinion was verified for the focused scope. Central Bank Act 1402, certified accountants, insurance supervision and auditor AML duties were mapped; official consolidation remains pending. Phase 41: Unity Precedent 856 (1403/10/04) added on restrictions on transfer of shares in private joint-stock companies under the articles of association; secondary full text checked, Official Gazette image pending. No numbered advisory opinion added. Company director civil liability and bankruptcy provisions mapped; current penalty reconciliation and official consolidation remain pending. Phase 42: Unity Precedent 29 (1363/08/28) added from a reproduced printed decision; official Gazette copy pending. Advisory Opinion 7/98/209 (1398/09/05) added as non-binding, secondary full text checked. Mapped Commercial Code brokerage, commission agency and carriage chapters and Civil Code contractual damages/agency provisions. Special carriage regimes and official consolidation remain to be verified."
   },
   "topic_distinctions": [
     {
@@ -2450,6 +2621,26 @@
     {
       "topic": "رأی وحدت رویه 856",
       "elements": "رأی وحدت رویه 856 مورخ 1403/10/04 لازم‌الاتباع است و ماده 41 لایحه اصلاح قسمتی قانون تجارت را مختص شرکت سهامی عام دانسته؛ شرط اساسنامه شرکت سهامی خاص درباره لزوم موافقت هیأت مدیره با انتقال سهام را در حدود رأی معتبر می‌شمارد."
+    },
+    {
+      "topic": "دلالی در برابر حق‌العمل‌کاری",
+      "elements": "دلال واسطه انجام معامله یا یافتن طرف معامله است؛ حق‌العمل‌کار معامله را به نام خود ولی به حساب آمر انجام می‌دهد. آثار مسئولیت و طرف قرارداد در این دو نهاد یکسان نیست."
+    },
+    {
+      "topic": "نماینده تجاری در برابر متصدی حمل",
+      "elements": "صرف نمایندگی از متصدی حمل، نماینده را خودبه‌خود بدهکار خسارت بار نمی‌کند؛ رأی وحدت رویه 29 دعوا علیه نماینده را در نبود تعهد و مسئولیت مستقل غیرقابل استماع می‌داند، اما اثبات اختیار و تعهد مستقل می‌تواند نتیجه را تغییر دهد."
+    },
+    {
+      "topic": "مسئولیت قراردادی در برابر جرم",
+      "elements": "عدم اجرای قرارداد، تأخیر یا ورود خسارت اصولاً در مسیر مسئولیت مدنی و قراردادی بررسی می‌شود؛ برای کلاهبرداری، خیانت در امانت، جعل یا سایر جرایم باید عناصر مستقل همان عنوان احراز شود. این عناوین در مراحل پیشین پوشش داده شده‌اند."
+    },
+    {
+      "topic": "مهلت‌های دعوای حمل",
+      "elements": "ماده 391 درباره اعلام آواری غیرظاهر و اثر قبول بی‌قید کالا حکم خاص دارد؛ ماده 393 مرور زمان یک‌ساله دعوای خسارت علیه متصدی حمل را مقرر می‌کند. مبدأ در تلف/گم‌شدن یا تأخیر با مبدأ در آواری متفاوت است."
+    },
+    {
+      "topic": "نظریه مشورتی 7/98/209",
+      "elements": "نظر اداره کل حقوقی درباره لزوم قبول وکیل اول برای محدود کردن اختیارات او با ضم وکیل دوم، نظریه مشورتی و غیرالزام‌آور است؛ نباید به‌عنوان رأی وحدت رویه معرفی شود."
     }
   ],
   "phase_notes": [
@@ -2630,6 +2821,19 @@
         "Cross-referenced, without duplicating, general fraud, forgery, breach of trust, public corruption, securities/banking crimes and legal-person liability already covered in prior phases.",
         "No numbered advisory opinion was added because no directly relevant issuer-original opinion was established for this phase.",
         "Official Gazette confirmation, current consolidated company-law text, registration-law amendments and current bankruptcy penalty reconciliation remain pending."
+      ]
+    },
+    {
+      "phase": 42,
+      "date": "2026-12-04",
+      "title": "قراردادهای تجاری، نمایندگی، دلالی، حق‌العمل‌کاری و حمل‌ونقل",
+      "notes": [
+        "Mapped Commercial Code Articles 335-356 on brokerage, 357-376 on commission agency, and 377-394 on carriage.",
+        "Mapped Civil Code Articles 219-230 on contractual performance/damages and 656-683 on agency.",
+        "Added binding Unity Precedent 29 (1363/08/28) on carrier liability and the limits of claims against a commercial agent; reproduced printed decision checked, Official Gazette copy pending.",
+        "Added non-binding Advisory Opinion 7/98/209 (1398/09/05) on adding a second agent and the need for acceptance where the first agent's authority is restricted; issuer original pending.",
+        "Highlighted Commercial Code Article 391's notice rule for non-apparent damage and Article 393's one-year limitation period, subject to special carriage regimes.",
+        "No new criminal precedent was added; general fraud, breach of trust and forgery remain cross-references to prior phases."
       ]
     }
   ]
