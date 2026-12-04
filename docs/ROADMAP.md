@@ -643,3 +643,13 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Map Penal Code Articles 20–22 and 143 and Criminal Procedure Code Articles 688–696 for legal entities.
 - [x] Distinguish child organ trafficking from the narrow post-mortem/brain-death organ donation framework.
 - [ ] Obtain official Gazette and issuer-original copies; verify any later amendments and implementing regulations.
+
+
+### Phase 38 — Public health, environment, waste and food safety — 2026-12-04
+- [x] Map Taazirat Article 688 and distinguish technical agency assessment from judicial determination.
+- [x] Map Waste Management Act 1383, including medical/special waste, producer responsibility, Articles 13–20 and 1403 adjustment of Article 16 fines.
+- [x] Map Clean Air Act 1396, including Articles 12–17, 20, 29–32 and 1403 amendment to Article 29.
+- [x] Add Food and Beverage Act Article 13 cross-reference and evidence-preservation checklist.
+- [x] Add three non-binding advisory opinions: 7/1403/735, 7/98/947 and 7/1404/264.
+- [ ] Obtain Official Gazette images and national legislation database confirmation for laws, amendments and adjusted fine schedules.
+- [ ] Obtain issuer-original copies of the three advisory opinions; continue searching for directly relevant Unity Precedents.
