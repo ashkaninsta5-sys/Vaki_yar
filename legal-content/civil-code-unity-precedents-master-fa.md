@@ -130,3 +130,5 @@
 - الحاقیه ۱۴ ـ تکمیل آرای اجاره، به‌ویژه رأی ۹ مورخ ۱۳۵۵/۰۳/۱۰ و رأی ۷۱ مورخ ۱۳۵۳/۰۹/۰۴: https://github.com/ashkaninsta5-sys/Vaki_yar/blob/main/legal-content/civil-code-unity-precedents-update-14-fa.md
 - پرونده ماده‌محور اجاره، الحاقیه ۱۵ ـ مواد ۴۶۶ تا ۴۹۳: https://github.com/ashkaninsta5-sys/Vaki_yar/blob/main/legal-content/civil-code-lease-articles-update-15-fa.md
 - هشدار: الحاقیه‌های فوق پژوهشی‌اند؛ نسخه مستقیم روزنامه رسمی رأی‌ها و مقابله رسمی تمام مواد و قوانین خاص هنوز باید تکمیل شود.
+
+- پرونده ماده‌محور اجاره، الحاقیه ۱۶ ـ مواد ۴۹۴ تا ۵۱۷ (پایان اجاره، اجرت‌المثل، انتقال عین، اجاره حیوان و اجاره اشخاص/حمل‌ونقل): https://github.com/ashkaninsta5-sys/Vaki_yar/blob/main/legal-content/civil-code-lease-articles-update-16-fa.md
