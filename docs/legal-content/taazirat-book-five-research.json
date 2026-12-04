@@ -1,6 +1,6 @@
 {
   "title": "پرونده پژوهشی کتاب پنجم قانون مجازات اسلامی: تعزیرات و مجازات‌های بازدارنده",
-  "phase": 36,
+  "phase": 37,
   "law": {
     "name": "کتاب پنجم قانون مجازات اسلامی (تعزیرات و مجازات‌های بازدارنده)",
     "adoption_date": "1375/03/02",
@@ -65,6 +65,26 @@
         "ماده 45 الحاقی 1396 درباره شرایط مجازات اعدام/حبس ابد و محدودیت نهادهای ارفاقی"
       ],
       "verification": "secondary_text_cross_checked; official_gazette_article_by_article_pending"
+    },
+    {
+      "name": "قانون مبارزه با قاچاق انسان",
+      "date": "1383/04/28",
+      "articles": "1-8",
+      "effects": [
+        "تعریف قاچاق انسان و رفتارهای در حکم قاچاق",
+        "مجازات، دخالت کارکنان عمومی، شرکت‌های صوری و ضبط وسایل",
+        "نسخ تبصره‌های 1 تا 3 ماده 3 به موجب قوانین بعدی در حدود ثبت‌شده"
+      ],
+      "verification": "full_text_seen_secondary; official_gazette_and_consolidation_pending"
+    },
+    {
+      "name": "قانون پیوند اعضای بیماران فوت شده یا بیمارانی که مرگ مغزی آنان مسلم است",
+      "date": "1379/01/17",
+      "effects": [
+        "اجازه مشروط استفاده از اعضای سالم متوفی یا فرد دارای مرگ مغزی احرازشده برای پیوند",
+        "لزوم مجوز کتبی وزارت بهداشت و وصیت بیمار یا موافقت ولی میت"
+      ],
+      "verification": "secondary_text_checked; official_gazette_copy_pending"
     }
   ],
   "sections": [
@@ -212,6 +232,25 @@
         "اعتیاد و درمان",
         "تعدد و تکرار",
         "ضبط اموال و ماده 45"
+      ]
+    },
+    {
+      "id": "human_trafficking_child_exploitation_corporate_liability",
+      "title": "قاچاق انسان، قاچاق اطفال، بهره‌کشی و مسئولیت اشخاص حقوقی",
+      "articles": [
+        "Human Trafficking Act 1-8",
+        "Child Protection Act 8-24",
+        "Penal Code 20-22, 143",
+        "Criminal Procedure Code 688-696"
+      ],
+      "topics": [
+        "قاچاق انسان و عناصر فرامرزی",
+        "بهره‌کشی جنسی و اقتصادی",
+        "معامله و قاچاق طفل",
+        "قاچاق اعضای طفل",
+        "گزارش‌دهی و محرمانگی",
+        "مسئولیت کیفری اشخاص حقوقی",
+        "ضبط اموال و حمایت از بزه‌دیده"
       ]
     }
   ],
@@ -382,6 +421,41 @@
       "articles": "45",
       "topic": "شرایط اعدام/حبس ابد و محدودیت نهادهای ارفاقی پس از حکم",
       "verification": "secondary_text_checked; Unity Precedents 783 and 846"
+    },
+    {
+      "articles": "Human Trafficking Act 1-2",
+      "topic": "تعریف قاچاق انسان، مقاصد خاص و رفتارهای در حکم قاچاق",
+      "verification": "full_text_seen_secondary; official_gazette_copy_pending"
+    },
+    {
+      "articles": "Human Trafficking Act 3-8",
+      "topic": "مجازات، کارکنان عمومی، شرکت‌های صوری، تعدد عناوین، صلاحیت و ضبط",
+      "verification": "full_text_seen_secondary; provisos 1-3 of Article 3 repealed as noted"
+    },
+    {
+      "articles": "Child Protection Act 10-13",
+      "topic": "آزار و بهره‌کشی جنسی، معامله و قاچاق طفل، قاچاق اعضا",
+      "verification": "full_text_seen_secondary"
+    },
+    {
+      "articles": "Child Protection Act 15, 17-24",
+      "topic": "بهره‌کشی اقتصادی، گزارش‌دهی، محرمانگی، مسئولیت حقوقی، تشدید و ضبط",
+      "verification": "full_text_seen_secondary"
+    },
+    {
+      "articles": "Penal Code 20-22, 143",
+      "topic": "مسئولیت کیفری شخص حقوقی و مجازات‌های آن",
+      "verification": "secondary_text_checked; interpretive opinions added"
+    },
+    {
+      "articles": "Criminal Procedure Code 688-696",
+      "topic": "تشریفات تعقیب و رسیدگی به اتهام شخص حقوقی",
+      "verification": "secondary_text_checked"
+    },
+    {
+      "articles": "Organ Transplant Act 1379",
+      "topic": "پیوند اعضای متوفی و مرگ مغزی با مجوز و رضایت قانونی",
+      "verification": "secondary_text_checked"
     }
   ],
   "precedents": [
@@ -837,6 +911,38 @@
       "holding": "نهادهای ارفاقی اختیاری پس از صدور حکم مشمول محدودیت‌اند؛ تعلیق بخشی از حبس پس از تحمل حداقل مقرر امکان‌پذیر است؛ آزادی تحت نظارت الکترونیکی از قلمرو ممنوعیت خارج است؛ توبه با شرایط مواد 114 و 115 قابل بررسی است؛ ماده 442 نیز طبق رأی 772 خارج از ممنوعیت است.",
       "binding": false,
       "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/98/28",
+      "date": "1398/09/06",
+      "topic": "مسئولیت کیفری شخص حقوقی و پرداخت دیه",
+      "holding": "مسئولیت کیفری شخص حقوقی طبق ماده 143 عاریتی و وابسته به ارتکاب جرم توسط نماینده قانونی به نام یا در راستای منافع شخص حقوقی است؛ در پرداخت دیه و خسارت باید مسئولیت جبران از اتهام کیفری تفکیک شود.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/98/973",
+      "date": "1398/06/13",
+      "topic": "شمول مسئولیت کیفری اشخاص حقوقی نسبت به جرایم غیرعمدی",
+      "holding": "مسئولیت کیفری شخص حقوقی با لحاظ تبصره ماده 14 و ماده 20 قانون مجازات اسلامی، به جرایم تعزیری اعم از عمدی و غیرعمدی ناظر است.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/99/1982",
+      "date": "1400/01/17",
+      "topic": "تأمین و تشریفات اتهام شخص حقوقی",
+      "holding": "در اتهام متوجه شخص حقوقی، تشریفات مواد 688 تا 696 آیین دادرسی کیفری و معرفی نماینده قانونی یا وکیل رعایت می‌شود؛ مسئولیت شخص حقوقی مانع مسئولیت شخص حقیقی مرتکب نیست.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/1402/716",
+      "date": "1402/09/14",
+      "topic": "شرایط احراز مسئولیت شخص حقوقی و جایگاه نماینده",
+      "holding": "ماده 143 و مواد 20 قانون مجازات اسلامی و تشریفات مواد 688 تا 696 آیین دادرسی کیفری اعمال می‌شود؛ نماینده برای دفاع از شخص حقوقی حاضر می‌شود و بدون اتهام مستقل نمی‌توان او را متهم دانست؛ نظریه درباره دیه و مسئولیت ساختاری نیز تفکیک می‌کند.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
     }
   ],
   "analysis_checklist": [
@@ -854,7 +960,11 @@
     "مواد 642، 645 و 646 تعزیرات را که به موجب قانون حمایت خانواده 1391 نسخ صریح شده‌اند، اعمال نکنید.",
     "در پرونده مواد مخدر، ماده 45 الحاقی را از حیث شرایط ماهوی و تفکیک مرحله صدور حکم/اجرای حکم با رأی 846 تحلیل کنید.",
     "در تعدد جرایم مواد مخدر، رأی وحدت رویه 738 و ماده 134 قانون مجازات اسلامی را اعمال کنید.",
-    "در ضبط اموال، عواید جرم، ابزار ارتکاب، پیش‌سازها و حقوق مالک ثالث را تفکیک کنید؛ نظریه 7/96/3094 را بررسی کنید."
+    "در ضبط اموال، عواید جرم، ابزار ارتکاب، پیش‌سازها و حقوق مالک ثالث را تفکیک کنید؛ نظریه 7/96/3094 را بررسی کنید.",
+    "در پرونده قاچاق انسان، عناصر ماده 1 و فروض ماده 2 قانون 1383 را از تسهیل عبور غیرمجاز مهاجران تفکیک کنید.",
+    "در پرونده طفل یا نوجوان، مواد 10 تا 13 و 22 قانون حمایت از اطفال و نوجوانان و محرمانگی مواد 17 تا 19 را بررسی کنید.",
+    "در انتساب جرم به شخص حقوقی، ماده 143، مواد 20 تا 22 و تشریفات 688 تا 696 آیین دادرسی کیفری را رعایت کنید.",
+    "تبصره‌های منسوخ ماده 3 قانون قاچاق انسان را اعمال نکنید و شروع به جرم/معاونت را با قوانین جاری بسنجید."
   ],
   "sources": [
     {
@@ -1276,6 +1386,48 @@
       "url": "https://asbahi-lawyer.ir/nazariyeh/نظریه-مشورتی-شماره-۷-۹۶-۲۸۵۹-مورخ-۱۳۹۶/",
       "type": "secondary_legal_database",
       "note": "نظریه 7/96/2859 درباره تناسب مجازات مواد مخدر"
+    },
+    {
+      "id": "human-trafficking-law-1383",
+      "url": "https://lawlex.ir/laws/qachaq-ensan",
+      "type": "secondary_legal_database",
+      "note": "متن مواد 1 تا 8 قانون مبارزه با قاچاق انسان 1383 و وضعیت تبصره‌های ماده 3"
+    },
+    {
+      "id": "child-protection-law-1399",
+      "url": "https://law-ir.ir/law/cat/1658/",
+      "type": "secondary_legal_database",
+      "note": "متن قانون حمایت از اطفال و نوجوانان 1399، به‌ویژه مواد 8 تا 24"
+    },
+    {
+      "id": "organ-transplant-law-1379",
+      "url": "https://www.ekhtebar.ir/قانون-پیوند-اعضای-بیماران-فوت-شده-یا-بی/",
+      "type": "secondary_legal_database",
+      "note": "قانون پیوند اعضای متوفی یا بیمار دارای مرگ مغزی 1379"
+    },
+    {
+      "id": "opinion-7-98-28",
+      "url": "https://hoghogh.ai/advisory-opinions/a-bcdc4c09",
+      "type": "secondary_legal_database",
+      "note": "نظریه 7/98/28 درباره مسئولیت شخص حقوقی و دیه"
+    },
+    {
+      "id": "opinion-7-98-973",
+      "url": "https://www.hoshyarvakil.ir/opinion/7-98-973/",
+      "type": "secondary_legal_database",
+      "note": "نظریه 7/98/973 درباره مسئولیت اشخاص حقوقی در جرایم عمدی و غیرعمدی"
+    },
+    {
+      "id": "opinion-7-99-1982",
+      "url": "https://hoghogh.ai/advisory-opinions/a-70a4173d",
+      "type": "secondary_legal_database",
+      "note": "نظریه 7/99/1982 درباره تأمین و تشریفات اتهام شخص حقوقی"
+    },
+    {
+      "id": "opinion-7-1402-716",
+      "url": "https://asbahi-lawyer.ir/nazariyeh/نظریه-مشورتی-شماره-۷-۱۴۰۲-۷۱۶-مورخ-۱۴۰۲/",
+      "type": "secondary_legal_database",
+      "note": "نظریه 7/1402/716 درباره مسئولیت شخص حقوقی و نماینده"
     }
   ],
   "verification": {
@@ -1345,10 +1497,17 @@
       "ماده 45 الحاقی 1396 و نهادهای ارفاقی",
       "مبنای تخفیف ماده 45 و مجازات موجود قابل اجرا",
       "ضبط اموال ناشی از قاچاق و تمایز پیش‌سازها",
-      "رعایت تناسب مجازات در مواد 4، 5 و 8"
+      "رعایت تناسب مجازات در مواد 4، 5 و 8",
+      "قاچاق انسان قانون 1383 مواد 1 تا 8",
+      "تمایز قاچاق انسان و قاچاق مهاجر",
+      "معامله و قاچاق طفل مواد 11 و 12 قانون 1399",
+      "قاچاق اعضای طفل ماده 13 قانون 1399",
+      "مسئولیت کیفری شخص حقوقی مواد 20 تا 22 و 143",
+      "تشریفات رسیدگی به اتهام شخص حقوقی مواد 688 تا 696 آیین دادرسی کیفری",
+      "نسخ تبصره‌های ماده 3 قانون قاچاق انسان"
     ],
     "verified_unity_precedents_added": 10,
-    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back. Phase 33: Unity Precedents 736 and 785 added; 676 retained as a historical, non-general current-jurisdiction reference. Advisory Opinion 7/1401/395 added. Official Gazette copies remain pending. Phase 34: Added two advisory opinions (7/1401/1308 and 7/99/1494). Selected branch-level decisions are separately identified as non-binding. No new Unity Precedent was added because none was verified as directly relevant. Phase 35: Added Advisory Opinions 7/1403/694 and 7/1401/70 as non-binding secondary-source records. No Unity Precedent added; official issuer copies remain pending. Phase 36: Added Unity Precedents 738, 772, 783 and 846. The 846 holding separates sentencing-stage mitigation from post-judgment correctional/leniency institutions. Added four non-binding advisory opinions; issuer originals and Gazette copies remain pending."
+    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back. Phase 33: Unity Precedents 736 and 785 added; 676 retained as a historical, non-general current-jurisdiction reference. Advisory Opinion 7/1401/395 added. Official Gazette copies remain pending. Phase 34: Added two advisory opinions (7/1401/1308 and 7/99/1494). Selected branch-level decisions are separately identified as non-binding. No new Unity Precedent was added because none was verified as directly relevant. Phase 35: Added Advisory Opinions 7/1403/694 and 7/1401/70 as non-binding secondary-source records. No Unity Precedent added; official issuer copies remain pending. Phase 36: Added Unity Precedents 738, 772, 783 and 846. The 846 holding separates sentencing-stage mitigation from post-judgment correctional/leniency institutions. Added four non-binding advisory opinions; issuer originals and Gazette copies remain pending. Phase 37: No Unity Precedent added; no directly relevant and verifiable holding was established. Four non-binding advisory opinions on corporate liability and procedure were added with issuer-original verification pending."
   },
   "topic_distinctions": [
     {
@@ -1530,6 +1689,26 @@
     {
       "topic": "مواد روان‌گردان و فهرست قانونی",
       "elements": "انطباق ماده با مواد 4، 5 یا 8 مستلزم احراز ماهیت آزمایشگاهی و قرار داشتن در فهرست قانونی در تاریخ رفتار است."
+    },
+    {
+      "topic": "قاچاق انسان و قاچاق مهاجر",
+      "elements": "قاچاق انسان مواد 1 و 2 قانون 1383 به شیوه ارتکاب و مقاصد خاص قانونی وابسته است؛ تسهیل عبور غیرمجاز مرزی به تنهایی برای تحقق این عنوان کافی نیست."
+    },
+    {
+      "topic": "قاچاق انسان و معامله طفل",
+      "elements": "معامله طفل موضوع ماده 11 و قاچاق طفل موضوع ماده 12 قانون 1399 مستقل از تعریف و عناصر قاچاق انسان قانون 1383 بررسی می‌شوند."
+    },
+    {
+      "topic": "قاچاق اعضای طفل و پیوند اعضای متوفی",
+      "elements": "ماده 13 قانون 1399 انتقال/خرید/فروش/قاچاق اعضای طفل را جرم‌انگاری می‌کند؛ قانون 1379 فقط چارچوب مشروط پیوند اعضای متوفی یا فرد دارای مرگ مغزی احرازشده را مقرر می‌کند."
+    },
+    {
+      "topic": "مسئولیت شخص حقوقی و مدیر/نماینده",
+      "elements": "ماده 143 مستلزم ارتکاب جرم به نام یا در راستای منافع شخص حقوقی توسط نماینده قانونی است؛ مسئولیت شخص حقوقی مانع مسئولیت شخص حقیقی نیست، اما نماینده صرفاً برای دفاع از شخص حقوقی خودبه‌خود متهم نیست."
+    },
+    {
+      "topic": "تبصره‌های منسوخ ماده 3 قانون قاچاق انسان",
+      "elements": "تبصره 1 با بند 2 ماده 51 قانون حمایت از اطفال و نوجوانان و تبصره‌های 2 و 3 با ماده 115 قانون کاهش مجازات حبس تعزیری نسخ شده‌اند."
     }
   ],
   "phase_notes": [
@@ -1647,6 +1826,18 @@
         "Added Unity Precedents 738, 772, 783 and 846 on multiplicity, Article 442, reduction basis and sentencing-stage mitigation.",
         "Added Advisory Opinions 7/96/3094, 7/96/2859, 7/99/1841 and 7/1402/231.",
         "Distinguished confiscation of proceeds from precursors and instrumentalities; mapped proportionality and recidivism."
+      ]
+    },
+    {
+      "phase": 37,
+      "date": "2026-12-04",
+      "title": "Human trafficking, child exploitation and corporate criminal liability",
+      "notes": [
+        "Mapped Anti-Human Trafficking Act 1383 Articles 1–8 and identified repealed provisos in Article 3.",
+        "Mapped Child and Adolescent Protection Act 1399 Articles 8–24, including sexual/economic exploitation, child trafficking and organ trafficking.",
+        "Added four non-binding advisory opinions on corporate criminal liability and procedure.",
+        "Distinguished human trafficking from migrant smuggling, child sale and organ donation after death/confirmed brain death.",
+        "No Unity Precedent was added because no directly relevant, verified holding was established."
       ]
     }
   ]
