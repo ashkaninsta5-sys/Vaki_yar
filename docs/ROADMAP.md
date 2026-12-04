@@ -758,3 +758,13 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Update the calculation dossier's article map and verification metadata; secondary full-text collation completed.
 - [ ] Collate the official Gazette image for Articles 931-935.
 - [ ] Review Articles 936-939, including the narrow paternal-cousin exception and representation by descendants.
+
+
+## Inheritance: Civil Code Articles 936-939 detailed review (2026-12-04)
+- [x] Add the narrow Article 936 exception for one full-blood paternal cousin against one sole paternal-half uncle; record the disqualifying presence of a maternal uncle/aunt or multiple paternal uncles.
+- [x] Add Article 937 branch-based representation by descendants of uncles/aunts when no original third-class uncles/aunts survive; require a complete family tree for multi-generation calculations.
+- [x] Explain Article 938 spouse shares and maternal-side shares from the original estate, with any shortfall borne by paternal-side relatives; add a worked example.
+- [x] Add Article 939's method for calculating a khuntha's share where male heirs take twice female heirs; keep it separate from equal maternal-side division.
+- [x] Update both inheritance dossiers, structured topics, calculation examples, and calculator safeguards.
+- [ ] Compare Articles 936-939 against Official Gazette images and the official consolidated legislation database.
+- [ ] Resolve, with authoritative case-law or official interpretive material, the interaction between Article 936's exclusivity wording and a surviving spouse under Article 938; do not extend the exception by assumption.
