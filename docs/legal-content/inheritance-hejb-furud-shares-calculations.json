@@ -31,8 +31,8 @@
     "special_notes": [
       {
         "article": "912",
-        "status": "pending_official_image_collation",
-        "note_fa": "شرح مستقل در این نسخه عمداً درج نشده است."
+        "status": "secondary_text_checked_official_image_pending",
+        "note_fa": "اولاد اولاد تا هر اندازه که پایین روند طبق ماده ۹۱۱ ارث می‌برند؛ نزدیک‌تر به متوفی، دورتر را محروم می‌کند."
       },
       {
         "articles": "931-935",
@@ -229,25 +229,47 @@
     }
   ],
   "official_precedents": [],
-  "advisory_opinions": [],
+  "advisory_opinions": [
+    {
+      "number": "7/1400/1279",
+      "date": "1401/01/17",
+      "issuer": "اداره کل حقوقی قوه قضاییه",
+      "subject_fa": "زوجه پیش از استقرار حق بر عین غیرمنقول از طریق ماده ۹۴۸، حق مطالبه اجرت‌المثل ایام تصرف یا خلع ید ندارد؛ پس از استیفای حق از عین و استقرار مالکیت، امکان بررسی این دعاوی فراهم می‌شود.",
+      "binding_status": "non_binding_advisory_opinion",
+      "source": "https://hoghogh.ai/advisory-opinions/a-8c8111b3"
+    },
+    {
+      "number": "7/1403/880",
+      "date": "1404/02/07",
+      "issuer": "اداره کل حقوقی قوه قضاییه",
+      "subject_fa": "در توقیف و مزایده سهم‌الارث وارث محکوم‌علیه، فقط قدرالسهم مشاعی او توقیف می‌شود و حق زوجه از ترکه غیرمنقول باید با لحاظ مواد ۸۹۴ و ۹۴۸ و ترتیبات استیفای آن رعایت شود.",
+      "binding_status": "non_binding_advisory_opinion",
+      "source": "https://hoghogh.ai/advisory-opinions/a-cc237d3a"
+    }
+  ],
   "verification": {
     "secondary_sources_reviewed": true,
     "official_gazette_image_verified": false,
-    "article_912_full_text_verified": false,
+    "article_912_full_text_verified": true,
     "articles_931_935_full_text_verified": false,
     "article_946_amendment_applied": true,
-    "last_reviewed": "2026-12-04"
+    "last_reviewed": "2026-12-04",
+    "article_912_official_image_verified": false
   },
   "sources": [
     "https://www.vakilatazare.ir/laws/ghanoon-madani?page=9",
     "https://www.vakilatazare.ir/laws/ghanoon-madani?page=10",
     "https://dadyar.org/library/laws/civil-code-iran",
-    "https://haghparvar.ir/laws/civil-code"
+    "https://haghparvar.ir/laws/civil-code",
+    "https://hoghogh.ai/advisory-opinions/a-8c8111b3",
+    "https://hoghogh.ai/advisory-opinions/a-cc237d3a",
+    "https://adlio.ir/law/قانون-مدنی-مصوب-1307-02-18/"
   ],
   "cautions_fa": [
     "ترکه خالص پس از حقوق و دیون مقدم مبنای محاسبه است.",
     "سهم زوجه از غیرمنقول، سهم از قیمت است نه عین ملک.",
     "مواد ۹۱۲ و ۹۳۱ تا ۹۳۵ تا تطبیق رسمی نهایی، نیازمند بررسی متن تصویری‌اند.",
-    "مثال‌های عددی آموزشی‌اند و جایگزین محاسبه شجره واقعی وراث نیستند."
+    "مثال‌های عددی آموزشی‌اند و جایگزین محاسبه شجره واقعی وراث نیستند.",
+    "نظریات مشورتی ۷/۱۴۰۰/۱۲۷۹ و ۷/۱۴۰۳/۸۸۰ تفسیری و غیرالزام‌آورند؛ رأی وحدت رویه محسوب نمی‌شوند."
   ]
 }
