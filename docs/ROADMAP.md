@@ -531,3 +531,13 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Add distinctions among defamation (Article 697), falsehood publication (Article 698), cyber falsehood publication (Article 746), threat (Article 669) and insult (Article 608).
 - [ ] Obtain issuer-original copies of all three advisory opinions and verify their complete text.
 - [ ] Continue official archive research for directly relevant Unity Precedents on fraud, breach of trust, forgery, threat, defamation and falsehood publication; no unverified precedent was inserted.
+
+
+### Phase 27 — Thematic criminal precedents: fraud, illegal transfer and breach of trust — 2026-12-04
+- [x] Add Unity Precedent 594 (1373/09/01) on the penalty applicable to illegal transfer of another's property deemed fraud under the 1308 Act; official-copy verification remains pending.
+- [x] Add Advisory Opinions 7/1401/625 and 7/1401/1348 on multiplicity and the distinction between deeming conduct to be fraud and merely borrowing fraud's penalty.
+- [x] Add Advisory Opinions 7/1400/411 and 7/1400/1611 on the contractual/legal/customary entrustment relationship and misuse/non-return of checks under Article 674.
+- [x] Add Advisory Opinion 7/1404/170 as a research lead on multiplicity between traditional and computer fraud; full issuer-original review remains pending.
+- [x] Review Advisory Opinion 7/1403/332 against 7/1403/752; available full secondary texts are consistent on non-retroactivity of the 1403 Article 104 amendment for pre-amendment conduct.
+- [ ] Obtain official Gazette/official collection copy of Unity Precedent 594 and issuer-original copies of the advisory opinions added in this phase.
+- [ ] Continue targeted official archive search for Unity Precedents on fraud, breach of trust, forgery and illegal transfer; keep ordinary chamber judgments separate.
