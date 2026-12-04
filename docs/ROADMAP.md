@@ -731,3 +731,12 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Add non-binding advisory opinions 2302/7 (1365/04/22) and 1061/7 (1370/02/27).
 - [x] Add practical inheritance case checklist and connect share calculations to the net estate after liquidation.
 - [ ] Official Gazette image collation for all cited statutes and Unity Precedent 54 remains pending.
+
+
+## Inheritance: transitional certificate and tax-circular audit (2026-12-04)
+- [x] Add non-binding Advisory Opinion 7/1404/230 (1404/06/29): applications filed with judicial service offices before 1404/05/03 generally remain with the court; distinguish them from legacy death notices not previously filed in court under Article 20 of the executive regulation.
+- [x] Identify the reproduced Tax Administration Circular No. 43/200/1405 dated 1405/05/31 on no separate tax for partition among heirs, while distinguishing subsequent transfers.
+- [x] Keep the tax-law current-verification flag open because date-of-death rules and the official circular scan have not been collated.
+- [ ] Obtain the official Tax Administration copy/scan of Circular 43/200/1405.
+- [ ] Compare the 1403/12/26 inheritance-certificate executive regulation with the Official Gazette version and verify later amendments.
+- [ ] Compare Unity Precedent 54 with an Official Gazette or Supreme Court archive copy.
