@@ -1,0 +1,153 @@
+{
+  "title": "پرونده پژوهشی قانون مجازات اسلامی: حدود، قصاص و دیات",
+  "law": {
+    "name": "قانون مجازات اسلامی",
+    "adoption_date": "1392/02/01",
+    "scope": "کتاب اول تا چهارم؛ کلیات، حدود، قصاص و دیات",
+    "verification": "research_dossier; official_gazette_article_by_article_verification_pending"
+  },
+  "updated_at": "2026-12-04",
+  "status": "research_dossier_not_consolidated_official_text",
+  "books": [
+    {
+      "book": 1,
+      "title": "کلیات",
+      "articles": "1-216",
+      "role": "قواعد عمومی مسئولیت، موانع، مشارکت، معاونت، تعدد، تکرار، تخفیف و سقوط"
+    },
+    {
+      "book": 2,
+      "title": "حدود",
+      "articles": "217-288",
+      "role": "قواعد عمومی و عناوین حدی؛ ادله و شرایط اختصاصی هر حد"
+    },
+    {
+      "book": 3,
+      "title": "قصاص",
+      "articles": "289-447",
+      "role": "انواع جنایت، قصاص نفس و عضو، صاحبان حق، گذشت، مصالحه و اجرا"
+    },
+    {
+      "book": 4,
+      "title": "دیات",
+      "articles": "448-728",
+      "role": "دیه و ارش، موجبات ضمان، جنایات بر نفس و اعضا، عاقله و پرداخت"
+    }
+  ],
+  "core_topics": [
+    {
+      "topic": "حدود",
+      "checks": [
+        "انطباق دقیق عنوان قانونی",
+        "شرایط اختصاصی حد",
+        "ادله اثبات خاص",
+        "علم قاضی مستند",
+        "توبه و آثار قانونی",
+        "تفکیک حد از تعزیر"
+      ]
+    },
+    {
+      "topic": "قصاص",
+      "checks": [
+        "عمد، شبه عمد یا خطای محض",
+        "رابطه سببیت و استناد",
+        "شرایط قصاص نفس یا عضو",
+        "صاحبان حق و سهم‌ها",
+        "گذشت و مصالحه",
+        "موانع و تشریفات اجرا"
+      ]
+    },
+    {
+      "topic": "دیات",
+      "checks": [
+        "دیه مقدر یا ارش",
+        "نوع و تعدد صدمات",
+        "تداخل دیات",
+        "نظریه پزشکی قانونی",
+        "مسئول پرداخت و عاقله",
+        "مهلت و قیمت زمان پرداخت",
+        "قواعد بیمه اجباری"
+      ]
+    }
+  ],
+  "precedents": [
+    {
+      "number": 781,
+      "date": "1398/06/26",
+      "topic": "مبنای محاسبه خسارت بدنی راننده مسبب حادثه",
+      "status": "related_precedent; official_full_text_review_pending"
+    },
+    {
+      "number": 815,
+      "date": "1400/08/18",
+      "topic": "محدودیت قلمرو قسامه به حقوق خصوصی قصاص و دیه؛ عدم تسری مطلق به تعزیر",
+      "status": "text_retrieved; official_publication_copy_pending",
+      "binding": true
+    },
+    {
+      "number": 864,
+      "date": "1404/03/20",
+      "topic": "صلاحیت محلی در مطالبه دیه یا خسارت از بیت المال با طرفیت وزارت دادگستری",
+      "status": "text_retrieved; full_official_copy_pending",
+      "binding": true
+    },
+    {
+      "number": 869,
+      "date": "1404/06/25",
+      "publication_letter_date": "1404/07/06",
+      "publication_letter_number": "110/7932/9000",
+      "topic": "مبنای قیمت زمان پرداخت در خسارت بدنی راننده مسبب حادثه در فرض مقرر رأی",
+      "status": "cross_checked_across_legal_publishers; official_gazette_image_pending",
+      "binding": true
+    }
+  ],
+  "key_articles": [
+    {
+      "article": 492,
+      "topic": "استناد نتیجه جنایت به رفتار مرتکب، مباشرت و تسبیب"
+    },
+    {
+      "article": 493,
+      "topic": "عدم مانعیت فاصله زمانی رفتار و نتیجه"
+    },
+    {
+      "article": 490,
+      "topic": "مبنای قیمت زمان پرداخت دیه در حدود قانونی"
+    },
+    {
+      "article": 449,
+      "topic": "تعریف ارش"
+    }
+  ],
+  "source_manifest": [
+    {
+      "name": "قانون مجازات اسلامی ۱۳۹۲",
+      "url": "https://faolex.fao.org/docs/pdf/ira210730.pdf",
+      "type": "statute_copy",
+      "verification": "secondary_host_copy; official_text_reconciliation_pending"
+    },
+    {
+      "name": "رأی وحدت رویه ۸۱۵",
+      "url": "https://guilanbar.ir/",
+      "type": "precedent",
+      "verification": "published_copy; official_publication_pending"
+    },
+    {
+      "name": "رأی وحدت رویه ۸۶۴",
+      "url": "https://hoghogh.ai/",
+      "type": "precedent",
+      "verification": "published_copy; official_publication_pending"
+    },
+    {
+      "name": "رأی وحدت رویه ۸۶۹",
+      "url": "https://hoghogh.ai/",
+      "type": "precedent",
+      "verification": "cross_checked_published_copy; official_publication_pending"
+    }
+  ],
+  "limitations": [
+    "این مجموعه متن کامل مواد قانون نیست.",
+    "اصلاحات و وضعیت نسخ هر ماده باید با روزنامه رسمی و پایگاه ملی قوانین تطبیق داده شود.",
+    "نظریات مشورتی الزام‌آور نیستند و تا احراز اصل سند به‌عنوان مستند قطعی درج نمی‌شوند."
+  ]
+}
