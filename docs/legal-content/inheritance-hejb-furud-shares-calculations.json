@@ -51,6 +51,11 @@
         "articles": "936-939",
         "status": "secondary_full_text_checked_official_image_pending",
         "note_fa": "استثنای محدود ماده ۹۳۶، قائم‌مقامی شاخه‌ای ماده ۹۳۷، سهم زوجین و متقرب به مادر از اصل ترکه و ورود نقص بر متقرب به پدر طبق ماده ۹۳۸، و فرمول خنثی ماده ۹۳۹ با مثال‌های عددی افزوده شد؛ تصویر روزنامه رسمی هنوز مقابله نشده است."
+      },
+      {
+        "articles": "940-949",
+        "status": "secondary_text_checked_official_amendment_scan_pending",
+        "note_fa": "شرط زوجیت دائم، سهم جمعی زوجه‌ها در تعدد زوجات، طلاق و نکاح در بیماری، اصلاح ۱۳۸۷ ماده ۹۴۶ و حذف ۹۴۷، تبصره ۱۳۸۹، استیفای حق از عین در ماده ۹۴۸ و انحصار زوج/زوجه در ماده ۹۴۹ با مثال‌های عددی افزوده شد."
       }
     ]
   },
@@ -446,6 +451,141 @@
         "939"
       ],
       "assumptions_fa": "گروه اعمام ابوینی مشمول نسبت ۲ به ۱ است؛ وارث خنثی با فرض عدم غلبه علائم وزن نصف مجموع سهم فرضی پسر و دختر می‌گیرد."
+    },
+    {
+      "id": "article_942_multiple_wives_equal_collective_share",
+      "estate": 120,
+      "currency": "IRR",
+      "heirs": [
+        "two_permanent_wives_no_descendants"
+      ],
+      "shares": [
+        {
+          "heir": "wife_1",
+          "fraction": "1/8",
+          "amount": 15
+        },
+        {
+          "heir": "wife_2",
+          "fraction": "1/8",
+          "amount": 15
+        }
+      ],
+      "articles": [
+        "913",
+        "942"
+      ],
+      "assumptions_fa": "سهم جمعی زوجه‌ها یک‌چهارم ترکه است و میان دو زوجه بالسویه تقسیم می‌شود؛ هر زوجه ۱/۸ می‌برد."
+    },
+    {
+      "id": "article_943_revocable_divorce_during_iddah",
+      "estate": 100,
+      "currency": "IRR",
+      "heirs": [
+        "wife_divorced_revocably_during_iddah"
+      ],
+      "shares": [
+        {
+          "heir": "wife",
+          "fraction": "1/4",
+          "amount": 25
+        }
+      ],
+      "articles": [
+        "943",
+        "913"
+      ],
+      "assumptions_fa": "شوهر در زمان عده طلاق رجعی فوت کرده و متوفی فرزند ندارد؛ در صورت فوت پس از عده یا طلاق بائن، اصل این فرض برقرار نیست."
+    },
+    {
+      "id": "article_944_bain_divorce_during_illness",
+      "estate": 100,
+      "currency": "IRR",
+      "heirs": [
+        "wife_divorced_bain_during_husbands_illness"
+      ],
+      "shares": [
+        {
+          "heir": "wife",
+          "fraction": "1/4",
+          "amount": 25
+        }
+      ],
+      "articles": [
+        "944",
+        "913"
+      ],
+      "assumptions_fa": "فوت ظرف یک سال و به همان بیماری رخ داده و زوجه ازدواج مجدد نکرده است؛ متوفی فرزند ندارد."
+    },
+    {
+      "id": "article_945_marriage_during_illness",
+      "estate": 100,
+      "currency": "IRR",
+      "heirs": [
+        "wife_married_during_husbands_illness_before_consumation"
+      ],
+      "shares": [
+        {
+          "heir": "wife",
+          "fraction": "0/1",
+          "amount": 0
+        }
+      ],
+      "articles": [
+        "945"
+      ],
+      "assumptions_fa": "مرد در همان بیماری پیش از نزدیکی فوت کرده است؛ اگر نزدیکی واقع می‌شد یا پس از بهبودی فوت می‌کرد، نتیجه ارث متفاوت بود."
+    },
+    {
+      "id": "article_946_movable_and_immovable_value",
+      "estate": 800,
+      "currency": "IRR",
+      "heirs": [
+        "wife_with_deceased_husbands_descendants",
+        "movable_assets_200",
+        "immovable_assets_value_600"
+      ],
+      "shares": [
+        {
+          "heir": "wife_movable_in_kind",
+          "fraction": "1/8_of_movable",
+          "amount": 25
+        },
+        {
+          "heir": "wife_immovable_value",
+          "fraction": "1/8_of_immovable_value",
+          "amount": 75
+        }
+      ],
+      "articles": [
+        "946"
+      ],
+      "assumptions_fa": "متوفی فرزند دارد؛ ۲۰۰ واحد منقول و ۶۰۰ واحد ارزش غیرمنقول. ۷۵ واحد سهم غیرمنقول، طلب قیمت است نه عین خودکار ملک."
+    },
+    {
+      "id": "article_949_sole_wife",
+      "estate": 100,
+      "currency": "IRR",
+      "heirs": [
+        "sole_surviving_wife_no_other_heir"
+      ],
+      "shares": [
+        {
+          "heir": "wife",
+          "fraction": "1/4",
+          "amount": 25
+        },
+        {
+          "heir": "unclaimed_balance_under_866",
+          "fraction": "3/4",
+          "amount": 75
+        }
+      ],
+      "articles": [
+        "949",
+        "866"
+      ],
+      "assumptions_fa": "هیچ وارث دیگری وجود ندارد و متوفی فرزند ندارد؛ زوجه فقط فرض خود را می‌برد و باقیمانده تابع ماده ۸۶۶ است."
     }
   ],
   "official_precedents": [
@@ -496,6 +636,22 @@
       "subject_fa": "اسقاط یا توافق بر محرومیت از ارث در زمان حیات مورث، به اعتبار مواد ۸۶۷ و ۸۶۸ قانون مدنی، معتبر نیست؛ زیرا حق ارث پیش از فوت مورث ایجاد نشده است.",
       "binding_status": "non_binding_advisory_opinion",
       "source": "https://law-ir.ir/advisory-opinions/cat/1379/"
+    },
+    {
+      "number": "7/1402/14",
+      "date": "1402/09/22",
+      "issuer": "اداره کل حقوقی قوه قضاییه",
+      "subject_fa": "در تفسیر تبصره ماده ۹۴۶، اصلاح سهم زوجه از قیمت اموال غیرمنقول نسبت به ترکه متوفای پیش از اصلاح نیز در صورت تقسیم‌نشدن ترکه قابل اعمال است؛ استیفای سهم از عین طبق ماده ۹۴۸ پس از امتناع وراث از پرداخت قیمت مطرح می‌شود.",
+      "binding_status": "non_binding_advisory_opinion",
+      "source": "https://asbahi-lawyer.ir/nazariyeh/نظریه-مشورتی-شماره-۷-۱۴۰۲-۱۴-مورخ-۱۴۰۲-۰۹-۲۲/"
+    },
+    {
+      "number": "7/1403/1137",
+      "date": "1404/06/09",
+      "issuer": "اداره کل حقوقی قوه قضاییه",
+      "subject_fa": "معیار تسری تبصره ماده ۹۴۶ به متوفیان پیش از اصلاح ۱۳۸۷، تقسیم‌نشدن ترکه است؛ اگر ترکه پیش از اصلاح تقسیم شده باشد، حکم اصلاحی به آن تسری نمی‌یابد؛ حیات یا عدم حیات زوجه در زمان اصلاح، در فرض تقسیم قبلی تعیین‌کننده نیست.",
+      "binding_status": "non_binding_advisory_opinion",
+      "source": "https://hoghogh.ai/advisory-opinions/a-ca5ed177"
     }
   ],
   "verification": {
@@ -509,7 +665,11 @@
     "estate_debts_acceptance_rejection_reviewed": true,
     "articles_931_935_official_image_verified": false,
     "articles_936_939_full_text_verified": true,
-    "articles_936_939_official_image_verified": false
+    "articles_936_939_official_image_verified": false,
+    "articles_940_949_full_text_verified": true,
+    "articles_940_949_official_image_verified": false,
+    "article_946_amendment_2007_checked": true,
+    "article_946_transitional_clause_2010_checked": true
   },
   "sources": [
     "https://www.vakilatazare.ir/laws/ghanoon-madani?page=9",
@@ -529,7 +689,10 @@
     "https://parsamadani.ir/articles/935/",
     "https://www.vakilsoal.com/laws/ghanoon-madani?page=10",
     "https://parsamadani.ir/articles/931/",
-    "https://iranhrdc.org/fa/wp-content/uploads/pdf_fa/Iranian_Codes/civilcode_539137872.pdf"
+    "https://iranhrdc.org/fa/wp-content/uploads/pdf_fa/Iranian_Codes/civilcode_539137872.pdf",
+    "https://asbahi-lawyer.ir/law/16709-2/",
+    "https://hoghogh.ai/advisory-opinions/a-ca5ed177",
+    "https://asbahi-lawyer.ir/nazariyeh/نظریه-مشورتی-شماره-۷-۱۴۰۲-۱۴-مورخ-۱۴۰۲-۰۹-۲۲/"
   ],
   "cautions_fa": [
     "ترکه خالص پس از حقوق و دیون مقدم مبنای محاسبه است.",
@@ -544,6 +707,11 @@
     "ماده ۹۳۶ استثنایی مضیق است: تنها پسرعموی ابوینی در برابر عموی ابی تنها و با قیود انحصار؛ خال/خاله یا تعدد اعمام مانع اجرای آن است.",
     "ماده ۹۳۷ قائم‌مقامی را به سهم شاخه واسطه پیوند می‌دهد؛ تقسیم دقیق نوادگان نیازمند شجره کامل و کنترل حجب و قواعد همان شاخه است.",
     "طبق ماده ۹۳۸، سهم زوج یا زوجه و سهم متقرب به مادر از اصل ترکه محاسبه می‌شود و باقیمانده برای متقرب به پدر است؛ نقص بر شاخه پدری وارد می‌شود.",
-    "فرمول ماده ۹۳۹ فقط در گروه دارای قاعده دو برابر بودن سهم ذکور نسبت به اناث اجرا می‌شود و نباید به اخوال تسری یابد."
+    "فرمول ماده ۹۳۹ فقط در گروه دارای قاعده دو برابر بودن سهم ذکور نسبت به اناث اجرا می‌شود و نباید به اخوال تسری یابد.",
+    "در تعدد زوجات، سهم ربع یا ثمن زوجه‌ها جمعی است و میان همه بالسویه تقسیم می‌شود.",
+    "ماده ۹۴۶ اصلاحی، سهم زوجه از غیرمنقول را از قیمت عرصه و اعیان مقرر می‌کند؛ استیفا از عین فقط با تحقق امتناع وراث از پرداخت قیمت و در چارچوب ماده ۹۴۸ بررسی می‌شود.",
+    "تبصره ماده ۹۴۶ اصلاحی ۱۳۸۹ درباره ترکه متوفی پیش از اصلاح ۱۳۸۷ فقط در صورت تقسیم‌نشدن ترکه اعمال می‌شود؛ نظریه ۷/۱۴۰۳/۱۱۳۷ غیرالزام‌آور است.",
+    "ماده ۹۴۷ حذف شده است؛ متن پیشین آن فقط ارزش تاریخی دارد.",
+    "ماده ۹۴۹ در انحصار وارث به زوج یا زوجه، قاعده خاص دارد و نتیجه زوج و زوجه متقارن نیست."
   ]
 }
