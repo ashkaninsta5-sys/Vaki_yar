@@ -268,6 +268,14 @@
       "subject_fa": "تفکیک دعوای تقسیم ترکه از دعوای مطالبه سهم‌الارث؛ دعوای مطالبه سهم‌الارث پس از تصفیه ترکه قابل استماع است و لزوماً فرع بر تقسیم ترکه نیست. زوجه پیش از استیفای حق از عین طبق ماده ۹۴۸، اصولاً نمی‌تواند دعوای تقسیم ترکه نسبت به عین غیرمنقول مطرح کند.",
       "binding_status": "non_binding_advisory_opinion",
       "source": "https://hoghogh.ai/advisory-opinions/a-af1cbf76"
+    },
+    {
+      "number": "1061/7",
+      "date": "1370/02/27",
+      "issuer": "اداره کل حقوقی قوه قضاییه",
+      "subject_fa": "اسقاط یا توافق بر محرومیت از ارث در زمان حیات مورث، به اعتبار مواد ۸۶۷ و ۸۶۸ قانون مدنی، معتبر نیست؛ زیرا حق ارث پیش از فوت مورث ایجاد نشده است.",
+      "binding_status": "non_binding_advisory_opinion",
+      "source": "https://law-ir.ir/advisory-opinions/cat/1379/"
     }
   ],
   "verification": {
@@ -277,7 +285,8 @@
     "articles_931_935_full_text_verified": false,
     "article_946_amendment_applied": true,
     "last_reviewed": "2026-12-04",
-    "article_912_official_image_verified": false
+    "article_912_official_image_verified": false,
+    "estate_debts_acceptance_rejection_reviewed": true
   },
   "sources": [
     "https://www.vakilatazare.ir/laws/ghanoon-madani?page=9",
@@ -288,13 +297,16 @@
     "https://hoghogh.ai/advisory-opinions/a-cc237d3a",
     "https://adlio.ir/law/قانون-مدنی-مصوب-1307-02-18/",
     "https://hoghogh.ai/advisory-opinions/a-af1cbf76",
-    "https://asbahi-lawyer.ir/vahdat/رای-وحدت-رویه-شماره-۵۴-مورخ-۱۳۵۱-۱۰-۱۳-ه"
+    "https://asbahi-lawyer.ir/vahdat/رای-وحدت-رویه-شماره-۵۴-مورخ-۱۳۵۱-۱۰-۱۳-ه",
+    "https://advisea.ir/assets/files/f202205100516201497.pdf",
+    "https://law-ir.ir/advisory-opinions/cat/1379/"
   ],
   "cautions_fa": [
     "ترکه خالص پس از حقوق و دیون مقدم مبنای محاسبه است.",
     "سهم زوجه از غیرمنقول، سهم از قیمت است نه عین ملک.",
     "مواد ۹۱۲ و ۹۳۱ تا ۹۳۵ تا تطبیق رسمی نهایی، نیازمند بررسی متن تصویری‌اند.",
     "مثال‌های عددی آموزشی‌اند و جایگزین محاسبه شجره واقعی وراث نیستند.",
-    "نظریات مشورتی ۷/۱۴۰۰/۱۲۷۹ و ۷/۱۴۰۳/۸۸۰ تفسیری و غیرالزام‌آورند؛ رأی وحدت رویه محسوب نمی‌شوند."
+    "نظریات مشورتی ۷/۱۴۰۰/۱۲۷۹ و ۷/۱۴۰۳/۸۸۰ تفسیری و غیرالزام‌آورند؛ رأی وحدت رویه محسوب نمی‌شوند.",
+    "اسقاط حق ارث پیش از فوت مورث معتبر نیست؛ نظریه مشورتی ۱۰۶۱/۷ مؤید تفسیر مواد ۸۶۷ و ۸۶۸ است، اما الزام‌آور نیست."
   ]
 }
