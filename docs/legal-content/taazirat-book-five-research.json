@@ -1,6 +1,6 @@
 {
   "title": "پرونده پژوهشی کتاب پنجم قانون مجازات اسلامی: تعزیرات و مجازات‌های بازدارنده",
-  "phase": 31,
+  "phase": 32,
   "law": {
     "name": "کتاب پنجم قانون مجازات اسلامی (تعزیرات و مجازات‌های بازدارنده)",
     "adoption_date": "1375/03/02",
@@ -297,6 +297,16 @@
       "binding": true,
       "source_status": "holding_reproduced_on_secondary_legal_sources; official_text_and_scope_verification_pending",
       "scope_note": "تا زمان مقابله رسمی، فقط به‌عنوان سرنخ رویه‌ای محدود درباره تخریب مال مشاع استفاده شود و به همه دعاوی تصرفی تعمیم داده نشود."
+    },
+    {
+      "number": "571",
+      "date": "1370/11/01",
+      "court": "هیأت عمومی دیوان عالی کشور",
+      "topic": "صلاحیت رسیدگی به ارتشاء موضوع ماده ۳ قانون تشدید و اثر تشکیل/رهبری شبکه چندنفری موضوع ماده ۴",
+      "holding": "ارتشاء موضوع ماده ۳ از جرایم عمومی و در صلاحیت دادگاه‌های عمومی است؛ تشدید مجازات ماده ۴ به‌خودی‌خود صلاحیت را تغییر نمی‌دهد، مگر در فرضی که تشکیل یا رهبری شبکه برای اخلال در نظام باشد که در رأی صلاحیت دادگاه انقلاب اعلام شده است.",
+      "binding": true,
+      "source_status": "full_text_seen_on_secondary_legal_databases; official_gazette_copy_pending",
+      "scope_note": "رأی ناظر به صلاحیت است و درباره شمول ماده ۴ بر اعضای عادی شبکه حکم عام صادر نمی‌کند."
     }
   ],
   "advisory_opinions": [
@@ -515,6 +525,46 @@
       "holding": "تصرف عدوانی ملک مشاع توسط یکی از شرکا علیه متصرف سابق، حسب اوضاع و احوال و با احراز ارکان، می‌تواند واجد وصف کیفری باشد؛ صرف مشاع بودن مانع مطلق تحقق جرم نیست.",
       "binding": false,
       "source_status": "secondary_pdf_copy_seen; issuer_original_pending"
+    },
+    {
+      "number": "7/1403/1034",
+      "date": "1403/12/25",
+      "topic": "شمول ماده ۴ قانون تشدید بر تشکیل‌دهندگان/رهبران شبکه در برابر اعضای عادی",
+      "holding": "اداره کل حقوقی ماده ۴ را ناظر بر کسانی دانسته که شبکه چندنفری را تشکیل یا رهبری می‌کنند و مجازات شدید خاص را شامل اعضای عادی ندانسته است.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/98/1938",
+      "date": "1398 (exact issue date not confirmed)",
+      "topic": "نسبت ماده ۴ قانون تشدید با ماده ۱۳۰ قانون مجازات اسلامی و سردستگی گروه مجرمانه",
+      "holding": "در متن ثانویه نظریه، ماده ۴ قانون تشدید به‌عنوان حکم خاص قابل اعمال در کنار ماده ۱۳۰ تحلیل شده و درباره شمول اعضای شبکه و نقش تشکیل/رهبری تفسیر گسترده‌تری ارائه شده است؛ باید متن کامل استعلام و پاسخ مقابله شود.",
+      "binding": false,
+      "source_status": "secondary_full_text_excerpt_seen; exact_issue_date_and_issuer_original_pending; interpretive_tension_with_7_1403_1034"
+    },
+    {
+      "number": "7/1401/511",
+      "date": "1401/06/23",
+      "topic": "رد مال اختلاس، افزایش ارزش اموال جایگزین و امکان اعمال قانون مبارزه با پول‌شویی",
+      "holding": "رد مال اختلاس مجازات نیست؛ تبصره ماده ۱۹ آیین دادرسی کیفری در رد وجه نقد موضوعیت ندارد؛ ضبط افزایش ارزش اموال بدون نص مجاز نیست، اما در فرض انطباق قانون مبارزه با پول‌شویی اصلاحی ۱۳۹۷ یا اصل ۴۹ قانون اساسی، رسیدگی و صدور حکم در آن چارچوب ممکن است.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/1400/1460",
+      "date": "1400/11/17",
+      "topic": "استرداد مال اختلاس، ارزش اموال جایگزین و تفکیک رد مال از مجازات",
+      "holding": "موضوع استعلام درباره استرداد پیش از کیفرخواست، افزایش ارزش اموال خریداری‌شده با وجه اختلاس و نسبت رد مال با تبصره ماده ۱۹ آیین دادرسی کیفری است؛ به علت نیاز به مقابله متن کامل پاسخ، فقط به‌عنوان سرنخ پژوهشی ثبت می‌شود.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; exact_holding_requires_full_original_text"
+    },
+    {
+      "number": "7/97/2756",
+      "date": "1398/08/18",
+      "topic": "ماهیت ضبط مال ناشی از رشاء و نحوه اجرای حکم ضبط",
+      "holding": "ضبط مال ناشی از رشاء به نفع دولت، تعزیر/مجازات راشی است و از مقررات اعسار و اجرای جزای نقدی به همان نحو تبعیت نمی‌کند؛ در صورت عدم دسترسی به عین، استیفای حقوق دولت طبق قواعد عمومی قابل بررسی است.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
     }
   ],
   "analysis_checklist": [
@@ -733,6 +783,48 @@
       "url": "https://hoshyarvakil.ir/opinion/7-99-1225/",
       "type": "secondary_legal_database",
       "note": "نظریه درباره ارزش مال تخریب‌شده در زمان وقوع جرم"
+    },
+    {
+      "id": "intensification-act",
+      "url": "https://dadyar.org/library/laws/bribery-embezzlement-fraud-punishment-law-1367",
+      "type": "secondary_legal_database",
+      "note": "متن قانون تشدید مجازات مرتکبین ارتشاء، اختلاس و کلاهبرداری و مواد مربوط"
+    },
+    {
+      "id": "unity-precedent-571",
+      "url": "https://asbahi-lawyer.ir/vahdat/رای-وحدت-رویه-شماره-571-مورخ-1370-11-01/",
+      "type": "secondary_legal_database",
+      "note": "رأی وحدت رویه 571 درباره صلاحیت ارتشاء و شبکه چندنفری"
+    },
+    {
+      "id": "opinion-7-1403-1034",
+      "url": "https://hoghogh.ai/advisory-opinions/a-309ebc24",
+      "type": "secondary_legal_database",
+      "note": "نظریه درباره شمول ماده 4 قانون تشدید بر تشکیل‌دهندگان/رهبران شبکه"
+    },
+    {
+      "id": "opinion-7-1401-511",
+      "url": "https://asbahi-lawyer.ir/nazariyeh/نظریه-مشورتی-شماره-۷-۱۴۰۱-۵۱۱-مورخ-۱۴۰۱-۰۶-۲۳/",
+      "type": "secondary_legal_database",
+      "note": "نظریه درباره رد مال اختلاس و امکان اعمال قانون پول‌شویی"
+    },
+    {
+      "id": "opinion-7-1400-1460",
+      "url": "https://asbahi-lawyer.ir/nazariyeh/نظریه-مشورتی-شماره-۷-۱۴۰۰-۱۴۶۰-مورخ-۱۴۰۰-۱۱-۱۷/",
+      "type": "secondary_legal_database",
+      "note": "نظریه درباره استرداد وجه اختلاس و ارزش اموال جایگزین"
+    },
+    {
+      "id": "opinion-7-97-2756",
+      "url": "https://hoghogh.ai/advisory-opinions/a-baa9f693",
+      "type": "secondary_legal_database",
+      "note": "نظریه درباره ماهیت ضبط مال ناشی از رشاء"
+    },
+    {
+      "id": "money-laundering-law",
+      "url": "https://www.ekhtebar.ir/قانون-مبارزه-با-پولشویی-مصوب-۱۳۸۶-با-اصلاحات-۱۳۹۷/",
+      "type": "secondary_legal_database",
+      "note": "متن قانون مبارزه با پول‌شویی با اصلاحات ۱۳۹۷"
     }
   ],
   "verification": {
@@ -771,10 +863,16 @@
       "تخریب مال مشاع",
       "تصرف عدوانی کیفری ماده 690",
       "مزاحمت و ممانعت از حق ملکی",
-      "تحصیل و معامله مال مسروقه ماده 662"
+      "تحصیل و معامله مال مسروقه ماده 662",
+      "ارتشاء و رشاء مواد 3 قانون تشدید و 592 تا 594 تعزیرات",
+      "اختلاس ماده 5 قانون تشدید",
+      "شبکه چندنفری ماده 4 قانون تشدید",
+      "اعمال نفوذ ماده 605 تعزیرات و قانون 1315",
+      "پول‌شویی قانون اصلاحی 1397",
+      "رد مال و ضبط عواید جرم"
     ],
-    "verified_unity_precedents_added": 3,
-    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags."
+    "verified_unity_precedents_added": 4,
+    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back."
   },
   "topic_distinctions": [
     {
@@ -852,6 +950,26 @@
     {
       "topic": "تخریب مال مشاع",
       "elements": "رأی وحدت رویه 10 مورخ 1355/07/21 در منابع ثانویه درباره تخریب مال مشاع با قصد اضرار/سوءنیت نقل شده؛ دامنه آن نیازمند مقابله رسمی است."
+    },
+    {
+      "topic": "ارتشاء ماده 3 قانون تشدید",
+      "elements": "قبول مستقیم/غیرمستقیم وجه یا مال یا سند برای انجام یا ترک امر مربوط به سازمان؛ لازم نیست امر در وظیفه شخص مرتشی باشد یا نتیجه محقق شود."
+    },
+    {
+      "topic": "اختلاس ماده 5",
+      "elements": "برداشت و تصاحب مال سپرده‌شده بر حسب وظیفه توسط کارمند/مأمور مشمول؛ کسری حساب یا تخلف اداری به‌تنهایی کافی نیست."
+    },
+    {
+      "topic": "شبکه ماده 4 قانون تشدید",
+      "elements": "مجازات خاص شبکه چندنفری؛ نظریه 7/1403/1034 تشکیل‌دهندگان/رهبران را هدف می‌گیرد، در حالی که نظریه 7/98/1938 در منبع ثانویه تحلیل گسترده‌تری دارد؛ تعارض نیازمند بررسی متن کامل است."
+    },
+    {
+      "topic": "پول‌شویی",
+      "elements": "احراز جرم منشأ، عواید، علم به منشأ مجرمانه و رفتارهای تحصیل/نگهداری/استفاده/انتقال/پنهان‌سازی؛ گردش مالی غیرمتعارف به‌تنهایی کافی نیست."
+    },
+    {
+      "topic": "رد مال و ضبط",
+      "elements": "رد مال، ضبط عواید، جزای نقدی، مصادره و جبران خسارت مبانی و آثار متفاوت دارند و باید جداگانه مستند شوند."
     }
   ],
   "phase_notes": [
@@ -910,6 +1028,18 @@
         "Added six advisory opinions on criminal possession, claimant standing, jointly owned property, positive act in destruction and valuation of damage.",
         "Added checklist separating civil possession remedies from criminal Article 690 and differentiating theft, robbery, receiving stolen property and destruction.",
         "Official Gazette and issuer-original verification remain pending."
+      ]
+    },
+    {
+      "phase": 32,
+      "date": "2026-12-04",
+      "title": "Economic offences and offences against public property",
+      "notes": [
+        "Mapped the Intensification Act provisions on bribery, embezzlement, unlawful acquisition and networks, plus Penal Code Articles 588-595 and 603-606.",
+        "Added Unity Precedent 571 (1370/11/01) on jurisdiction for bribery and network aggravation.",
+        "Added five advisory opinions: 7/1403/1034, 7/98/1938, 7/1401/511, 7/1400/1460 and 7/97/2756; interpretive tension on Article 4 network liability is expressly flagged.",
+        "Mapped the Money Laundering Act as amended in 2018, with distinctions among source offence, proceeds, knowledge, restitution, confiscation and fines.",
+        "Flagged 1403 monetary threshold adjustments and the need for official instrument verification."
       ]
     }
   ]
