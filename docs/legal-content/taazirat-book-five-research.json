@@ -1,6 +1,6 @@
 {
   "title": "پرونده پژوهشی کتاب پنجم قانون مجازات اسلامی: تعزیرات و مجازات‌های بازدارنده",
-  "phase": 28,
+  "phase": 29,
   "law": {
     "name": "کتاب پنجم قانون مجازات اسلامی (تعزیرات و مجازات‌های بازدارنده)",
     "adoption_date": "1375/03/02",
@@ -70,19 +70,24 @@
         "609",
         "621",
         "641",
+        "668",
         "669",
         "694",
         "697",
-        "698"
+        "698",
+        "744",
+        "745"
       ],
       "topics": [
         "توهین",
         "تهدید",
+        "اخاذی و اجبار",
         "مزاحمت تلفنی",
         "آدم‌ربایی",
         "ورود به عنف",
         "افترا",
-        "نشر اکاذیب"
+        "نشر اکاذیب",
+        "هتک حیثیت و افشای محتوای خصوصی"
       ]
     },
     {
@@ -144,7 +149,9 @@
         "جعل و تخریب داده",
         "سرقت داده",
         "کلاهبرداری رایانه‌ای",
-        "هتک حیثیت و نشر اکاذیب رایانه‌ای"
+        "هتک حیثیت و تحریف تصویر/صوت",
+        "افشای محتوای خصوصی",
+        "نشر اکاذیب رایانه‌ای"
       ]
     }
   ],
@@ -224,6 +231,21 @@
     {
       "articles": "729-782",
       "topic": "جرایم رایانه‌ای",
+      "verification": "secondary_text_checked_official_gazette_check_pending"
+    },
+    {
+      "articles": "668-669",
+      "topic": "اخاذی و تهدید؛ اصلاح ماده 669 در 1399 و قابل گذشت بودن بر اساس ماده 104 اصلاحی 1403",
+      "verification": "secondary_text_checked_official_gazette_check_pending"
+    },
+    {
+      "articles": "697-698",
+      "topic": "افترا و نشر اکاذیب سنتی؛ اصلاح مجازات‌ها در 1399 و قابل گذشت بودن طبق ماده 104 اصلاحی 1403",
+      "verification": "secondary_text_checked_official_gazette_check_pending"
+    },
+    {
+      "articles": "744-746",
+      "topic": "هتک حیثیت، افشای محتوای خصوصی و نشر اکاذیب رایانه‌ای؛ تفاوت در عناصر و قابل گذشت بودن",
       "verification": "secondary_text_checked_official_gazette_check_pending"
     }
   ],
@@ -367,6 +389,30 @@
       "holding": "اشخاص عادی به صرف وصف شخصی مشمول ماده 534 نیستند؛ اشخاص غیردولتی دارای نقش شغلی خاص در تحریر اسناد رسمی ممکن است حسب مورد مشمول شوند.",
       "binding": false,
       "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/1402/1092",
+      "date": "1403/08/09",
+      "topic": "عناصر نشر اکاذیب سنتی و رایانه‌ای، عدم لزوم تعدد مخاطب، مکتوب بودن ماده 698 و تفاوت قابلیت گذشت مواد 698 و 746",
+      "holding": "در ماده 698 تعدد مخاطب شرط نیست و رفتار باید در قالب کتابت باشد؛ در ماده 746 نیز مخاطب واحد کافی است. نظریه با تفکیک جرایم خاص رایانه‌ای از جرایم متناظر تعزیرات، ماده 746 را به علت عدم احصا در ماده 104 قابل گذشت نمی‌داند.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_sites; issuer_original_pending; interpretation_precedes_1403_amendment_to_article_104"
+    },
+    {
+      "number": "7/1398/589",
+      "date": "1398/10/04",
+      "topic": "قابل گذشت بودن نشر اکاذیب رایانه‌ای و تفاوت وسیله ارتکاب در مواد 698 و 746",
+      "holding": "با استدلال وحدت ماهیت و تفاوت صرف وسیله ارتکاب، جرم ماده 18 قانون جرایم رایانه‌ای (ماده 746) را قابل گذشت دانسته است؛ این نظر با نظریه متأخر 7/1402/1092 و تحلیل شماره‌محور ماده 104 اصلاحی 1403 در تعارض قرار می‌گیرد.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_site; issuer_original_pending; superseded_or_distinguished_by_later_opinion_not_formally_resolved"
+    },
+    {
+      "number": "7/99/1990",
+      "date": "1399 (exact date not confirmed in consulted copy)",
+      "topic": "تفکیک تهدید مستقل ماده 669 از تهدید به ارتکاب جرم در معاونت موضوع ماده 126",
+      "holding": "تهدید موضوع بند الف ماده 126 از حیث دامنه محدود به مصادیق ماده 669 نیست؛ تهدید مؤثر در سوق دادن شخص به ارتکاب جرم، با احراز رابطه تأثیر، می‌تواند از مصادیق معاونت باشد.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_site; exact_issue_date_and_issuer_original_pending"
     }
   ],
   "analysis_checklist": [
@@ -489,6 +535,42 @@
       "url": "https://hoshyarvakil.ir/opinion/7-1400-547/",
       "type": "secondary_legal_database",
       "note": "نظریه 7/1400/547 درباره تعدد جعل و استفاده در قانون جرایم نیروهای مسلح"
+    },
+    {
+      "id": "advisory-7-1402-1092",
+      "url": "https://mehdigoudarzi.com/post/نظریه-مشورتی-شماره-7-1402-1092-مورخ-1403-08-09",
+      "type": "secondary_legal_database",
+      "note": "متن کامل نظریه درباره مواد 698 و 746؛ نسخه صادره رسمی در انتظار"
+    },
+    {
+      "id": "advisory-7-1398-589",
+      "url": "https://hoghogh.ai/advisory-opinions/a-56cf474f",
+      "type": "secondary_legal_database",
+      "note": "متن نظریه قدیمی‌تر درباره قابل گذشت بودن نشر اکاذیب رایانه‌ای؛ در تعارض با نظریه 7/1402/1092"
+    },
+    {
+      "id": "advisory-7-99-1990",
+      "url": "https://hoghogh.ai/advisory-opinions/a-9115a90d",
+      "type": "secondary_legal_database",
+      "note": "تفکیک تهدید مستقل ماده 669 از تهدید موضوع معاونت در ماده 126"
+    },
+    {
+      "id": "article-669",
+      "url": "https://www.hoshyarvakil.ir/law/islamic-penal-code-tazirat/669/",
+      "type": "secondary_legal_database",
+      "note": "متن اصلاحی ماده 669 و فهرست نظریات مرتبط"
+    },
+    {
+      "id": "cybercrime-744-746",
+      "url": "https://law-ir.ir/law/cat/1642/",
+      "type": "secondary_legal_database",
+      "note": "متن مواد 744 تا 746 فصل هتک حیثیت و نشر اکاذیب رایانه‌ای"
+    },
+    {
+      "id": "article-104-current",
+      "url": "https://lawlex.ir/laws/mojazat/104",
+      "type": "secondary_legal_database",
+      "note": "بازنشر ماده 104 اصلاحی 1403/02/25؛ ماده 746 در فهرست احصایی نیست"
     }
   ],
   "verification": {
@@ -509,10 +591,15 @@
       "تعدد کلاهبرداری و جرایم در حکم کلاهبرداری",
       "رابطه امانی و خیانت در امانت",
       "استقلال جعل و استفاده",
-      "جعل معنوی و اسناد رسمی و عادی"
+      "جعل معنوی و اسناد رسمی و عادی",
+      "تهدید ماده 669",
+      "افترا ماده 697",
+      "نشر اکاذیب مواد 698 و 746",
+      "هتک حیثیت و افشای محتوای خصوصی مواد 744 و 745",
+      "قابل گذشت بودن جرایم حیثیتی پس از اصلاح ماده 104 در 1403"
     ],
     "verified_unity_precedents_added": 0,
-    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution."
+    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged."
   },
   "topic_distinctions": [
     {
@@ -534,6 +621,18 @@
     {
       "topic": "توهین ماده 608",
       "elements": "احراز عرفی اهانت و قصد با توجه به مخاطب، بافت و اوضاع و احوال؛ تفکیک از نقد و اعتراض"
+    },
+    {
+      "topic": "هتک حیثیت از طریق تحریف صوت/تصویر ماده 744",
+      "elements": "تغییر یا تحریف فیلم، صوت یا تصویر دیگری و انتشار آن یا انتشار عالمانه نسخه تحریف‌شده، به نحوی که عرفاً موجب هتک حیثیت شود؛ در ماده 104 اصلاحی 1403 قابل گذشت است"
+    },
+    {
+      "topic": "افشای محتوای خصوصی ماده 745",
+      "elements": "انتشار یا در دسترس‌گذاری صوت، تصویر، فیلم خصوصی/خانوادگی یا اسرار بدون رضایت و خارج از موارد قانونی، مشروط به ضرر یا هتک حیثیت؛ در فهرست ماده 104 اصلاحی 1403 نیامده است"
+    },
+    {
+      "topic": "نشر اکاذیب رایانه‌ای ماده 746",
+      "elements": "انتشار یا در دسترس‌گذاری اکاذیب از طریق سامانه رایانه‌ای/مخابراتی با قصد اضرار یا تشویش؛ ماده 104 اصلاحی 1403 آن را احصا نکرده و نظریه متأخر 7/1402/1092 غیرقابل گذشت می‌داند"
     }
   ],
   "phase_notes": [
@@ -556,6 +655,18 @@
         "Recorded historical General Assembly ruling 1188 as a cautious research lead pending official classification verification.",
         "Added six non-binding advisory opinions on independent use, forged dates, private deeds with evidentiary force, notarial records, and multiplicity.",
         "Added a practical proof checklist for document classification, fraudulent intent, potential harm, knowledge, use, expert evidence and temporal law."
+      ]
+    },
+    {
+      "phase": 29,
+      "date": "2026-12-04",
+      "title": "Thematic criminal precedents: threat, defamation, falsehood publication and online dignity offences",
+      "notes": [
+        "Mapped Articles 668, 669, 697, 698, 744, 745 and 746 with adjacent offences under Articles 608 and 641.",
+        "Added Advisory Opinion 7/1402/1092 on single-recipient falsehood publication, written medium under Article 698, and distinction between Articles 698 and 746.",
+        "Added older Advisory Opinion 7/1398/589 as conflicting authority on the complaint-based status of computer falsehood publication; current Article 104 (amended 1403/02/25) does not enumerate Article 746.",
+        "Added Advisory Opinion 7/99/1990 distinguishing independent threat under Article 669 from threat as a mode of aiding/abetting under Article 126.",
+        "No Unity Precedent was added because no directly relevant precedent was verified; official issuer copies and Gazette copies remain pending."
       ]
     }
   ]
