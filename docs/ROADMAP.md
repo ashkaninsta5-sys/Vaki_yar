@@ -707,7 +707,7 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Verify the two existing inheritance dossier pairs: the main wills/estate/procedure dossier and the hejb/furud/share-calculation dossier.
 - [x] Correct and complete the Article 912 summary from the available consolidated Civil Code text; official Gazette image comparison remains pending.
 - [x] Add current inheritance-certificate procedure under بند «ث» ماده ۱۱۳ برنامه هفتم and the 1403/12/26 executive regulation; distinguish Civil Registry issuance, administrative objection, judicial review, and separate contentious claims.
-- [x] Add advisory opinions 7/1404/78, 7/1404/573, 7/1404/647 and 7/1405/344? (date/year label to be preserved exactly as the opinion number: 7/1404/344, issued 1405/05/18).
+- [x] Add advisory opinions 7/1404/78, 7/1404/573, 7/1404/647 and 7/1404/344 (the last opinion is dated 1405/05/18, while its serial number remains 7/1404/344).
 - [x] Add advisory opinions 7/1400/1279 and 7/1403/880 on the spouse's share in immovables and enforcement.
 - [ ] Verify all Civil Code and Non-Contentious Matters Law provisions against Official Gazette images / authoritative consolidated text.
 - [ ] Verify inheritance tax, registration and operational Civil Registry procedures against current primary sources.
