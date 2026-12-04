@@ -388,3 +388,15 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Verify all statutory text and amendments against official Gazette images and the current official consolidated text.
 - [ ] Verify the current authority and procedure for inheritance certificates and tax/registry steps.
 - [ ] Add verified Supreme Court unification precedents and advisory opinions on inheritance, wills and estate procedure; do not add unverified citations.
+
+
+## Inheritance shares, exclusion (hajb), fixed portions and calculations — 2026-12-04
+- [x] Add a companion article-by-article guide for Civil Code Articles 886–949.
+- [x] Map exclusion from inheritance and reduction of fixed portions; explain fixed shares (half, quarter, eighth, two-thirds, third, sixth), residuary succession and return (radd).
+- [x] Cover first-, second- and third-class heirs, representation by descendants, full/paternal/maternal siblings, grandparents, paternal/maternal relatives, spouses and special cases.
+- [x] Add worked numerical examples for parents, children, spouse, maternal siblings and the surviving spouse as sole heir.
+- [x] Apply amended Article 946: surviving wife receives a share in movable assets in kind and a share of the value of immovable assets; note deleted Article 947 and amended Article 948.
+- [x] Add structured JSON examples and link the guide to the main inheritance/estate dossier.
+- [ ] Verify Article 912 and Articles 931–935 against official Gazette scans and the official consolidated text.
+- [ ] Add verified Supreme Court unification precedents and advisory opinions on inheritance shares, exclusion, Article 936 and the surviving wife's share.
+- [ ] Validate complex calculations against the complete family tree and estate-specific facts before using in pleadings.
