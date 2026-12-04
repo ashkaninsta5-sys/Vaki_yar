@@ -1,6 +1,6 @@
 {
   "title": "پرونده پژوهشی کتاب پنجم قانون مجازات اسلامی: تعزیرات و مجازات‌های بازدارنده",
-  "phase": 27,
+  "phase": 28,
   "law": {
     "name": "کتاب پنجم قانون مجازات اسلامی (تعزیرات و مجازات‌های بازدارنده)",
     "adoption_date": "1375/03/02",
@@ -236,6 +236,15 @@
       "holding": "جرایمی که به موجب قانون کلاهبرداری محسوب می‌شوند از حیث تعیین کیفر مشمول قانون تشدید مجازات مرتکبین ارتشاء و اختلاس و کلاهبرداری مصوب 1367 هستند.",
       "binding": true,
       "source_status": "full_text_seen_on_secondary_legal_database; official_copy_pending"
+    },
+    {
+      "number": "624",
+      "date": "1377/01/18",
+      "court": "هیأت عمومی دیوان عالی کشور",
+      "topic": "استقلال جرم استفاده از سند مجعول از جعل در چارچوب مواد 75 تا 83 قانون مجازات جرایم نیروهای مسلح 1371",
+      "holding": "استفاده از سند مجعول عملی مستقل از جعل است و حتی اگر جاعل شخصاً استفاده کند، دو بزه جداگانه تحقق می‌یابد؛ رأی در چارچوب قانون خاص جرایم نیروهای مسلح صادر شده است.",
+      "binding": true,
+      "source_status": "full_text_reproduced_on_multiple_secondary_legal_databases; Official_Gazette_no_15563_1377-05-14_referenced; official_image_pending"
     }
   ],
   "advisory_opinions": [
@@ -310,6 +319,54 @@
       "holding": "غیرقابل‌گذشت شدن جرایم در اصلاحیه 1403 به جرایم سابق تسری نمی‌یابد؛ وصف قابل گذشت بودن، مجازات قانونی، درجه، صلاحیت و مرور زمان بر مبنای قانون زمان وقوع بررسی می‌شود. با نظریه 7/1403/752 از حیث نتیجه اصلی همسو است.",
       "binding": false,
       "source_status": "complete_text_seen_on_two_secondary_legal_databases; issuer_original_pending"
+    },
+    {
+      "number": "7/1405/167",
+      "date": "1405/05/20",
+      "topic": "تعقیب استفاده‌کننده از سند مجعول پس از فوت متهم به جعل و تحقق استفاده با ابراز عالمانه سند",
+      "holding": "جرم استفاده مستقل از جعل است؛ موقوفی تعقیب جعل به علت فوت متهم مانع تعقیب استفاده‌کننده عالم نیست؛ ابراز سند با علم به جعلیت برای استفاده، بدون نیاز به حصول نتیجه نهایی، می‌تواند جرم را محقق کند.",
+      "binding": false,
+      "source_status": "full_text_with_case_file_number_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "1450/99/7",
+      "date": "1399/10/23",
+      "topic": "درج تاریخ غیرواقعی مقدم در مبایعه‌نامه عادی با قصد تقلب و امکان ورود ضرر",
+      "holding": "درج تاریخ خلاف واقع به قصد تقلب و با امکان ورود ضرر فعلی یا آتی به ثالث می‌تواند جعل موضوع مواد 523 و 536 باشد؛ تشخیص مصداق با قاضی است.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; qavanin_link_referenced; issuer_original_pending"
+    },
+    {
+      "number": "7/96/2466",
+      "date": "1396/10/17",
+      "topic": "جعل سند عادی دارای اعتبار اثباتی سند رسمی موضوع ماده 1291 قانون مدنی",
+      "holding": "اعتبار اثباتی سند عادی ماهیت و مرجع صدور آن را رسمی نمی‌کند؛ جعل آن حسب فرض استعلام مشمول ماده 536 است.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; qavanin_link_referenced; issuer_original_pending"
+    },
+    {
+      "number": "7/1400/1013",
+      "date": "1400",
+      "topic": "تنظیم سند غیرواقعی در دفتر اسناد رسمی و معاونت کارمند دفترخانه",
+      "holding": "امضای عالمانه سند مجعول از سوی سردفتر می‌تواند مشمول ماده 533 باشد و کارمند فراهم‌کننده عالمانه مقدمات ثبت حسب مورد معاون جرم است.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; exact_day_not_confirmed; issuer_original_pending"
+    },
+    {
+      "number": "7/1400/547",
+      "date": "1400/05/19",
+      "topic": "تعدد جعل و استفاده از سند مجعول در ماده 97 قانون مجازات جرایم نیروهای مسلح",
+      "holding": "با استناد به رأی وحدت رویه 624، جعل و استفاده مستقل‌اند و قواعد تعدد مادی ماده 134 اصلاحی 1399 اعمال می‌شود؛ نظریه ناظر به قانون خاص نیروهای مسلح است.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/4288",
+      "date": "1386/06/30",
+      "topic": "امکان ارتکاب جعل مفادی موضوع ماده 534 توسط اشخاص غیردولتی شاغل در وظایف تنظیم اسناد",
+      "holding": "اشخاص عادی به صرف وصف شخصی مشمول ماده 534 نیستند؛ اشخاص غیردولتی دارای نقش شغلی خاص در تحریر اسناد رسمی ممکن است حسب مورد مشمول شوند.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
     }
   ],
   "analysis_checklist": [
@@ -390,6 +447,48 @@
       "url": "https://hoghogh.ai/advisory-opinions/a-e85f6072",
       "type": "secondary_legal_database",
       "note": "تعدد کلاهبرداری سنتی و رایانه‌ای"
+    },
+    {
+      "id": "unity-624-forgery-use",
+      "url": "https://asbahi-lawyer.ir/vahdat/رای-وحدت-رویه-شماره-624-مورخ-1377-01-18/",
+      "type": "secondary_legal_database",
+      "note": "متن رأی وحدت رویه 624؛ اشاره به روزنامه رسمی 15563 مورخ 1377/05/14؛ تصویر رسمی در انتظار"
+    },
+    {
+      "id": "unity-1188-forgery-use",
+      "url": "https://law-ir.ir/votes-precedents/cat/924/",
+      "type": "secondary_legal_database",
+      "note": "بازنشر رأی هیأت عمومی شماره 1188 مورخ 1336/03/30؛ طبقه‌بندی نهایی نیازمند مقابله رسمی"
+    },
+    {
+      "id": "advisory-7-1405-167",
+      "url": "https://dadyar.org/library/advisory-opinions/7-1405-167-1405-05-20",
+      "type": "secondary_legal_database",
+      "note": "متن کامل نظریه 7/1405/167 با شماره پرونده و تاریخ"
+    },
+    {
+      "id": "advisory-1450-99-7",
+      "url": "https://amagestate.com/legal/forgery-collusion-property-fraud/",
+      "type": "secondary_legal_database",
+      "note": "نظریه 1450/99/7 درباره تاریخ غیرواقعی و قصد تقلب"
+    },
+    {
+      "id": "advisory-7-96-2466",
+      "url": "https://amagestate.com/legal/official-and-informal-deed-opinion/",
+      "type": "secondary_legal_database",
+      "note": "نظریه 7/96/2466 درباره سند عادی و ماده 1291 قانون مدنی"
+    },
+    {
+      "id": "advisory-7-1400-1013",
+      "url": "https://hoshyarvakil.ir/opinion/7-1400-1013/",
+      "type": "secondary_legal_database",
+      "note": "نظریه 7/1400/1013 درباره سردفتر و معاونت کارمند دفترخانه"
+    },
+    {
+      "id": "advisory-7-1400-547",
+      "url": "https://hoshyarvakil.ir/opinion/7-1400-547/",
+      "type": "secondary_legal_database",
+      "note": "نظریه 7/1400/547 درباره تعدد جعل و استفاده در قانون جرایم نیروهای مسلح"
     }
   ],
   "verification": {
@@ -408,10 +507,12 @@
       "افترا و نشر اکاذیب",
       "انتقال مال غیر و تعیین کیفر",
       "تعدد کلاهبرداری و جرایم در حکم کلاهبرداری",
-      "رابطه امانی و خیانت در امانت"
+      "رابطه امانی و خیانت در امانت",
+      "استقلال جعل و استفاده",
+      "جعل معنوی و اسناد رسمی و عادی"
     ],
     "verified_unity_precedents_added": 0,
-    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification."
+    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution."
   },
   "topic_distinctions": [
     {
@@ -444,6 +545,17 @@
         "Unity Precedent 594 was added with official-copy verification pending.",
         "Advisory Opinions 7/1401/625, 7/1401/1348, 7/1400/411, 7/1400/1611, 7/1404/170 and 7/1403/332 were added as non-binding opinions with issuer-original verification pending.",
         "The apparent conflict between 7/1403/752 and 7/1403/332 was reviewed; the available full secondary text indicates consistency on the central temporal rule."
+      ]
+    },
+    {
+      "phase": 28,
+      "date": "2026-12-04",
+      "title": "بانک موضوعی جعل و استفاده از سند مجعول",
+      "notes": [
+        "Added Unity Precedent 624 with its scope expressly limited to the Armed Forces Crimes Act provisions at issue; official Gazette image pending.",
+        "Recorded historical General Assembly ruling 1188 as a cautious research lead pending official classification verification.",
+        "Added six non-binding advisory opinions on independent use, forged dates, private deeds with evidentiary force, notarial records, and multiplicity.",
+        "Added a practical proof checklist for document classification, fraudulent intent, potential harm, knowledge, use, expert evidence and temporal law."
       ]
     }
   ]
