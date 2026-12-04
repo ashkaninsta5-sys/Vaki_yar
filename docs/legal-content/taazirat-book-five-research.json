@@ -1,6 +1,6 @@
 {
   "title": "پرونده پژوهشی کتاب پنجم قانون مجازات اسلامی: تعزیرات و مجازات‌های بازدارنده",
-  "phase": 37,
+  "phase": 38,
   "law": {
     "name": "کتاب پنجم قانون مجازات اسلامی (تعزیرات و مجازات‌های بازدارنده)",
     "adoption_date": "1375/03/02",
@@ -85,6 +85,38 @@
         "لزوم مجوز کتبی وزارت بهداشت و وصیت بیمار یا موافقت ولی میت"
       ],
       "verification": "secondary_text_checked; official_gazette_copy_pending"
+    },
+    {
+      "name": "قانون مدیریت پسماندها",
+      "date": "1383/02/20",
+      "effects": [
+        "طبقه‌بندی پسماند در ماده 2",
+        "مسئولیت مدیریت اجرایی و تولیدکننده در ماده 7",
+        "ممنوعیت‌های پسماند پزشکی و ویژه در مواد 13 تا 15",
+        "ضمانت اجراها، پاکسازی و جبران خسارت در مواد 16 تا 20",
+        "اصلاح ماده 16 در 1403/03/30 و تعدیل جریمه‌ها در مصوبه 1403/04/04"
+      ],
+      "verification": "secondary_text_checked; Official_Gazette_and_national_database_confirmation_pending"
+    },
+    {
+      "name": "قانون هوای پاک",
+      "date": "1396/04/25",
+      "effects": [
+        "الزامات واحدهای آلاینده و رفع آلودگی در مواد 12 تا 17",
+        "ممنوعیت‌های پسماندسوزی و انباشت در ماده 20",
+        "آلودگی صوتی در ماده 29 با اصلاح تبصره 1 در 1403/03/02",
+        "پایش امواج و پرتوها و سازوکار رسیدگی در مواد 30 تا 32"
+      ],
+      "verification": "secondary_consolidated_text_checked; official_confirmation_pending"
+    },
+    {
+      "name": "قانون مواد خوردنی و آشامیدنی و آرایشی و بهداشتی",
+      "date": "1346",
+      "effects": [
+        "ماده 13 و آیین‌نامه اجرایی درباره بازرسی مراکز تولید، توزیع و عرضه و ارجاع تخلفات بهداشتی",
+        "پیوند با ماده 688 تعزیرات در تهدید علیه بهداشت عمومی"
+      ],
+      "verification": "secondary_text_and_opinion_checked; full_amendment_history_official_confirmation_pending"
     }
   ],
   "sections": [
@@ -252,6 +284,25 @@
         "مسئولیت کیفری اشخاص حقوقی",
         "ضبط اموال و حمایت از بزه‌دیده"
       ]
+    },
+    {
+      "id": "public_health_environment_food_safety",
+      "title": "جرایم علیه بهداشت عمومی، محیط زیست، پسماند و ایمنی مواد غذایی",
+      "articles": [
+        "Taazirat 688-689",
+        "Waste Management Act 2,7,13-20",
+        "Clean Air Act 12-17,20,29-32",
+        "Food and Beverage Act 13"
+      ],
+      "topics": [
+        "تهدید علیه بهداشت عمومی",
+        "آلودگی آب، هوا و خاک",
+        "پسماند پزشکی و ویژه",
+        "پاکسازی و جبران خسارت",
+        "آلودگی صوتی",
+        "ایمنی مواد غذایی",
+        "اعلام جرم و سمت شاکی"
+      ]
     }
   ],
   "amendment_alerts": [
@@ -274,6 +325,22 @@
         "104"
       ],
       "note": "کلاهبرداری، انتقال مال غیر، جرایم در حکم کلاهبرداری و سرقت‌های مواد 656،657،661 و 665 از عبارت قابل‌گذشت ماده 104 حذف شده‌اند. اثر زمانی بر پرونده‌های سابق نیازمند تحلیل مستقل است."
+    },
+    {
+      "law": "قانون مدیریت پسماندها",
+      "date": "1403/03/30 و 1403/04/04",
+      "provisions": [
+        "16"
+      ],
+      "note": "ماده 16 اصلاح و مبالغ جریمه با مصوبه هیأت وزیران مورخ 1403/04/04 تعدیل شده‌اند؛ ارقام اولیه قانون 1383 بدون کنترل تعدیل نباید اعمال شوند."
+    },
+    {
+      "law": "قانون هوای پاک",
+      "date": "1403/03/02",
+      "provisions": [
+        "29"
+      ],
+      "note": "تبصره 1 ماده 29 درباره جریمه آلودگی صوتی وسایل نقلیه اصلاح شده است."
     }
   ],
   "key_articles": [
@@ -456,6 +523,26 @@
       "articles": "Organ Transplant Act 1379",
       "topic": "پیوند اعضای متوفی و مرگ مغزی با مجوز و رضایت قانونی",
       "verification": "secondary_text_checked"
+    },
+    {
+      "articles": "688-689",
+      "topic": "تهدید علیه بهداشت عمومی، آلودگی محیط زیست و نتایج صدمه‌بار",
+      "verification": "secondary_text_checked; official_gazette_image_pending"
+    },
+    {
+      "articles": "Waste Management Act 2,7,13-20",
+      "topic": "طبقه‌بندی پسماند، مسئولیت تولیدکننده، پسماند پزشکی، جریمه و پاکسازی",
+      "verification": "secondary_consolidated_text_checked; official_amendment_and_fine_schedule_pending"
+    },
+    {
+      "articles": "Clean Air Act 12-17,20,29-32",
+      "topic": "آلودگی صنعتی، بازرسی، پسماندسوزی، آلودگی صوتی و رسیدگی تخصصی",
+      "verification": "secondary_consolidated_text_checked; official_confirmation_pending"
+    },
+    {
+      "articles": "Food and Beverage Act 13",
+      "topic": "بازرسی و ارجاع تخلفات بهداشتی مراکز تولید و عرضه",
+      "verification": "cross_reference_only; full_current_consolidation_pending"
     }
   ],
   "precedents": [
@@ -943,6 +1030,30 @@
       "holding": "ماده 143 و مواد 20 قانون مجازات اسلامی و تشریفات مواد 688 تا 696 آیین دادرسی کیفری اعمال می‌شود؛ نماینده برای دفاع از شخص حقوقی حاضر می‌شود و بدون اتهام مستقل نمی‌توان او را متهم دانست؛ نظریه درباره دیه و مسئولیت ساختاری نیز تفکیک می‌کند.",
       "binding": false,
       "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/1403/735",
+      "date": "1403/10/09",
+      "topic": "بوی تعفن شدید واحد صنعتی، دامداری، مرغداری و محوطه کشاورزی و انطباق احتمالی با ماده 688",
+      "holding": "تشخیص جرم و عنوان آن با مرجع قضایی است؛ انطباق با ماده 688 پس از اعلام شکایت و اخذ نظر مراجع تخصصی مربوط احراز می‌شود.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_site; issuer_original_pending"
+    },
+    {
+      "number": "7/98/947",
+      "date": "1398/06/26",
+      "topic": "سمت مراجع تخصصی در اعلام جرم ماده 688 و حق اعتراض؛ نیز تعدد تخریب و تصرف عدوانی",
+      "holding": "مراجع مذکور در تبصره 1 ماده 688 در فرض اعلام جرم به حکم وظیفه قانونی، اعلام‌کننده جرم‌اند نه شاکی خصوصی؛ صرف این سمت حق اعتراض شاکی به قرار منع تعقیب ایجاد نمی‌کند. نظریه تخریب و تصرف عدوانی را اصولاً دو عنوان مستقل می‌داند و حالت عمل واحد با نتایج متعدد را تابع قواعد تعدد تحلیل می‌کند.",
+      "binding": false,
+      "source_status": "full_text_or_substantive_text_seen_on_secondary_sources; issuer_original_pending"
+    },
+    {
+      "number": "7/1404/264",
+      "date": "1404/06/12",
+      "topic": "هزینه شکایت کیفری وزارت بهداشت و دانشگاه علوم پزشکی در اعلام جرم ناشی از وظیفه قانونی",
+      "holding": "در اعلام جرم ناشی از تکلیف نظارتی ماده 13 قانون مواد خوردنی و آشامیدنی و ماده 688، وزارت بهداشت و دانشگاه علوم پزشکی اعلام‌کننده جرم‌اند نه شاکی؛ هزینه شکایت کیفری ماده 559 آیین دادرسی کیفری در این فرض موضوعیت ندارد و تشخیص سمت با قاضی رسیدگی‌کننده است.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_site; issuer_original_pending"
     }
   ],
   "analysis_checklist": [
@@ -964,7 +1075,15 @@
     "در پرونده قاچاق انسان، عناصر ماده 1 و فروض ماده 2 قانون 1383 را از تسهیل عبور غیرمجاز مهاجران تفکیک کنید.",
     "در پرونده طفل یا نوجوان، مواد 10 تا 13 و 22 قانون حمایت از اطفال و نوجوانان و محرمانگی مواد 17 تا 19 را بررسی کنید.",
     "در انتساب جرم به شخص حقوقی، ماده 143، مواد 20 تا 22 و تشریفات 688 تا 696 آیین دادرسی کیفری را رعایت کنید.",
-    "تبصره‌های منسوخ ماده 3 قانون قاچاق انسان را اعمال نکنید و شروع به جرم/معاونت را با قوانین جاری بسنجید."
+    "تبصره‌های منسوخ ماده 3 قانون قاچاق انسان را اعمال نکنید و شروع به جرم/معاونت را با قوانین جاری بسنجید.",
+    "تعیین نوع پسماند و مسئولیت تولیدکننده، متصدی حمل و دفع",
+    "اخذ نظر تخصصی مرجع صالح و تفکیک آن از احراز قضایی جرم",
+    "نمونه‌برداری معتبر، صلاحیت آزمایشگاه و زنجیره نگهداری نمونه",
+    "تطبیق نتایج با حدود مجاز و استاندارد لازم‌الاجرا در تاریخ رفتار",
+    "بررسی اخطار، ابلاغ، مهلت رفع آلودگی و علم مسئول مربوط",
+    "تفکیک جریمه، هزینه پاکسازی، خسارت خصوصی و مسئولیت کیفری",
+    "تعیین سمت دستگاه دولتی به‌عنوان اعلام‌کننده جرم یا شاکی",
+    "کنترل اصلاح ماده 16 قانون مدیریت پسماندها و تعدیل جریمه‌ها در 1403"
   ],
   "sources": [
     {
@@ -1428,6 +1547,42 @@
       "url": "https://asbahi-lawyer.ir/nazariyeh/نظریه-مشورتی-شماره-۷-۱۴۰۲-۷۱۶-مورخ-۱۴۰۲/",
       "type": "secondary_legal_database",
       "note": "نظریه 7/1402/716 درباره مسئولیت شخص حقوقی و نماینده"
+    },
+    {
+      "id": "taazirat-688",
+      "url": "https://dadrahnama.ir/law/4/madde/688?aid=1816",
+      "type": "secondary_legal_database",
+      "note": "متن ماده 688 و تبصره‌های مربوط به تهدید علیه بهداشت عمومی و آلودگی محیط زیست"
+    },
+    {
+      "id": "waste-management-law",
+      "url": "https://www.irancodify.com/b/%D9%82%D8%A7%D9%86%D9%88%D9%86_%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA_%D9%BE%D8%B3%D9%85%D8%A7%D9%86%D8%AF%D9%87%D8%A7_%D9%85%D8%B5%D9%88%D8%A8_1383-02-20",
+      "type": "secondary_legal_database",
+      "note": "قانون مدیریت پسماندها و متن اصلاحی ماده 16"
+    },
+    {
+      "id": "clean-air-law",
+      "url": "https://law-ir.ir/law/cat/1902/",
+      "type": "secondary_legal_database",
+      "note": "قانون هوای پاک و مواد 12 تا 20 و 29 تا 32"
+    },
+    {
+      "id": "opinion-7-1403-735",
+      "url": "https://haghkhah.com/?p=34177",
+      "type": "secondary_advisory_opinion_database",
+      "note": "متن نظریه مشورتی 7/1403/735"
+    },
+    {
+      "id": "opinion-7-98-947",
+      "url": "https://amagestate.com/legal/crime-report-cumulative-trespass-damage/",
+      "type": "secondary_advisory_opinion_database",
+      "note": "نظریه مشورتی 7/98/947 درباره اعلام‌کننده جرم و ماده 688"
+    },
+    {
+      "id": "opinion-7-1404-264",
+      "url": "https://hoghogh.ai/advisory-opinions/a-a684f467",
+      "type": "secondary_advisory_opinion_database",
+      "note": "متن نظریه مشورتی 7/1404/264 درباره هزینه اعلام جرم بهداشتی"
     }
   ],
   "verification": {
@@ -1504,10 +1659,14 @@
       "قاچاق اعضای طفل ماده 13 قانون 1399",
       "مسئولیت کیفری شخص حقوقی مواد 20 تا 22 و 143",
       "تشریفات رسیدگی به اتهام شخص حقوقی مواد 688 تا 696 آیین دادرسی کیفری",
-      "نسخ تبصره‌های ماده 3 قانون قاچاق انسان"
+      "نسخ تبصره‌های ماده 3 قانون قاچاق انسان",
+      "تهدید علیه بهداشت عمومی و آلودگی محیط زیست ماده 688",
+      "قانون مدیریت پسماندها و ضمانت اجراهای مواد 13 تا 20",
+      "قانون هوای پاک و جرایم آلودگی صنعتی و صوتی",
+      "ایمنی مواد غذایی و نقش اعلامی وزارت بهداشت"
     ],
     "verified_unity_precedents_added": 10,
-    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back. Phase 33: Unity Precedents 736 and 785 added; 676 retained as a historical, non-general current-jurisdiction reference. Advisory Opinion 7/1401/395 added. Official Gazette copies remain pending. Phase 34: Added two advisory opinions (7/1401/1308 and 7/99/1494). Selected branch-level decisions are separately identified as non-binding. No new Unity Precedent was added because none was verified as directly relevant. Phase 35: Added Advisory Opinions 7/1403/694 and 7/1401/70 as non-binding secondary-source records. No Unity Precedent added; official issuer copies remain pending. Phase 36: Added Unity Precedents 738, 772, 783 and 846. The 846 holding separates sentencing-stage mitigation from post-judgment correctional/leniency institutions. Added four non-binding advisory opinions; issuer originals and Gazette copies remain pending. Phase 37: No Unity Precedent added; no directly relevant and verifiable holding was established. Four non-binding advisory opinions on corporate liability and procedure were added with issuer-original verification pending."
+    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back. Phase 33: Unity Precedents 736 and 785 added; 676 retained as a historical, non-general current-jurisdiction reference. Advisory Opinion 7/1401/395 added. Official Gazette copies remain pending. Phase 34: Added two advisory opinions (7/1401/1308 and 7/99/1494). Selected branch-level decisions are separately identified as non-binding. No new Unity Precedent was added because none was verified as directly relevant. Phase 35: Added Advisory Opinions 7/1403/694 and 7/1401/70 as non-binding secondary-source records. No Unity Precedent added; official issuer copies remain pending. Phase 36: Added Unity Precedents 738, 772, 783 and 846. The 846 holding separates sentencing-stage mitigation from post-judgment correctional/leniency institutions. Added four non-binding advisory opinions; issuer originals and Gazette copies remain pending. Phase 37: No Unity Precedent added; no directly relevant and verifiable holding was established. Four non-binding advisory opinions on corporate liability and procedure were added with issuer-original verification pending. Phase 38: no Unity Precedent added; no directly relevant binding holding with sufficiently verified identity and text was established. Three non-binding advisory opinions 7/1403/735, 7/98/947 and 7/1404/264 were added; issuer originals remain pending."
   },
   "topic_distinctions": [
     {
@@ -1709,6 +1868,26 @@
     {
       "topic": "تبصره‌های منسوخ ماده 3 قانون قاچاق انسان",
       "elements": "تبصره 1 با بند 2 ماده 51 قانون حمایت از اطفال و نوجوانان و تبصره‌های 2 و 3 با ماده 115 قانون کاهش مجازات حبس تعزیری نسخ شده‌اند."
+    },
+    {
+      "topic": "ماده 688 در برابر قانون خاص بهداشت یا محیط زیست",
+      "elements": "ابتدا قانون خاص و مجازات شدیدتر یا عناصر ویژه آن بررسی شود؛ ماده 688 جایگزین خودکار مقررات خاص نیست."
+    },
+    {
+      "topic": "تشخیص فنی در برابر احراز قضایی",
+      "elements": "مرجع تخصصی درباره ماهیت فنی آلودگی یا خطر نظر می‌دهد؛ تحقق جرم و مسئولیت کیفری با مرجع قضایی است."
+    },
+    {
+      "topic": "اعلام‌کننده جرم در برابر شاکی خصوصی",
+      "elements": "وظیفه قانونی گزارش‌دهی به‌خودی‌خود سمت شاکی و حق اعتراض به تصمیم قضایی ایجاد نمی‌کند."
+    },
+    {
+      "topic": "پسماند پزشکی در برابر پسماند عادی",
+      "elements": "طبقه‌بندی پسماند بر مسئولیت تولیدکننده، حمل، دفع و ضمانت اجرا اثر می‌گذارد."
+    },
+    {
+      "topic": "جریمه، پاکسازی و جبران خسارت",
+      "elements": "جریمه به نفع دولت، هزینه رفع آلودگی، خسارت خصوصی و مسئولیت کیفری عناوین مستقل‌اند."
     }
   ],
   "phase_notes": [
@@ -1838,6 +2017,18 @@
         "Added four non-binding advisory opinions on corporate criminal liability and procedure.",
         "Distinguished human trafficking from migrant smuggling, child sale and organ donation after death/confirmed brain death.",
         "No Unity Precedent was added because no directly relevant, verified holding was established."
+      ]
+    },
+    {
+      "phase": 38,
+      "date": "2026-12-04",
+      "title": "جرایم علیه بهداشت عمومی، محیط زیست، پسماند و ایمنی مواد غذایی",
+      "notes": [
+        "Mapped Taazirat Article 688 and the distinction between technical agency assessment and judicial determination.",
+        "Mapped Waste Management Act 1383 and 1403 adjustment of Article 16 fines.",
+        "Mapped Clean Air Act 1396, including Article 20 and 1403 amendment to Article 29.",
+        "Added three non-binding advisory opinions: 7/1403/735, 7/98/947 and 7/1404/264.",
+        "No Unity Precedent added because no directly relevant, sufficiently verified binding holding was established; official confirmation remains pending."
       ]
     }
   ]
