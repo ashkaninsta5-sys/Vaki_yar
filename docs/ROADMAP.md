@@ -624,3 +624,12 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Map Child and Adolescent Protection Act 1399 Articles 17–22, including identity and privacy protections.
 - [x] Distinguish harassment, threat, extortion, coercion to sign documents, professional secrecy and non-consensual publication.
 - [ ] Obtain official issuer copies and Gazette consolidation; expand verified case-law research.
+
+
+### Phase 36 — Narcotics, psychotropic substances and precursors — 2026-12-04
+- [x] Map the Anti-Narcotics Law 1367/1376 and key amendments, including Article 45 added in 1396.
+- [x] Add Unity Precedents 738, 772, 783 and 846 on multiplicity, Article 442 reduction, Article 45 reduction basis and sentencing-stage mitigation.
+- [x] Add Advisory Opinions 7/96/3094, 7/96/2859, 7/99/1841 and 7/1402/231.
+- [x] Distinguish narcotics, non-pharmaceutical industrial psychotropics, precursors, paraphernalia, proceeds and instrumentalities for confiscation analysis.
+- [x] Map court jurisdiction, sentencing proportionality, recidivism, electronic monitoring, treatment and evidentiary chain of custody.
+- [ ] Obtain official Gazette/issuer-original copies and complete article-by-article consolidation.
