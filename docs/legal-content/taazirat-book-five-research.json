@@ -1,6 +1,6 @@
 {
   "title": "پرونده پژوهشی کتاب پنجم قانون مجازات اسلامی: تعزیرات و مجازات‌های بازدارنده",
-  "phase": 29,
+  "phase": 30,
   "law": {
     "name": "کتاب پنجم قانون مجازات اسلامی (تعزیرات و مجازات‌های بازدارنده)",
     "adoption_date": "1375/03/02",
@@ -267,6 +267,16 @@
       "holding": "استفاده از سند مجعول عملی مستقل از جعل است و حتی اگر جاعل شخصاً استفاده کند، دو بزه جداگانه تحقق می‌یابد؛ رأی در چارچوب قانون خاص جرایم نیروهای مسلح صادر شده است.",
       "binding": true,
       "source_status": "full_text_reproduced_on_multiple_secondary_legal_databases; Official_Gazette_no_15563_1377-05-14_referenced; official_image_pending"
+    },
+    {
+      "number": "808",
+      "date": "1399/12/05",
+      "court": "هیأت عمومی دیوان عالی کشور",
+      "topic": "قابلیت فرجام آرای جنایات عمدی علیه تمامیت جسمانی در فرض تعدد صدمات از یک مرتکب و مجموع دیات نصف دیه کامل یا بیشتر",
+      "holding": "اطلاق ماده ۴۲۸ قانون آیین دادرسی کیفری شامل آرای مربوط به صدمات متعدد عمدی واردشده از سوی یک شخص نسبت به دیگری است، مشروط بر اینکه مجموع دیات متعلقه به نصف دیه کامل یا بیشتر برسد.",
+      "binding": true,
+      "source_status": "full_text_seen_on_multiple_secondary_legal_databases; official_gazette_or_official_database_copy_pending",
+      "scope_note": "رأی ناظر به قابلیت فرجام‌خواهی است و قاعده ماهوی درباره احراز عمد، قصاص یا محاسبه اصل دیه وضع نمی‌کند."
     }
   ],
   "advisory_opinions": [
@@ -413,6 +423,30 @@
       "holding": "تهدید موضوع بند الف ماده 126 از حیث دامنه محدود به مصادیق ماده 669 نیست؛ تهدید مؤثر در سوق دادن شخص به ارتکاب جرم، با احراز رابطه تأثیر، می‌تواند از مصادیق معاونت باشد.",
       "binding": false,
       "source_status": "full_text_seen_on_secondary_legal_site; exact_issue_date_and_issuer_original_pending"
+    },
+    {
+      "number": "7/1400/1104",
+      "date": "1400/10/26",
+      "topic": "قصاص عضو در صورت مطالبه مجنی‌علیه و منع تبدیل یک‌جانبه به دیه در صورت وجود شرایط قانونی",
+      "holding": "در جنایت عمدی بر عضو، با درخواست قصاص و وجود شرایط قانونی، دادگاه باید حکم قصاص صادر کند؛ تبدیل به دیه بدون توافق طرفین مجاز نیست و مصالحه می‌تواند مبنای تبدیل باشد.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/99/1283",
+      "date": "1399/09/15",
+      "topic": "اثبات جرح با قسامه، مطالبه دیه و امکان تعزیر ماده 614",
+      "holding": "نظر اکثریت کمیسیون، قسامه را در جنایت بر عضو موجب اثبات جنایت و دیه می‌داند نه قصاص؛ در صورت عمدی بودن و احراز شرایط ماده 614، جنبه عمومی قابل بررسی است. نظریه شامل نظر اقلیت مخالف نیز هست.",
+      "binding": false,
+      "source_status": "full_text_including_majority_and_minority_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/1403/196",
+      "date": "1403/03/26",
+      "topic": "صلاحیت دادگاه در جنایات عمدی علیه تمامیت جسمانی با دیه کمتر از نصف یا نصف و بیشتر و موارد قطع عضو",
+      "holding": "جنایت عمدی با دیه نصف یا بیشتر در صلاحیت کیفری یک و کمتر از نصف در صلاحیت کیفری دو است؛ جرایم دارای مجازات قانونی قطع عضو در صلاحیت کیفری یک‌اند؛ مرجع تجدیدنظر جنایات عمدی با دیه کمتر از نصف، دادگاه تجدیدنظر استان است.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
     }
   ],
   "analysis_checklist": [
@@ -571,6 +605,30 @@
       "url": "https://lawlex.ir/laws/mojazat/104",
       "type": "secondary_legal_database",
       "note": "بازنشر ماده 104 اصلاحی 1403/02/25؛ ماده 746 در فهرست احصایی نیست"
+    },
+    {
+      "id": "unity-precedent-808",
+      "url": "https://www.ekhtebar.ir/رای-وحدت-رویه-شماره-۸۰۸-۱۳۹۹-۱۲-۵-هیئت-ع/",
+      "type": "secondary_legal_database",
+      "note": "متن رأی وحدت رویه 808 درباره جمع دیات صدمات متعدد عمدی و قابلیت فرجام طبق ماده 428"
+    },
+    {
+      "id": "opinion-7-1400-1104",
+      "url": "https://asbahi-lawyer.ir/nazariyeh/نظریه-مشورتی-شماره-۷-۱-۱۴۰۰-۱۱۰۴-مورخ-۱۴۰/",
+      "type": "secondary_legal_database",
+      "note": "نظریه درباره قصاص عضو و عدم امکان تبدیل یک‌جانبه به دیه"
+    },
+    {
+      "id": "opinion-7-99-1283",
+      "url": "https://asbahi-lawyer.ir/nazariyeh/نظریه-مشورتی-شماره-۷-۹۹-۱۲۸۳-مورخ-۱۳۹۹-۰/",
+      "type": "secondary_legal_database",
+      "note": "نظریه درباره قسامه در جرح و جنبه عمومی ماده 614، شامل نظر اکثریت و اقلیت"
+    },
+    {
+      "id": "opinion-7-1403-196",
+      "url": "https://asbahi-lawyer.ir/nazariyeh/نظریه-مشورتی-شماره-۷-۱۴۰۳-۱۹۶-مورخ-۱۴۰۳/",
+      "type": "secondary_legal_database",
+      "note": "نظریه درباره صلاحیت کیفری یک و دو و قطع عضو"
     }
   ],
   "verification": {
@@ -596,10 +654,16 @@
       "افترا ماده 697",
       "نشر اکاذیب مواد 698 و 746",
       "هتک حیثیت و افشای محتوای خصوصی مواد 744 و 745",
-      "قابل گذشت بودن جرایم حیثیتی پس از اصلاح ماده 104 در 1403"
+      "قابل گذشت بودن جرایم حیثیتی پس از اصلاح ماده 104 در 1403",
+      "قتل عمد و شبه عمد",
+      "قصاص نفس و عضو",
+      "دیه و تداخل دیات",
+      "ضرب و جرح و ماده 614",
+      "منازعه ماده 615",
+      "صلاحیت و فرجام جنایات علیه تمامیت جسمانی"
     ],
-    "verified_unity_precedents_added": 0,
-    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged."
+    "verified_unity_precedents_added": 1,
+    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending."
   },
   "topic_distinctions": [
     {
@@ -633,6 +697,26 @@
     {
       "topic": "نشر اکاذیب رایانه‌ای ماده 746",
       "elements": "انتشار یا در دسترس‌گذاری اکاذیب از طریق سامانه رایانه‌ای/مخابراتی با قصد اضرار یا تشویش؛ ماده 104 اصلاحی 1403 آن را احصا نکرده و نظریه متأخر 7/1402/1092 غیرقابل گذشت می‌داند"
+    },
+    {
+      "topic": "اقسام جنایت و عمد",
+      "elements": "مواد 289 تا 293: تفکیک عمد، شبه‌عمد و خطای محض؛ در ماده 290 قصد، نوع رفتار، آگاهی و وضعیت خاص بزه‌دیده/زمان/مکان باید جداگانه تحلیل شود."
+    },
+    {
+      "topic": "قصاص عضو",
+      "elements": "ماده 386 و مواد 393 تا 401: با مطالبه و وجود شرایط، اصل قصاص است؛ تبدیل به دیه بدون توافق در موارد مقتضی مجاز نیست."
+    },
+    {
+      "topic": "دیه و تداخل",
+      "elements": "مواد 448 به بعد: نوع و محل صدمه، وحدت یا تعدد رفتار، اتصال جراحات و سرایت باید بررسی شود؛ تداخل خودکار فرض نمی‌شود."
+    },
+    {
+      "topic": "جنبه عمومی ضرب و جرح",
+      "elements": "مواد 612، 614 و 615 تعزیرات ارکان مستقل دارند و باید از قصاص/دیه و از یکدیگر تفکیک شوند."
+    },
+    {
+      "topic": "قابلیت فرجام صدمات متعدد",
+      "elements": "رأی وحدت رویه 808: در صدمات متعدد عمدی از یک مرتکب، مجموع دیات برای آستانه نصف دیه کامل ماده 428 سنجیده می‌شود؛ موضوع رأی شکلی و ناظر به فرجام است."
     }
   ],
   "phase_notes": [
@@ -667,6 +751,18 @@
         "Added older Advisory Opinion 7/1398/589 as conflicting authority on the complaint-based status of computer falsehood publication; current Article 104 (amended 1403/02/25) does not enumerate Article 746.",
         "Added Advisory Opinion 7/99/1990 distinguishing independent threat under Article 669 from threat as a mode of aiding/abetting under Article 126.",
         "No Unity Precedent was added because no directly relevant precedent was verified; official issuer copies and Gazette copies remain pending."
+      ]
+    },
+    {
+      "phase": 30,
+      "date": "2026-12-04",
+      "title": "Thematic criminal law research: crimes against persons and bodily integrity, homicide, qisas, assault and diyat",
+      "notes": [
+        "Mapped Islamic Penal Code 2013 Articles 289-293, 301-303, 373 onward, 386-401 and 448 onward, and Penal Code Book Five Articles 612, 614 and 615.",
+        "Added Unity Precedent 808 (1399/12/05) on cassation review where multiple intentional bodily injuries by one offender aggregate to at least half full diyah; its holding is procedural, not substantive.",
+        "Added non-binding Advisory Opinions 7/1400/1104, 7/99/1283 (including majority/minority views), and 7/1403/196.",
+        "Added practical checklist for intent classification, causation, medical-forensic proof, qisas conditions, diyah multiplicity/overlap, public aspects and jurisdiction.",
+        "Official Gazette and issuer-original verification remain pending; this is a research dossier, not an official consolidated text."
       ]
     }
   ]
