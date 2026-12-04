@@ -414,3 +414,15 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Verify Supreme Court unification precedents on transfer to third parties, change of business, eviction and business goodwill.
 - [ ] Confirm the official launch date of the Article 10 registration system before applying Article 1 of the 1403 registration law to a specific lease.
 - [ ] Add model pleadings and defenses after precedent research is complete.
+
+
+## Apartment ownership and building management dossier — 2026-12-04
+- [x] Add the Apartment Ownership Act (1343) and its executive regulation (1347) in a consolidated research dossier.
+- [x] Cover exclusive/common property, common expenses, assembly quorums, managers, insurance, transfer settlement, reconstruction and Article 10 bis collection procedures.
+- [x] Add practical treatment of parking, storage, balconies/terraces, nuisance and damage claims, subject to title and subdivision documents.
+- [x] Record Advisory Opinions 7/99/91 (1399/10/12) and 7/1401/1027 (1401/10/13), distinguishing the special enforcement route from direct judicial claims.
+- [ ] Collate all statutory amendments and the complete executive regulation against Official Gazette / national legislation sources.
+- [ ] Verify the full text and scope of Unification Precedent No. 12 dated 1360/03/16 before relying on it independently.
+- [ ] Expand verified case law on parking, storage, common areas and nuisance.
+- [ ] Reconcile current jurisdiction rules for claims concerning common expenses with the latest courts and dispute-resolution legislation.
+- [ ] Add model notices, registration enforcement applications, charge claims and common-area remedies.
