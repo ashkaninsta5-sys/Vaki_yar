@@ -665,3 +665,15 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Obtain Official Gazette/official collection copy of Unity Precedent 804 and verify the complete current texts of all mapped laws and amendments.
 - [ ] Verify the number and issuer-original text of the 1405 advisory opinion reported in the press about informed medical discharge; do not cite it as a numbered opinion until authenticated.
 - [ ] Expand verified advisory opinions on malpractice, prescription errors, medical causation, expert evidence, counterfeit medicines and medical-device offences.
+
+
+### Phase 40 — Financial institution supervision, certified auditors and insurance-sector liability — 2026-12-04
+- [x] Avoid duplication of tax crimes and economic/banking topics already covered in Phase 33; add only tax disciplinary cross-references.
+- [x] Map Central Bank Act 1402 Articles 21–26 on supervisory/disciplinary enforcement against regulated entities, managers and influential shareholders.
+- [x] Map Central Bank Act Articles 36–42 on monetary/banking crimes, unlicensed activity, knowingly providing services to unlicensed operators, advertising, false news, management qualification and suspicious-account controls.
+- [x] Map Certified Public Accountants Act 1372 and AML Executive Regulation Articles 42, 46 and 135 for audit and suspicious-transaction reporting duties.
+- [x] Map Central Insurance and Insurance Activities Act 1350 Articles 1–4 and 63–66, including director disqualification and conditional joint liability under Article 65.
+- [x] Add practical distinction matrix and evidence checklist for disciplinary, civil, administrative and criminal pathways.
+- [ ] Verify Official Gazette copies, effective dates, amendments and consolidated versions of the Central Bank Act, Certified Public Accountants Act and Insurance Act.
+- [ ] Verify the official publication date and consolidated text of 1404 amendments to the AML Executive Regulation.
+- [ ] Continue research for directly relevant verified Unity Precedents and issuer-original advisory opinions on audit/insurance-sector criminal liability.
