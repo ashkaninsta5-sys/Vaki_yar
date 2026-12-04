@@ -1,6 +1,6 @@
 {
   "title": "پرونده پژوهشی کتاب پنجم قانون مجازات اسلامی: تعزیرات و مجازات‌های بازدارنده",
-  "phase": 38,
+  "phase": 39,
   "law": {
     "name": "کتاب پنجم قانون مجازات اسلامی (تعزیرات و مجازات‌های بازدارنده)",
     "adoption_date": "1375/03/02",
@@ -8,7 +8,7 @@
     "official_consolidation_verified": false
   },
   "updated_at": "2026-12-04",
-  "status": "research_dossier_not_consolidated_official_text",
+  "status": "research_dossier_phase_39_added_official_consolidation_pending",
   "related_laws": [
     {
       "name": "قانون کاهش مجازات حبس تعزیری",
@@ -117,6 +117,42 @@
         "پیوند با ماده 688 تعزیرات در تهدید علیه بهداشت عمومی"
       ],
       "verification": "secondary_text_and_opinion_checked; full_amendment_history_official_confirmation_pending"
+    },
+    {
+      "name": "قانون سازمان نظام پزشکی جمهوری اسلامی ایران",
+      "date": "1383/08/16",
+      "effects": [
+        "مواد 28 تا 38: هیأت‌های انتظامی بدوی، تجدیدنظر و عالی؛ تخلف حرفه‌ای و سهل‌انگاری؛ سازوکار اعتراض و نظارت",
+        "تبصره 3 ماده 35: هیأت بدوی علاوه بر رسیدگی انتظامی، مرجع اظهارنظر کارشناسی و تخصصی به مراجع قضایی در جرایم شاغلان حرفه‌های پزشکی است"
+      ],
+      "verification": "secondary_text_checked_official_gazette_check_pending"
+    },
+    {
+      "name": "قانون مربوط به مقررات امور پزشکی و دارویی و مواد خوردنی و آشامیدنی",
+      "date": "1334/03/29",
+      "effects": [
+        "مواد 1 تا 3: مجوز تأسیس مؤسسات پزشکی، مسئول فنی و اشتغال حرفه‌ای بدون پروانه",
+        "اصلاحات و الحاقات بعدی به‌ویژه تبصره‌های ماده 3 و مقررات ساخت، ورود و توزیع دارو و تجهیزات پزشکی باید بر حسب تاریخ رفتار کنترل شود"
+      ],
+      "verification": "secondary_text_checked_amendments_and_current_penalties_require_official_consolidation"
+    },
+    {
+      "name": "قانون مسئولیت مدنی",
+      "date": "1339/02/07",
+      "effects": [
+        "مواد 1 و 2: مسئولیت جبران زیان ناشی از عمد یا بی‌احتیاطی و جبران خسارت مادی و معنوی",
+        "مواد 11 تا 14: تفکیک مسئولیت کارمند، اداره/مؤسسه، کارفرما و اجتماع اسباب؛ تطبیق با وضعیت استخدامی و ساختار مرکز درمانی"
+      ],
+      "verification": "secondary_text_checked_official_gazette_check_pending"
+    },
+    {
+      "name": "آیین‌نامه انتظامی رسیدگی به تخلفات صنفی و حرفه‌ای شاغلان حرفه‌های پزشکی و وابسته",
+      "date": "1378/04/30",
+      "effects": [
+        "مواد 1 تا 6 و 29 به بعد: دامنه اشخاص مشمول، تکالیف حرفه‌ای، منع سهل‌انگاری، محرمانگی و ضمانت اجراهای انتظامی",
+        "نسخه و اصلاحات لازم‌الاجرا در تاریخ تخلف باید با متن رسمی تطبیق شود"
+      ],
+      "verification": "secondary_text_checked_amendments_and_official_text_pending"
     }
   ],
   "sections": [
@@ -303,6 +339,28 @@
         "ایمنی مواد غذایی",
         "اعلام جرم و سمت شاکی"
       ]
+    },
+    {
+      "id": "medical_professional_liability_pharmaceutical_regulation",
+      "title": "مسئولیت حرفه‌ای پزشکی، قصور درمانی و تخلفات دارویی و تجهیزات پزشکی",
+      "articles": [
+        "Islamic Penal Code 1392: 145, 158, 289-295, 492, 495-497, 616",
+        "Medical Council Act 1383: 28-38",
+        "Medical and Pharmaceutical Affairs Act 1334: 1-3, 20 and amendments",
+        "Civil Liability Act 1339: 1-2, 10-14",
+        "Medical disciplinary regulation 1378: 1-6, 29+"
+      ],
+      "topics": [
+        "قصور و تقصیر پزشک و کادر درمان",
+        "برائت و رضایت آگاهانه بیمار",
+        "رابطه سببیت و تعدد عوامل درمانی",
+        "مسئولیت پزشک در دستور دارویی و درمانی",
+        "مسئولیت مدنی پزشک و مؤسسه درمانی",
+        "صلاحیت انتظامی نظام پزشکی و صلاحیت قضایی",
+        "فعالیت بدون پروانه و تأسیس مؤسسه غیرمجاز",
+        "ساخت، ورود، توزیع و عرضه غیرمجاز دارو و تجهیزات پزشکی",
+        "داروی تقلبی، فاسد یا تاریخ‌گذشته و مسئول فنی"
+      ]
     }
   ],
   "amendment_alerts": [
@@ -341,6 +399,18 @@
         "29"
       ],
       "note": "تبصره 1 ماده 29 درباره جریمه آلودگی صوتی وسایل نقلیه اصلاح شده است."
+    },
+    {
+      "law": "قانون مجازات اسلامی 1392 و مقررات مسئولیت حرفه‌ای پزشکی",
+      "articles": [
+        "145",
+        "158",
+        "492",
+        "495-497",
+        "616"
+      ],
+      "alert": "در هر پرونده باید نسخه لازم‌الاجرا در تاریخ درمان، موازین فنی رشته و زمان وقوع، وضعیت رضایت/برائت، تقصیر و رابطه سببیت احراز شود. برائت‌نامه کلی یا فرم چاپی، جایگزین اثبات آگاهی بیمار و رعایت موازین فنی نیست؛ رأی وحدت رویه 804 نیز فقط در محدوده جراحات ایجادشده در معالجات و شرایط رعایت مقررات پزشکی اعمال می‌شود.",
+      "verification": "legal_text_secondary_checked_official_gazette_and_current_regulatory_consolidation_pending"
     }
   ],
   "key_articles": [
@@ -543,6 +613,31 @@
       "articles": "Food and Beverage Act 13",
       "topic": "بازرسی و ارجاع تخلفات بهداشتی مراکز تولید و عرضه",
       "verification": "cross_reference_only; full_current_consolidation_pending"
+    },
+    {
+      "articles": "495-497 قانون مجازات اسلامی 1392",
+      "topic": "ضمان پزشک و دستور درمانی؛ برائت، موازین فنی و درمان ضروری",
+      "verification": "article_text_secondary_checked_official_gazette_check_pending"
+    },
+    {
+      "articles": "492، 145، 158، 289-295 و 616 قانون مجازات اسلامی 1392",
+      "topic": "رابطه سببیت، تقصیر، عوامل متعدد و جنایت ناشی از بی‌احتیاطی",
+      "verification": "article_by_article_review_pending"
+    },
+    {
+      "articles": "28-38 قانون سازمان نظام پزشکی 1383",
+      "topic": "صلاحیت هیأت‌های انتظامی و نقش کارشناسی نظام پزشکی در پرونده قضایی",
+      "verification": "secondary_text_checked_official_gazette_check_pending"
+    },
+    {
+      "articles": "1-3 و 20 قانون مقررات امور پزشکی و دارویی 1334 و اصلاحات",
+      "topic": "پروانه مؤسسه، مسئول فنی، اشتغال بدون مجوز و تنظیم‌گری دارو و تجهیزات",
+      "verification": "amendment_by_amendment_official_consolidation_pending"
+    },
+    {
+      "articles": "1-2 و 11-14 قانون مسئولیت مدنی 1339",
+      "topic": "جبران خسارت مادی و معنوی، مسئولیت کارمند، مؤسسه و کارفرما",
+      "verification": "secondary_text_checked_official_gazette_check_pending"
     }
   ],
   "precedents": [
@@ -668,6 +763,15 @@
       "holding": "ممنوعیت تبصره ماده ۴۵ نسبت به نهادهای ارفاقی مانند تعلیق و آزادی مشروط ناظر به مرحله اجرای حکم است و مانع تخفیف مجازات در مرحله صدور حکم نیست.",
       "binding": true,
       "source_status": "full_text_seen_on_secondary_legal_database; official_gazette_copy_pending"
+    },
+    {
+      "number": "804",
+      "date": "1399/10/02",
+      "court": "هیأت عمومی دیوان عالی کشور",
+      "topic": "مسئولیت پزشک و پرستار در برابر جراحات ایجادشده در فرایند درمان و عدم انتساب جراحت درمانیِ متعارف به واردکننده صدمه اولیه",
+      "holding": "جراحات ایجادشده در معالجات پزشکی به رفتار واردکننده صدمه اولیه مستند نمی‌شود تا وی از این جهت ضامن دیه یا ارش باشد؛ معالجه‌کننده اعم از پزشک یا پرستار نیز در صورت رعایت مقررات پزشکی و موازین قانونی، مسئول پرداخت دیه یا ارش جراحات درمانی نیست. رأی ناظر به همین فرض و مشروط به رعایت مقررات و موازین است و مصونیت عام برای هر نتیجه نامطلوب درمان ایجاد نمی‌کند.",
+      "binding": true,
+      "source_status": "full_text_seen_on_multiple_secondary_legal_databases; official_gazette_image_pending"
     }
   ],
   "advisory_opinions": [
@@ -1054,6 +1158,14 @@
       "holding": "در اعلام جرم ناشی از تکلیف نظارتی ماده 13 قانون مواد خوردنی و آشامیدنی و ماده 688، وزارت بهداشت و دانشگاه علوم پزشکی اعلام‌کننده جرم‌اند نه شاکی؛ هزینه شکایت کیفری ماده 559 آیین دادرسی کیفری در این فرض موضوعیت ندارد و تشخیص سمت با قاضی رسیدگی‌کننده است.",
       "binding": false,
       "source_status": "full_text_seen_on_secondary_legal_site; issuer_original_pending"
+    },
+    {
+      "number": "UNVERIFIED-1405-12-02",
+      "date": "1405/09/11",
+      "topic": "حدود برائت‌نامه کلی و ضرورت آگاهی بیمار از عوارض و خطرات مشخص درمان",
+      "holding": "گزارش خبری منتشرشده از نظریه اداره کل حقوقی قوه قضاییه می‌گوید برائت باید آگاهانه و با اطلاع بیمار از جوانب، عواقب و خطرات احتمالی اقدام درمانی اخذ شود و صرف برائت کلی تعیین‌کننده مسئولیت نیست؛ معیار عدم ضمان همچنان نبود قصور یا تقصیر در علم و عمل مطابق ماده 495 است. چون شماره نظریه و متن کامل صادره در منبع قابل دسترس احراز نشد، این مورد فقط سرنخ پژوهشی است و نباید به‌عنوان نظریه شماره‌دار استناد شود.",
+      "binding": false,
+      "source_status": "news_report_only; opinion_number_and_issuer_original_unverified"
     }
   ],
   "analysis_checklist": [
@@ -1083,7 +1195,19 @@
     "بررسی اخطار، ابلاغ، مهلت رفع آلودگی و علم مسئول مربوط",
     "تفکیک جریمه، هزینه پاکسازی، خسارت خصوصی و مسئولیت کیفری",
     "تعیین سمت دستگاه دولتی به‌عنوان اعلام‌کننده جرم یا شاکی",
-    "کنترل اصلاح ماده 16 قانون مدیریت پسماندها و تعدیل جریمه‌ها در 1403"
+    "کنترل اصلاح ماده 16 قانون مدیریت پسماندها و تعدیل جریمه‌ها در 1403",
+    "نوع اقدام درمانی، رشته تخصصی، استاندارد علمی و دستورالعمل لازم‌الاجرا در زمان اقدام چیست؟",
+    "آیا زیان ناشی از خود بیماری/خطر ذاتی درمان است یا رفتار قابل انتساب پزشک، پرستار، داروساز، مرکز یا سازنده؟",
+    "قصور، بی‌احتیاطی، بی‌مبالاتی، عدم مهارت یا عدم رعایت نظامات با دلیل فنی مشخص احراز شده است؟",
+    "برائت و رضایت آگاهانه پیش از درمان اخذ شده و خطر مشخص و مؤثر برای تصمیم بیمار توضیح داده شده است؟",
+    "آیا فوریت درمان و عدم امکان تحصیل برائت، شرایط ماده 497 را فراهم می‌کند؟",
+    "در دستورات پزشک به پرستار یا بیمار، دستور دقیق، نحوه ابلاغ، امکان تشخیص اشتباه و تبصره 1 ماده 496 چه اثری دارد؟",
+    "رابطه سببیت با نظریه پزشکی قانونی، پرونده بالینی، شرح عمل، بیهوشی، آزمایش‌ها، داروها و توالی زمانی بررسی شده است؟",
+    "آیا چند عامل انسانی، سازمانی، دارویی یا تجهیزاتی در نتیجه دخیل‌اند و سهم انتساب هر یک چگونه تفکیک می‌شود؟",
+    "مسئولیت کیفری/دیه، جبران مدنی و تخلف انتظامی به‌عنوان مسیرهای متمایز و قابل اجتماعِ مشروط تحلیل شده‌اند؟",
+    "آیا مرکز درمانی مجوز معتبر، مسئول فنی واجد شرایط و تجهیزات/داروهای مجاز داشته است؟",
+    "در پرونده دارویی، نسخه، دوز، تداخل، زنجیره تأمین، شماره بچ، تاریخ انقضا، اصالت و شرایط نگهداری حفظ شده‌اند؟",
+    "آیا عنوان خاص مربوط به تولید، ورود، توزیع یا عرضه غیرمجاز دارو و تجهیزات پزشکی بر عنوان عمومی مقدم است؟"
   ],
   "sources": [
     {
@@ -1583,6 +1707,54 @@
       "url": "https://hoghogh.ai/advisory-opinions/a-a684f467",
       "type": "secondary_advisory_opinion_database",
       "note": "متن نظریه مشورتی 7/1404/264 درباره هزینه اعلام جرم بهداشتی"
+    },
+    {
+      "id": "unity-804-lawlex",
+      "url": "https://lawlex.ir/vahdat/vahdat-804",
+      "type": "secondary_legal_database",
+      "note": "متن رأی وحدت رویه 804 درباره جراحات درمانی و مواد 492، 495 و 496؛ نسخه روزنامه رسمی دریافت نشده"
+    },
+    {
+      "id": "unity-804-ekhtebar",
+      "url": "https://www.ekhtebar.ir/رای-وحدت-رویه-شماره-۸۰۴-۱۳۹۹-۱۰-۲-هیئت/",
+      "type": "secondary_legal_database",
+      "note": "متن و تحلیل رأی وحدت رویه 804؛ برای تطبیق متقابل"
+    },
+    {
+      "id": "ipc-495-ilo",
+      "url": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/103202/penal%20code.pdf",
+      "type": "international_legal_database_copy",
+      "note": "نسخه PDF قانون مجازات اسلامی؛ مواد 495 تا 497 و ادامه مواد"
+    },
+    {
+      "id": "medical-council-law",
+      "url": "https://law-ir.ir/law/cat/286/",
+      "type": "secondary_legal_database",
+      "note": "قانون سازمان نظام پزشکی، به‌ویژه مواد 28 تا 38"
+    },
+    {
+      "id": "medical-disciplinary-regulation",
+      "url": "https://hoghogh.ai/laws/آیین-نامه-انتظامی-رسیدگی-به-تخلفات-صنفی-و-حرفه-ای-شاغلین-حرفه-های-پزشکی-و-وابسته-در-سازمان-نظام-پزشکی-جمهوری-اسلامی-ایران-با-اصلاحات-و-الحاقات-بعدی/1",
+      "type": "secondary_legal_database",
+      "note": "آیین‌نامه انتظامی حرفه‌های پزشکی و وابسته، متن و اصلاحات منتشرشده"
+    },
+    {
+      "id": "medical-pharma-act",
+      "url": "https://law-ir.ir/law/cat/278/",
+      "type": "secondary_legal_database",
+      "note": "قانون مقررات امور پزشکی و دارویی و مواد خوردنی و آشامیدنی مصوب 1334 و اصلاحات"
+    },
+    {
+      "id": "civil-liability-law",
+      "url": "https://law-ir.ir/law/cat/1524/",
+      "type": "secondary_legal_database",
+      "note": "قانون مسئولیت مدنی 1339، به‌ویژه مواد 1، 2 و 11 تا 14"
+    },
+    {
+      "id": "medical-liability-news-lead",
+      "url": "https://www.tasnimnews.ir/fa/news/1405/09/11/3763636/پزشکان-نمی‌توانند-با-یک-برائت‌نامه-کلی-از-مسئولیت-فرار-کنند",
+      "type": "news_report",
+      "note": "گزارش خبری از نظریه مشورتی درباره برائت آگاهانه؛ شماره و متن کامل نظریه احراز نشده"
     }
   ],
   "verification": {
@@ -1590,7 +1762,10 @@
     "national_law_database_crosscheck": false,
     "full_text_transcription": false,
     "unity_precedents_verified": false,
-    "advisory_opinions_issuer_original_verified": false
+    "advisory_opinions_issuer_original_verified": false,
+    "phase_39_official_gazette_article_by_article": false,
+    "phase_39_unity_precedent_804_official_copy": false,
+    "phase_39_advisory_opinion_news_lead_number_unverified": true
   },
   "precedents_status": {
     "search_completed_for_topics": [
@@ -1663,10 +1838,16 @@
       "تهدید علیه بهداشت عمومی و آلودگی محیط زیست ماده 688",
       "قانون مدیریت پسماندها و ضمانت اجراهای مواد 13 تا 20",
       "قانون هوای پاک و جرایم آلودگی صنعتی و صوتی",
-      "ایمنی مواد غذایی و نقش اعلامی وزارت بهداشت"
+      "ایمنی مواد غذایی و نقش اعلامی وزارت بهداشت",
+      "قصور پزشکی و مسئولیت پزشک و پرستار مواد 495 تا 497",
+      "جراحات درمانی و رأی وحدت رویه 804",
+      "مسئولیت مدنی پزشک و مؤسسه درمانی",
+      "صلاحیت انتظامی نظام پزشکی و اظهارنظر کارشناسی قضایی",
+      "برائت‌نامه و رضایت آگاهانه بیمار",
+      "دارو و تجهیزات پزشکی غیرمجاز و مسئول فنی"
     ],
-    "verified_unity_precedents_added": 10,
-    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back. Phase 33: Unity Precedents 736 and 785 added; 676 retained as a historical, non-general current-jurisdiction reference. Advisory Opinion 7/1401/395 added. Official Gazette copies remain pending. Phase 34: Added two advisory opinions (7/1401/1308 and 7/99/1494). Selected branch-level decisions are separately identified as non-binding. No new Unity Precedent was added because none was verified as directly relevant. Phase 35: Added Advisory Opinions 7/1403/694 and 7/1401/70 as non-binding secondary-source records. No Unity Precedent added; official issuer copies remain pending. Phase 36: Added Unity Precedents 738, 772, 783 and 846. The 846 holding separates sentencing-stage mitigation from post-judgment correctional/leniency institutions. Added four non-binding advisory opinions; issuer originals and Gazette copies remain pending. Phase 37: No Unity Precedent added; no directly relevant and verifiable holding was established. Four non-binding advisory opinions on corporate liability and procedure were added with issuer-original verification pending. Phase 38: no Unity Precedent added; no directly relevant binding holding with sufficiently verified identity and text was established. Three non-binding advisory opinions 7/1403/735, 7/98/947 and 7/1404/264 were added; issuer originals remain pending."
+    "verified_unity_precedents_added": 11,
+    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back. Phase 33: Unity Precedents 736 and 785 added; 676 retained as a historical, non-general current-jurisdiction reference. Advisory Opinion 7/1401/395 added. Official Gazette copies remain pending. Phase 34: Added two advisory opinions (7/1401/1308 and 7/99/1494). Selected branch-level decisions are separately identified as non-binding. No new Unity Precedent was added because none was verified as directly relevant. Phase 35: Added Advisory Opinions 7/1403/694 and 7/1401/70 as non-binding secondary-source records. No Unity Precedent added; official issuer copies remain pending. Phase 36: Added Unity Precedents 738, 772, 783 and 846. The 846 holding separates sentencing-stage mitigation from post-judgment correctional/leniency institutions. Added four non-binding advisory opinions; issuer originals and Gazette copies remain pending. Phase 37: No Unity Precedent added; no directly relevant and verifiable holding was established. Four non-binding advisory opinions on corporate liability and procedure were added with issuer-original verification pending. Phase 38: no Unity Precedent added; no directly relevant binding holding with sufficiently verified identity and text was established. Three non-binding advisory opinions 7/1403/735, 7/98/947 and 7/1404/264 were added; issuer originals remain pending. Phase 39: Unity Precedent 804 (1399/10/02) added on injuries arising in medical treatment, with a limited holding and official Gazette copy pending. An unnumbered news report dated 1405/09/11 about informed and specific medical discharge was retained only as an unverified research lead, not as a numbered advisory opinion."
   },
   "topic_distinctions": [
     {
@@ -1888,6 +2069,26 @@
     {
       "topic": "جریمه، پاکسازی و جبران خسارت",
       "elements": "جریمه به نفع دولت، هزینه رفع آلودگی، خسارت خصوصی و مسئولیت کیفری عناوین مستقل‌اند."
+    },
+    {
+      "topic": "برائت و رضایت آگاهانه در درمان",
+      "elements": "رضایت به انجام درمان با برائت از ضمان یکی نیست؛ برائت باید پیشینی و معتبر باشد و در تحلیل مسئولیت، قصور/تقصیر و موازین فنی همچنان تعیین‌کننده‌اند؛ برائت کلی بدون اطلاع از خطرهای مؤثر، به‌تنهایی دفاع قاطع نیست."
+    },
+    {
+      "topic": "رأی وحدت رویه 804 و صدمه درمانی",
+      "elements": "رأی 804 جراحات ایجادشده در درمان را در فرض رعایت مقررات پزشکی از رفتار واردکننده صدمه اولیه جدا می‌کند و مسئولیت درمانگر را نیز در همان فرض نفی می‌کند؛ رأی، مجوز قصور یا قاعده عدم مسئولیت مطلق نیست."
+    },
+    {
+      "topic": "رسیدگی انتظامی در برابر کیفری و مدنی",
+      "elements": "هیأت‌های انتظامی نظام پزشکی تخلف حرفه‌ای را رسیدگی می‌کنند؛ دادسرا و دادگاه درباره جرم و دیه/مسئولیت کیفری تصمیم می‌گیرند؛ دعوای جبران خسارت مدنی تابع قواعد مسئولیت مدنی است. یک واقعه ممکن است با ارکان جداگانه در بیش از یک مسیر مطرح شود."
+    },
+    {
+      "topic": "نقش هیأت بدوی نظام پزشکی در کارشناسی قضایی",
+      "elements": "تبصره 3 ماده 35 قانون سازمان نظام پزشکی، هیأت بدوی را علاوه بر مرجع انتظامی، مرجع اعلام نظر کارشناسی و تخصصی به مراجع قضایی درباره جرایم شاغلان حرفه‌های پزشکی و وابسته می‌شناسد؛ نظر کارشناسی جایگزین تصمیم قضایی نیست."
+    },
+    {
+      "topic": "داروی تقلبی/غیرمجاز و قصور نسخه‌نویسی",
+      "elements": "خطای تجویز یا مصرف دارو با تولید، ورود، توزیع یا عرضه غیرمجاز دارو یکسان نیست؛ باید نقش تجویزکننده، داروساز، مسئول فنی، توزیع‌کننده، تولیدکننده و مرکز درمانی جداگانه بررسی شود."
     }
   ],
   "phase_notes": [
@@ -2029,6 +2230,19 @@
         "Mapped Clean Air Act 1396, including Article 20 and 1403 amendment to Article 29.",
         "Added three non-binding advisory opinions: 7/1403/735, 7/98/947 and 7/1404/264.",
         "No Unity Precedent added because no directly relevant, sufficiently verified binding holding was established; official confirmation remains pending."
+      ]
+    },
+    {
+      "phase": 39,
+      "date": "2026-12-04",
+      "title": "مسئولیت حرفه‌ای پزشکی، قصور درمانی و تخلفات دارویی و تجهیزات پزشکی",
+      "notes": [
+        "Mapped Penal Code Articles 145, 158, 289-295, 492, 495-497 and 616 for fault, lawful treatment, causation and physician/assistant liability.",
+        "Added Unity Precedent 804 (1399/10/02) with a limited holding on injuries arising during medical treatment; official Gazette copy remains pending.",
+        "Mapped Medical Council Act Articles 28-38 and the disciplinary regulation, distinguishing professional discipline from criminal adjudication and civil compensation.",
+        "Mapped Civil Liability Act Articles 1-2 and 11-14, and the Medical and Pharmaceutical Affairs Act 1334 with licensing and drug/device regulatory cross-references.",
+        "Added an unnumbered 1405 news report as an explicitly unverified research lead only; it is not counted as an authenticated advisory opinion.",
+        "No other advisory opinion was added as a numbered authority because the source found did not establish a verified opinion number or issuer-original text."
       ]
     }
   ]
