@@ -213,6 +213,14 @@
       "subject_fa": "اسقاط یا توافق بر محرومیت از ارث در زمان حیات مورث، به اعتبار مواد ۸۶۷ و ۸۶۸ قانون مدنی، معتبر نیست؛ زیرا حق ارث پیش از فوت مورث ایجاد نشده است.",
       "binding_status": "non_binding_advisory_opinion",
       "source": "https://law-ir.ir/advisory-opinions/cat/1379/"
+    },
+    {
+      "number": "7/1404/230",
+      "date": "1404/06/29",
+      "issuer": "اداره کل حقوقی قوه قضاییه",
+      "subject_fa": "درخواست‌های صدور گواهی انحصار وراثت که پیش از ۱۴۰۴/۰۵/۰۳ در دفاتر خدمات الکترونیک قضایی ثبت شده‌اند، اصولاً در همان مرجع قضایی ادامه می‌یابند؛ ماده ۲۰ آیین‌نامه ناظر به اعلامیه‌های فوتی است که به درخواست قضایی قبلی منتهی نشده‌اند و پرونده‌های مفتوح را به ثبت احوال منتقل نمی‌کند.",
+      "binding_status": "non_binding_advisory_opinion",
+      "source": "https://hoghogh.ai/advisory-opinions/a-ef7b6499"
     }
   ],
   "related_dossiers": [
@@ -238,18 +246,25 @@
     "https://zamani.tax/articles/law/قانون-مالیات-های-مستقیم",
     "https://advisea.ir/assets/files/f202205100516201497.pdf",
     "https://law-ir.ir/advisory-opinions/cat/1379/",
-    "https://dadyar.org/library/laws/civil-code-iran"
+    "https://dadyar.org/library/laws/civil-code-iran",
+    "https://law-ir.ir/law/cat/2106/",
+    "https://hoghogh.ai/advisory-opinions/a-ef7b6499",
+    "https://www.ekhtebar.ir/بخشنامه-عدم-شمول-مالیات-نسبت-به-تقسیم-ا/",
+    "https://dadrahnama.ir/law/139"
   ],
   "verification": {
     "secondary_text_collation": true,
     "official_gazette_image_verified": false,
     "official_consolidated_text_verified": false,
     "latest_inheritance_certificate_procedure_verified": true,
-    "tax_rules_current_verified": true,
+    "tax_rules_current_verified": false,
     "last_reviewed": "2026-12-04",
     "estate_debts_acceptance_rejection_reviewed": true,
     "will_procedure_reviewed": true,
-    "current_law_text_secondary_source_checked": true
+    "current_law_text_secondary_source_checked": true,
+    "registry_regulation_official_gazette_verified": false,
+    "tax_circular_official_scan_verified": false,
+    "transitional_case_opinion_added": true
   },
   "cautions_fa": [
     "تقسیم ترکه پیش از تعیین و ادای حقوق و دیون مقدم خطر تضییع حقوق طلبکاران دارد.",
@@ -262,6 +277,8 @@
     "تقسیم ترکه بین وراث، طبق بخشنامه ۱۴۰۵/۰۵/۳۱ از بابت خود تقسیم مشمول مالیات جداگانه نیست؛ انتقال بعدی سهم برخی دارایی‌ها به وراث دیگر یا ثالث ممکن است مالیات فصل مربوط را ایجاد کند.",
     "مواد ۲۴۸ تا ۲۵۹ قانون امور حسبی درباره مسئولیت وراث و قبول/رد ترکه باید دقیق و همراه با نحوه قبول بررسی شوند؛ صرف اداره و حفظ ترکه به موجب ماده ۲۴۵ قبول ضمنی نیست.",
     "رد ترکه باید در مهلت یک‌ماهه مواد ۲۵۰ و ۲۵۱ اعلام شود؛ سکوت پس از تحریر ترکه مطابق ماده ۲۵۹ آثار قبول به میزان صورت تحریر را دارد.",
-    "ماده ۲۲۶ قانون امور حسبی، اصل عدم الزام وراث به پرداخت از اموال شخصی را مقرر می‌کند، اما قبول بدون شرط و استثنائات ماده ۲۴۸ باید جداگانه تحلیل شود."
+    "ماده ۲۲۶ قانون امور حسبی، اصل عدم الزام وراث به پرداخت از اموال شخصی را مقرر می‌کند، اما قبول بدون شرط و استثنائات ماده ۲۴۸ باید جداگانه تحلیل شود.",
+    "نظریه مشورتی ۷/۱۴۰۴/۲۳۰ مورخ ۱۴۰۴/۰۶/۲۹ غیرالزام‌آور است و درباره درخواست‌های ثبت‌شده پیش از ۱۴۰۴/۰۵/۰۳، اصل را بر ادامه رسیدگی در مرجع قضایی می‌داند؛ ماده ۲۰ آیین‌نامه را نباید به پرونده قضایی مفتوح تسری داد.",
+    "بخشنامه ۴۳/۲۰۰/۱۴۰۵ مورخ ۱۴۰۵/۰۵/۳۱ در منابع ثانویه بازنشر شده است؛ تا دریافت نسخه رسمی ابلاغی، مقابله رسمی آن انجام‌شده تلقی نمی‌شود."
   ]
 }
