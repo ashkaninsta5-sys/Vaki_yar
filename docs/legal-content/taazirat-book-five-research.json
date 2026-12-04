@@ -1,6 +1,6 @@
 {
   "title": "پرونده پژوهشی کتاب پنجم قانون مجازات اسلامی: تعزیرات و مجازات‌های بازدارنده",
-  "phase": 33,
+  "phase": 34,
   "law": {
     "name": "کتاب پنجم قانون مجازات اسلامی (تعزیرات و مجازات‌های بازدارنده)",
     "adoption_date": "1375/03/02",
@@ -602,6 +602,22 @@
       "holding": "عدم رفع تعهد ارزی تا پیش از تصویب و لازم‌الاجرا شدن تبصره ۷ ماده ۲ مکرر در فرض استعلام، تخلف ارزی و در صلاحیت سازمان تعزیرات حکومتی بوده است؛ قانون لاحق کیفری نسبت به رفتار سابقی که در زمان وقوع صرفاً تخلف بوده، اثر قهقرایی ندارد.",
       "binding": false,
       "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/1401/1308",
+      "date": "1402/01/20",
+      "topic": "جرم بودن تهیه و استفاده از فیلترشکن (VPN)",
+      "holding": "تهیه و استفاده از VPN به‌خودی‌خود جرم نیست؛ اصل قانونی بودن جرم و مجازات و مواد ۱ و ۷۵۳ قانون جرایم رایانه‌ای مبنای پاسخ‌اند. ابزار عمومی که صرفاً برای ارتکاب جرم رایانه‌ای به کار نمی‌رود مشمول بند الف ماده ۷۵۳ نیست.",
+      "binding": false,
+      "source_status": "full_text_seen_on_multiple_secondary_legal_databases; issuer_original_pending"
+    },
+    {
+      "number": "7/99/1494",
+      "date": "1399 (exact issue date not confirmed)",
+      "topic": "تشدید کلاهبرداری رایانه‌ای شبکه‌ای بر اساس ماده ۴ قانون تشدید",
+      "holding": "ماده ۷۴۱ کلاهبرداری مرتبط با رایانه جرم خاص و مؤخر است و ماده ۴ قانون تشدید که ناظر به کلاهبرداری سنتی ماده ۱ آن قانون است، با وحدت ملاک به آن تسری داده نمی‌شود؛ در فرض استعلام، دادگاه کیفری دو صالح اعلام شده است.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; exact_issue_date_and_issuer_original_pending"
     }
   ],
   "analysis_checklist": [
@@ -910,6 +926,48 @@
       "url": "https://lawlex.ir/laws/qachaq/44",
       "type": "secondary_legal_database",
       "note": "ماده ۴۴ درباره صلاحیت مرجع قضایی و تعزیرات"
+    },
+    {
+      "id": "computer-crimes-act",
+      "url": "https://law-ir.ir/law/cat/1644/",
+      "type": "secondary_legal_database",
+      "note": "متن قانون جرایم رایانه‌ای مصوب ۱۳۸۸"
+    },
+    {
+      "id": "criminal-procedure-electronic-evidence",
+      "url": "https://law-ir.ir/law/cat/1825/",
+      "type": "secondary_legal_database",
+      "note": "مواد ۶۶۴ تا ۶۸۷ آیین دادرسی کیفری درباره جرایم رایانه‌ای و ادله الکترونیکی"
+    },
+    {
+      "id": "electronic-evidence-procedure",
+      "url": "https://adlio.ir/law/قانون-آیین-دادرسی-کیفری-مصوب-1392-12-04/بخش-ده-آیین-دادرسی-جرایم-رایانه‌ای/",
+      "type": "secondary_legal_database",
+      "note": "بخش دهم آیین دادرسی جرایم رایانه‌ای"
+    },
+    {
+      "id": "opinion-7-1401-1308",
+      "url": "https://hoghogh.ai/advisory-opinions/a-9add74a7",
+      "type": "secondary_legal_database",
+      "note": "نظریه مشورتی درباره VPN"
+    },
+    {
+      "id": "opinion-7-99-1494",
+      "url": "https://hoshyarvakil.ir/opinion/7-99-1494/",
+      "type": "secondary_legal_database",
+      "note": "نظریه مشورتی درباره عدم تسری ماده ۴ قانون تشدید به کلاهبرداری رایانه‌ای"
+    },
+    {
+      "id": "computer-fraud-741",
+      "url": "https://hoghogh.ai/laws/قانون-جرایم-رایانه-ای/741",
+      "type": "secondary_legal_database",
+      "note": "ماده ۷۴۱ کلاهبرداری مرتبط با رایانه و تعدیل جزای نقدی ۱۴۰۳"
+    },
+    {
+      "id": "computer-crimes-fines",
+      "url": "https://dadpluss.ir/laws/computer-crimes/",
+      "type": "secondary_legal_database",
+      "note": "قانون جرایم رایانه‌ای و شماره‌گذاری مواد متناظر"
     }
   ],
   "verification": {
@@ -960,10 +1018,16 @@
       "تاریخچه صلاحیت قاچاق در نقاط فاقد دادگاه انقلاب",
       "عدم رفع تعهد ارزی و تبصره 7 ماده 2 مکرر",
       "اخلال در نظام پولی و ارزی و تسهیلات کلان بانکی",
-      "جرایم مالیاتی مواد 274 تا 277"
+      "جرایم مالیاتی مواد 274 تا 277",
+      "قانون جرایم رایانه‌ای مواد 1 تا 54 و مواد متناظر 729 تا 782",
+      "آیین دادرسی ادله الکترونیکی مواد 664 تا 687",
+      "دسترسی غیرمجاز و شنود غیرمجاز",
+      "کلاهبرداری رایانه‌ای ماده 741 و تعدد",
+      "انتشار داده خصوصی و نشر اکاذیب رایانه‌ای",
+      "VPN و ابزارهای ارتکاب جرم رایانه‌ای"
     ],
     "verified_unity_precedents_added": 6,
-    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back. Phase 33: Unity Precedents 736 and 785 added; 676 retained as a historical, non-general current-jurisdiction reference. Advisory Opinion 7/1401/395 added. Official Gazette copies remain pending."
+    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back. Phase 33: Unity Precedents 736 and 785 added; 676 retained as a historical, non-general current-jurisdiction reference. Advisory Opinion 7/1401/395 added. Official Gazette copies remain pending. Phase 34: Added two advisory opinions (7/1401/1308 and 7/99/1494). Selected branch-level decisions are separately identified as non-binding. No new Unity Precedent was added because none was verified as directly relevant."
   },
   "topic_distinctions": [
     {
@@ -1081,6 +1145,30 @@
     {
       "topic": "تخلف بانکی و جرم بانکی",
       "elements": "تخلف نظارتی/انتظامی در چارچوب قانون بانک مرکزی ۱۴۰۲ را بدون نص کیفری نباید جرم تلقی کرد."
+    },
+    {
+      "topic": "دسترسی غیرمجاز",
+      "elements": "ماده ۱ قانون جرایم رایانه‌ای/ماده ۷۲۹ تعزیرات؛ دسترسی بدون مجوز به داده یا سامانه دارای تدابیر امنیتی."
+    },
+    {
+      "topic": "شنود و دسترسی به پیام ذخیره‌شده",
+      "elements": "ماده ۲ درباره محتوای در حال انتقال؛ تبصره ماده ۶۸۳ آیین دادرسی کیفری دسترسی به محتوای ذخیره‌شده ارتباطات غیرعمومی را در حکم کنترل ارتباطات می‌داند."
+    },
+    {
+      "topic": "کلاهبرداری رایانه‌ای",
+      "elements": "ماده ۱۳ قانون جرایم رایانه‌ای/ماده ۷۴۱ تعزیرات؛ تحصیل مال یا منفعت از طریق رفتارهای دستکاری داده/سامانه و رد مال."
+    },
+    {
+      "topic": "انتشار داده خصوصی",
+      "elements": "ماده ۱۷ قانون جرایم رایانه‌ای/ماده ۷۴۵ تعزیرات؛ انتشار یا در دسترس قراردادن بدون رضایت، با شرایط ضرر یا هتک حیثیت مقرر."
+    },
+    {
+      "topic": "VPN و ابزار عمومی",
+      "elements": "نظریه ۷/۱۴۰۱/۱۳۰۸: تهیه و استفاده از VPN به‌خودی‌خود جرم نیست؛ ماده ۷۵۳ ناظر به ابزارهایی است که صرفاً برای ارتکاب جرم رایانه‌ای به کار می‌روند."
+    },
+    {
+      "topic": "ادله الکترونیکی",
+      "elements": "مواد ۶۶۷ تا ۶۸۶ آیین دادرسی کیفری؛ حفاظت داده، ارائه، تفتیش، توقیف، کنترل ارتباطات، اصالت، تمامیت و قابلیت استناد."
     }
   ],
   "phase_notes": [
@@ -1163,6 +1251,18 @@
         "Added Advisory Opinion 7/1401/395 on temporal effect of later criminalization of currency-commitment non-compliance.",
         "Mapped the Economic Disruption Act, Central Bank Act 1402 and tax-crime provisions 274–277.",
         "Flagged the need for official Gazette consolidation and deeper precedent research on banking and tax crimes."
+      ]
+    },
+    {
+      "phase": 34,
+      "date": "2026-12-04",
+      "title": "Cybercrime, privacy and electronic evidence",
+      "notes": [
+        "Mapped the Computer Crimes Act and the corresponding Penal Code numbering, including unauthorized access, interception, data/system interference, data theft, computer-related fraud, privacy publication and false information.",
+        "Mapped Criminal Procedure Code Articles 664–687 for preservation, production, search, seizure, interception and admissibility of electronic evidence.",
+        "Added advisory opinions 7/1401/1308 and 7/99/1494.",
+        "Separated non-binding branch decisions from Unity Precedents; no new Unity Precedent was added without verification.",
+        "Added forensic chain-of-custody, metadata, hashing and privacy safeguards."
       ]
     }
   ]
