@@ -1,6 +1,6 @@
 {
   "title": "پرونده پژوهشی کتاب پنجم قانون مجازات اسلامی: تعزیرات و مجازات‌های بازدارنده",
-  "phase": 32,
+  "phase": 33,
   "law": {
     "name": "کتاب پنجم قانون مجازات اسلامی (تعزیرات و مجازات‌های بازدارنده)",
     "adoption_date": "1375/03/02",
@@ -307,6 +307,35 @@
       "binding": true,
       "source_status": "full_text_seen_on_secondary_legal_databases; official_gazette_copy_pending",
       "scope_note": "رأی ناظر به صلاحیت است و درباره شمول ماده ۴ بر اعضای عادی شبکه حکم عام صادر نمی‌کند."
+    },
+    {
+      "number": "736",
+      "date": "1393/09/04",
+      "court": "هیأت عمومی دیوان عالی کشور",
+      "topic": "صلاحیت رسیدگی به قاچاق کالاهای ممنوع",
+      "holding": "رسیدگی به قاچاق کالاهای ممنوع، همانند قاچاق سازمان‌یافته و حرفه‌ای و قاچاق مستلزم حبس یا انفصال، در صلاحیت دادسرا و دادگاه انقلاب است.",
+      "binding": true,
+      "source_status": "full_text_seen_on_secondary_legal_databases; official_gazette_copy_pending",
+      "scope_note": "رأی بر مبنای ماده ۴۴ قانون ۱۳۹۲ صادر شده؛ اصلاحات بعدی از جمله ۱۴۰۰ باید در پرونده جاری لحاظ شود."
+    },
+    {
+      "number": "785",
+      "date": "1398/10/10",
+      "court": "هیأت عمومی دیوان عالی کشور",
+      "topic": "تجدیدنظرخواهی از آرای برائت در پرونده‌های قاچاق کالا و ارز",
+      "holding": "تبصره ۳ ماده ۵۰ در حدود مقرر حق تجدیدنظرخواهی دادستان و اشخاص حقوقی مذکور را از آرای برائت شعب بدوی تعزیرات و دادگاه انقلاب به رسمیت می‌شناسد.",
+      "binding": true,
+      "source_status": "full_text_seen_on_secondary_legal_database; official_gazette_copy_pending"
+    },
+    {
+      "number": "676",
+      "date": "1384/03/10",
+      "court": "هیأت عمومی دیوان عالی کشور",
+      "topic": "صلاحیت تاریخی دادگاه عمومی در نقاط فاقد دادگاه انقلاب",
+      "holding": "طبق مقررات و دستورالعمل‌های وقت، در نقاط فاقد دادگاه انقلاب، دادگاه عمومی محل وقوع جرم صلاحیت رسیدگی داشت.",
+      "binding": true,
+      "source_status": "full_text_seen_on_secondary_legal_databases; official_gazette_copy_pending",
+      "scope_note": "صرفاً سرنخ تاریخی و محدود به مقررات زمان صدور؛ قاعده جاری عام نیست."
     }
   ],
   "advisory_opinions": [
@@ -563,6 +592,14 @@
       "date": "1398/08/18",
       "topic": "ماهیت ضبط مال ناشی از رشاء و نحوه اجرای حکم ضبط",
       "holding": "ضبط مال ناشی از رشاء به نفع دولت، تعزیر/مجازات راشی است و از مقررات اعسار و اجرای جزای نقدی به همان نحو تبعیت نمی‌کند؛ در صورت عدم دسترسی به عین، استیفای حقوق دولت طبق قواعد عمومی قابل بررسی است.",
+      "binding": false,
+      "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
+    },
+    {
+      "number": "7/1401/395",
+      "date": "1401/06/19",
+      "topic": "عدم رفع تعهد ارزی و اثر زمانی تبصره ۷ ماده ۲ مکرر قانون مبارزه با قاچاق کالا و ارز",
+      "holding": "عدم رفع تعهد ارزی تا پیش از تصویب و لازم‌الاجرا شدن تبصره ۷ ماده ۲ مکرر در فرض استعلام، تخلف ارزی و در صلاحیت سازمان تعزیرات حکومتی بوده است؛ قانون لاحق کیفری نسبت به رفتار سابقی که در زمان وقوع صرفاً تخلف بوده، اثر قهقرایی ندارد.",
       "binding": false,
       "source_status": "full_text_seen_on_secondary_legal_database; issuer_original_pending"
     }
@@ -825,6 +862,54 @@
       "url": "https://www.ekhtebar.ir/قانون-مبارزه-با-پولشویی-مصوب-۱۳۸۶-با-اصلاحات-۱۳۹۷/",
       "type": "secondary_legal_database",
       "note": "متن قانون مبارزه با پول‌شویی با اصلاحات ۱۳۹۷"
+    },
+    {
+      "id": "anti-smuggling-law",
+      "url": "https://newsmedia.tasnimnews.ir/Tasnim/Uploaded/Document/1404/05/02/140405021406579743350544.pdf",
+      "type": "secondary_full_text",
+      "note": "قانون مبارزه با قاچاق کالا و ارز با اصلاحات ۱۳۹۴ و ۱۴۰۰"
+    },
+    {
+      "id": "economic-disruption-law",
+      "url": "https://lawlex.ir/laws/ekhlalgaran",
+      "type": "secondary_legal_database",
+      "note": "قانون مجازات اخلالگران در نظام اقتصادی کشور"
+    },
+    {
+      "id": "economic-disruption-amendment",
+      "url": "https://vakilsoal.com/wp-content/uploads/2024/07/متن-کامل-قانون-مجازات-اخلالگران-در-نظام-اقتصادی-کشور-مصوب-%DB%B1%DB%B3%DB%B6%DB%B9-1.pdf",
+      "type": "secondary_full_text",
+      "note": "متن قانون اخلالگران با اصلاحات از جمله تغییرات ۱۴۰۳"
+    },
+    {
+      "id": "unity-736",
+      "url": "https://hoghogh.ai/case-law/رای-وحدت-رویه-شماره-736-هیئت-عمومی-دیوان-عالی-کشور",
+      "type": "secondary_legal_database",
+      "note": "رأی وحدت رویه ۷۳۶ درباره صلاحیت قاچاق کالاهای ممنوع"
+    },
+    {
+      "id": "unity-785",
+      "url": "https://asbahi-lawyer.ir/vahdat/رای-وحدت-رویه-شماره-۷۸۵-مورخ-۱۳۹۸-۱۰-۱۰/",
+      "type": "secondary_legal_database",
+      "note": "رأی وحدت رویه ۷۸۵ درباره تجدیدنظرخواهی از آرای برائت قاچاق"
+    },
+    {
+      "id": "unity-676",
+      "url": "https://asbahi-lawyer.ir/vahdat/رای-وحدت-رویه-شماره-۶۷۶-مورخ-۱۳۸۴-۰۳-۱۰/",
+      "type": "secondary_legal_database",
+      "note": "رأی ۶۷۶ درباره صلاحیت تاریخی در نقاط فاقد دادگاه انقلاب"
+    },
+    {
+      "id": "opinion-7-1401-395",
+      "url": "https://asbahi-lawyer.ir/nazariyeh/نظریه-مشورتی-شماره-۷-۱۴۰۱-۳۹۵-مورخ-۱۴۰۱-۰۶-۱۹/",
+      "type": "secondary_legal_database",
+      "note": "نظریه درباره عدم رفع تعهد ارزی پیش از جرم‌انگاری جدید"
+    },
+    {
+      "id": "anti-smuggling-article-44",
+      "url": "https://lawlex.ir/laws/qachaq/44",
+      "type": "secondary_legal_database",
+      "note": "ماده ۴۴ درباره صلاحیت مرجع قضایی و تعزیرات"
     }
   ],
   "verification": {
@@ -869,10 +954,16 @@
       "شبکه چندنفری ماده 4 قانون تشدید",
       "اعمال نفوذ ماده 605 تعزیرات و قانون 1315",
       "پول‌شویی قانون اصلاحی 1397",
-      "رد مال و ضبط عواید جرم"
+      "رد مال و ضبط عواید جرم",
+      "قاچاق کالاهای ممنوع و صلاحیت ماده 44",
+      "تجدیدنظرخواهی از آرای برائت قاچاق کالا و ارز",
+      "تاریخچه صلاحیت قاچاق در نقاط فاقد دادگاه انقلاب",
+      "عدم رفع تعهد ارزی و تبصره 7 ماده 2 مکرر",
+      "اخلال در نظام پولی و ارزی و تسهیلات کلان بانکی",
+      "جرایم مالیاتی مواد 274 تا 277"
     ],
-    "verified_unity_precedents_added": 4,
-    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back."
+    "verified_unity_precedents_added": 6,
+    "note": "Unity Precedent 594 (1373/09/01) was added based on a full secondary-site reproduction; official Gazette/official collection copy remains pending. Other case-law leads must not be represented as Unity Precedents without verification. Unity Precedent 624 (1377/01/18) has been added, but its holding is explicitly scoped to the Armed Forces Crimes Act provisions considered in that case; official Gazette image is pending. Historical ruling 1188 (1336/03/30) is noted separately with classification caution. Phase 29: no new Unity Precedent was added because no directly relevant holding with verifiable identity and text was established. Advisory Opinions 7/1402/1092, 7/1398/589 and 7/99/1990 were added as non-binding secondary-source research records; the conflict on Article 746 is expressly flagged. Phase 30: Unity Precedent 808 was added on the procedural threshold for cassation review of multiple intentional bodily injuries; its scope is expressly limited to Article 428 CCP and not treated as a substantive rule on qisas or diyah. Three non-binding advisory opinions were added with issuer-original verification pending. Phase 31: Unity Precedent 799 was added on co-thief restitution liability. Unity Precedent 10 (1355/07/21) was recorded as a limited secondary-source lead on malicious destruction of jointly owned property; official text and precise scope still require verification. Six advisory opinions were added as non-binding, with issuer-original verification flags. Phase 32: Unity Precedent 571 added on jurisdiction for bribery. Five advisory opinions added; the Article 4 network-scope interpretive tension between 7/1403/1034 and 7/98/1938 is flagged for full original-text review. 1403 monetary threshold adjustments and Money Laundering Act 2018 amendments require official-source read-back. Phase 33: Unity Precedents 736 and 785 added; 676 retained as a historical, non-general current-jurisdiction reference. Advisory Opinion 7/1401/395 added. Official Gazette copies remain pending."
   },
   "topic_distinctions": [
     {
@@ -970,6 +1061,26 @@
     {
       "topic": "رد مال و ضبط",
       "elements": "رد مال، ضبط عواید، جزای نقدی، مصادره و جبران خسارت مبانی و آثار متفاوت دارند و باید جداگانه مستند شوند."
+    },
+    {
+      "topic": "قاچاق کالاهای ممنوع و سایر پرونده‌های قاچاق",
+      "elements": "ماده ۴۴ قانون ۱۳۹۲ و رأی ۷۳۶؛ صلاحیت دادسرا و دادگاه انقلاب برای قاچاق کالاهای ممنوع، سازمان‌یافته، حرفه‌ای و موارد مستلزم حبس/انفصال؛ سایر پرونده‌ها در حدود قانون در صلاحیت تعزیرات."
+    },
+    {
+      "topic": "عدم رفع تعهد ارزی",
+      "elements": "تفکیک تخلف ارزی سابق از جرم‌انگاری بعدی تبصره ۷ ماده ۲ مکرر؛ تاریخ رفتار، سررسید و لازم‌الاجرا شدن قانون تعیین‌کننده است."
+    },
+    {
+      "topic": "اخلال اقتصادی و عدم بازپرداخت تسهیلات",
+      "elements": "عدم بازپرداخت به‌تنهایی کافی نیست؛ باید بند قانونی، تبانی/تأمین مالی ترجیحی، وصف تسهیلات کلان و سایر عناصر مقرر احراز شود."
+    },
+    {
+      "topic": "جرایم مالیاتی",
+      "elements": "ماده ۲۷۴ رفتارهای احصاشده را جرم می‌داند؛ اشتباه حسابداری، اختلاف مالیاتی یا صرف عدم پرداخت بدون انطباق با بند قانونی و عنصر روانی، خودبه‌خود جرم نیست."
+    },
+    {
+      "topic": "تخلف بانکی و جرم بانکی",
+      "elements": "تخلف نظارتی/انتظامی در چارچوب قانون بانک مرکزی ۱۴۰۲ را بدون نص کیفری نباید جرم تلقی کرد."
     }
   ],
   "phase_notes": [
@@ -1040,6 +1151,18 @@
         "Added five advisory opinions: 7/1403/1034, 7/98/1938, 7/1401/511, 7/1400/1460 and 7/97/2756; interpretive tension on Article 4 network liability is expressly flagged.",
         "Mapped the Money Laundering Act as amended in 2018, with distinctions among source offence, proceeds, knowledge, restitution, confiscation and fines.",
         "Flagged 1403 monetary threshold adjustments and the need for official instrument verification."
+      ]
+    },
+    {
+      "phase": 33,
+      "date": "2026-12-04",
+      "title": "Banking, currency, smuggling, economic disruption and tax crimes",
+      "notes": [
+        "Mapped the amended Anti-Smuggling of Goods and Currency Act, especially Articles 2 bis, 44, 47 and 63.",
+        "Added Unity Precedents 736 and 785; preserved 676 only as a historical, non-general current-jurisdiction reference.",
+        "Added Advisory Opinion 7/1401/395 on temporal effect of later criminalization of currency-commitment non-compliance.",
+        "Mapped the Economic Disruption Act, Central Bank Act 1402 and tax-crime provisions 274–277.",
+        "Flagged the need for official Gazette consolidation and deeper precedent research on banking and tax crimes."
       ]
     }
   ]
