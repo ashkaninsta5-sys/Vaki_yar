@@ -464,3 +464,17 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Compare the Civil Judgment Enforcement Act and all relevant amendments against Official Gazette images.
 - [ ] Obtain issuing-authority originals for advisory opinions and official full text of Unity Precedent 845.
 - [ ] Add verified precedent/opinion index on attachment priority, third-party claims, exemptions, valuation, auction and enforcement of non-monetary judgments.
+
+
+## Commercial law, companies, negotiable instruments and bankruptcy — 2026-12-04
+- [x] Add a dedicated research dossier for the Commercial Code 1311 and Joint Stock Companies Amendment Act 1347.
+- [x] Map company forms, governance, directors' civil liability, shareholders, capital changes, dissolution and liquidation.
+- [x] Cover bills of exchange, promissory notes, cheques, bankruptcy and the Bankruptcy Administration Act.
+- [x] Add the 1403/11/15 Invalid Commercial Laws and Provisions Act repeal map, including the identified repealed provisions; full annex collation remains pending.
+- [x] Record Unity Precedent 870 (1404/07/22) on unregistered Sayad cheques and Advisory Opinion 7/1402/261 on registered transfers and guarantee mechanics.
+- [x] Cross-link the existing financial judgments enforcement, civil enforcement and property registration dossiers.
+- [ ] Compare the full Commercial Code and 1347 amendment act article-by-article against Official Gazette images and current amendments.
+- [ ] Complete the full repeal annex audit and mark historical/repealed provisions in structured records.
+- [ ] Verify the current Cheque Issuance Act and all amendments against official publication and Bank Central instructions.
+- [ ] Obtain official full copies of Unity Precedent 870 and all advisory opinions; expand verified case law on directors' liability, company dissolution, bankruptcy and negotiable instruments.
+- [ ] Add article-level structured datasets for all currently effective provisions and a separate historical-text archive.
