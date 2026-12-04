@@ -560,3 +560,13 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Add a practical evidence checklist for messages, audio/video, attribution, metadata, forensic review, intent and multiplicity.
 - [ ] Obtain issuer-original copies of all advisory opinions and official Gazette/official consolidated texts of the relevant articles.
 - [ ] Search official archives for directly relevant Unity Precedents; do not classify ordinary chamber judgments or unrelated procedural rulings as Unity Precedents.
+
+
+### Phase 30 — Thematic criminal law research: crimes against persons and bodily integrity — 2026-12-04
+- [x] Map Islamic Penal Code 2013 Articles 289–293 on classification of bodily crimes and intentionality, and the core rules on qisas, bodily injury and diyat.
+- [x] Add Unity Precedent 808 (1399/12/05) on aggregation of multiple intentional bodily injuries for the Article 428 cassation threshold; expressly limit its holding to procedural review.
+- [x] Add Advisory Opinions 7/1400/1104, 7/99/1283 (including majority and minority views), and 7/1403/196 as non-binding research authorities.
+- [x] Add a practical checklist for intent, causation, forensic evidence, qisas of limbs, diyat overlap, public prosecution and jurisdiction.
+- [ ] Obtain official Gazette/official database copy of Unity Precedent 808 and issuer-original copies of all advisory opinions.
+- [ ] Verify all current amendments to Articles 612, 614 and 615 and the complete current texts of the qisas/diyat books against official sources.
+- [ ] Build a separate full-text, article-by-article consolidated archive for Books Three and Four before describing them as officially consolidated.
