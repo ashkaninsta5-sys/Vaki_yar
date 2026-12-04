@@ -570,3 +570,14 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [ ] Obtain official Gazette/official database copy of Unity Precedent 808 and issuer-original copies of all advisory opinions.
 - [ ] Verify all current amendments to Articles 612, 614 and 615 and the complete current texts of the qisas/diyat books against official sources.
 - [ ] Build a separate full-text, article-by-article consolidated archive for Books Three and Four before describing them as officially consolidated.
+
+
+### Phase 31 — Thematic criminal law research: property offences and possession — 2026-12-04
+- [x] Map theft and receiving stolen property (Articles 651–667), destruction/arson (Articles 675–689), and criminal unlawful possession/interference (Article 690).
+- [x] Flag express repeal of former Article 666 by Article 15 of the 1399 Reduction of Imprisonment Punishments Act.
+- [x] Add Unity Precedent 799 (1399/07/15) on each co-thief's restitution liability, with equal allocation if individual proceeds cannot be identified.
+- [x] Record Unity Precedent 10 (1355/07/21) as a scoped authority on malicious destruction of jointly owned property, pending official text verification.
+- [x] Add six non-binding advisory opinions on Article 690 ownership/standing, civil-criminal possession distinctions, jointly owned property, and Article 677 destruction by positive act and valuation.
+- [x] Add a practical checklist separating theft, receiving stolen property, destruction, civil possession actions and criminal Article 690 claims.
+- [ ] Obtain official Gazette/official collection copies of Unity Precedents 799 and 10 and issuer-original copies of all advisory opinions.
+- [ ] Verify current penalties and amendments to Articles 651–667, 675–690, including the 1399 repeal/amendments, against official sources.
