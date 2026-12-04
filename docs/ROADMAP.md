@@ -721,3 +721,13 @@ This is an initial delivery plan. Items are not complete until implemented, test
 - [x] Add the Tax Administration circular dated 1405/05/31: no separate tax on partition among heirs, while later transfers may be taxed under the relevant rules.
 - [ ] Verify Unity Precedent 54 and the tax circular against Official Gazette / primary official scans.
 - [ ] Complete review of all post-Aban 1404 inheritance-tax circulars and applicable date-of-death rules.
+
+
+## Inheritance final substantive pass: debts, acceptance/rejection, liquidation and wills (2026-12-04)
+- [x] Add Civil Code Arts. 868-871 and Non-Contentious Matters Act Arts. 225-229 on priority of estate expenses, secured rights, debts and wills; non-effectiveness of heir transactions before payment/creditor consent.
+- [x] Add creditor priority, mortgagee priority, maturity of deferred debts, creditor actions and heir liability (Arts. 226-229, 330-339).
+- [x] Add estate inventory, express/implied acceptance, rejection, one-month time limits, acceptance by inventory, mixed acceptance/rejection, and liquidation (Arts. 206-224, 241-275, 340).
+- [x] Add will forms, formal requirements, extraordinary wills, filing after death, and ordinary will acknowledgment (Non-Contentious Matters Act Arts. 276-296; Civil Code Arts. 825-860).
+- [x] Add non-binding advisory opinions 2302/7 (1365/04/22) and 1061/7 (1370/02/27).
+- [x] Add practical inheritance case checklist and connect share calculations to the net estate after liquidation.
+- [ ] Official Gazette image collation for all cited statutes and Unity Precedent 54 remains pending.
