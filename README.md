@@ -28,6 +28,7 @@ Workflow موجود در `.github/workflows/pages.yml` پس از هر push به 
 
 
 ## بانک مادر قوانین و آرای وحدت رویه
+- [نمایه جامع تمام محتوای حقوقی ثبت‌شده در مخزن](docs/legal-content/legal-research-master-index-fa.md)
 - [دفتر مادر قانون مدنی و آرای وحدت رویه](docs/legal-content/civil-code-and-unity-precedents-master-register-fa.md)
 - [دفتر تفصیلی آرای وحدت رویه مرتبط با ادله اثبات](docs/legal-content/civil-code-evidence-unity-precedents-fa.md)
 - [دفتر پیگیری پژوهش مواد ۱۰۱۱ تا ۱۳۳۵ قانون مدنی](legal-content/civil-code-research-tracker-1011-1335-fa.md)
