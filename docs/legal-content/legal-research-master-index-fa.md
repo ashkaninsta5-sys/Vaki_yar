@@ -319,3 +319,9 @@
 - [دفتر مادر ثبت، ممیزی و تکمیل بانک حقوقی وکیل‌یار](docs/legal-content/master-completion-register-2026-12-05-fa.md) — فهرست دامنه قوانین و اسناد بین‌المللی، وضعیت‌های قابل احراز، آرای وحدت رویه، سلسله‌مراتب منابع رسمی و ترتیب اجرایی تکمیل.
 
 **قاعده وضعیت:** ثبت شناسنامه یا نقشه راه، به معنی تکمیل متن رسمی نیست. وضعیت هر قانون/ماده/رأی باید جداگانه با منبع و تاریخ اعتبار راستی‌آزمایی شود.
+
+- [قانون دیوان عدالت اداری، مواد ۱۶ تا ۳۳](docs/legal-content/administrative-justice-court-law-articles-016-033-fa.md)
+- [قانون دیوان عدالت اداری، مواد ۳۴ تا ۶۴](docs/legal-content/administrative-justice-court-law-articles-034-064-fa.md)
+- [قانون دیوان عدالت اداری، مواد ۶۵ تا ۷۹](docs/legal-content/administrative-justice-court-law-articles-065-079-fa.md)
+- [قانون دیوان عدالت اداری، مواد ۸۰ تا ۹۷](docs/legal-content/administrative-justice-court-law-articles-080-097-fa.md)
+- [قانون دیوان عدالت اداری، مواد ۹۸ تا ۱۲۴](docs/legal-content/administrative-justice-court-law-articles-098-124-fa.md)
