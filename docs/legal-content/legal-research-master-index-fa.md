@@ -22,6 +22,7 @@
 
 ## قوانین تازه ثبت‌شده (۱۴۰۵/۰۹/۱۴)
 - [قانون اساسی جمهوری اسلامی ایران؛ پرونده پژوهش و تنقیح](docs/legal-content/constitution-of-iran-research-fa.md) — مصوب ۱۳۵۸ با بازنگری ۱۳۶۸؛ ۱۷۷ اصل.
+- [ممیزی منشأ متن اولیه قانون اساسی ۱۳۵۸](docs/legal-content/constitution-original-1358-source-audit-fa.md) — نسخه اسکن‌شده منتسب به مرکز اسناد مجلس شناسایی شد؛ تصویر روزنامه رسمی شماره ۱۰۱۷۰ همچنان نیازمند بازیابی است.
 - [ممیزی روزنامه رسمی بازنگری قانون اساسی ۱۳۶۸](docs/legal-content/constitution-amendment-1368-official-gazette-audit-fa.md) — روزنامه رسمی شماره ۱۲۹۵۷، ۱۳۶۸/۰۶/۰۶؛ فهرست اصول اصلاحی و افزوده.
 - [قانون دیوان عدالت اداری؛ پرونده پژوهش و تنقیح](docs/legal-content/administrative-justice-court-law-research-fa.md) — قانون پایه ۱۳۹۰ با اصلاحات ۱۴۰۲؛ عنوان جاری مطابق اصلاحیه ۱۴۰۲.
 - [قانون مدیریت خدمات کشوری؛ پرونده پژوهش و تنقیح](docs/legal-content/civil-service-management-law-research-fa.md) — مصوب ۱۳۸۶؛ ۱۲۸ ماده و ۱۰۶ تبصره.
