@@ -18,6 +18,15 @@
 - [ممیزی تطبیقی و راستی‌آزمایی قانون مدنی](docs/legal-content/civil-code-verification-audit-fa.md)
 - [وضعیت ممیزی قانون مدنی](docs/legal-content/civil-code-audit-status-fa.md)
 
+
+
+## قوانین تازه ثبت‌شده (۱۴۰۵/۰۹/۱۴)
+- [قانون اساسی جمهوری اسلامی ایران؛ پرونده پژوهش و تنقیح](docs/legal-content/constitution-of-iran-research-fa.md) — مصوب ۱۳۵۸ با بازنگری ۱۳۶۸؛ ۱۷۷ اصل.
+- [قانون دیوان عدالت اداری؛ پرونده پژوهش و تنقیح](docs/legal-content/administrative-justice-court-law-research-fa.md) — قانون پایه ۱۳۹۰ با اصلاحات ۱۴۰۲؛ عنوان جاری مطابق اصلاحیه ۱۴۰۲.
+- [قانون مدیریت خدمات کشوری؛ پرونده پژوهش و تنقیح](docs/legal-content/civil-service-management-law-research-fa.md) — مصوب ۱۳۸۶؛ ۱۲۸ ماده و ۱۰۶ تبصره.
+
+**وضعیت:** هر سه پرونده در مخزن ثبت شده‌اند. این اسناد در حال حاضر شناسنامه، منابع و نقشه تکمیل دارند؛ متن کامل تنقیحی و مقابله رسمی همه مواد هنوز باید تکمیل شود.
+
 ## فهرست کامل فایل‌ها
 
 ### مسیر `docs/legal-content/` (206 فایل)
