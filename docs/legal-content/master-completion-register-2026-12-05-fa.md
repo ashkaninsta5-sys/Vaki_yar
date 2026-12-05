@@ -197,3 +197,15 @@
 - [مواد ۱۰ تا ۱۵](administrative-justice-court-law-articles-010-015-fa.md)
 - متن و تحلیل مواد ۱ تا ۱۵ در دو پرونده ماده‌محور ثبت و بازخوانی شده‌اند.
 - وضعیت هر دو بازه: `source-collected`؛ مقابله رسمی با تصویر روزنامه رسمی هنوز باز است.
+
+
+## قانون دیوان عدالت اداری: پوشش متن و تحلیل مواد ۱ تا ۱۲۴
+- [مواد ۱ تا ۹](administrative-justice-court-law-articles-001-009-fa.md)
+- [مواد ۱۰ تا ۱۵](administrative-justice-court-law-articles-010-015-fa.md)
+- [مواد ۱۶ تا ۳۳](administrative-justice-court-law-articles-016-033-fa.md)
+- [مواد ۳۴ تا ۶۴](administrative-justice-court-law-articles-034-064-fa.md)
+- [مواد ۶۵ تا ۷۹](administrative-justice-court-law-articles-065-079-fa.md)
+- [مواد ۸۰ تا ۹۷](administrative-justice-court-law-articles-080-097-fa.md)
+- [مواد ۹۸ تا ۱۲۴](administrative-justice-court-law-articles-098-124-fa.md)
+- وضعیت پوشش متنی: مواد ۱ تا ۱۲۴ ثبت شده‌اند.
+- وضعیت مقابله رسمی: باز؛ متن‌ها هنوز با تصویر روزنامه رسمی قانون پایه و اصلاحیه ۱۴۰۲ به‌صورت سطر‌به‌سطر مقابله نشده‌اند.
