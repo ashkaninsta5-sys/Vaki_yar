@@ -164,3 +164,17 @@
 - صلاحیت شعب و هیأت عمومی، اثر زمانی ابطال، اختلاف صلاحیت و اقدامات پس از رأی ثبت شد.
 - اصلاحات ۱۴۰۲ مواد ۱۰، ۱۱، ۱۲، ۱۴ و ۱۵ در تاریخچه درج شد.
 - وضعیت: `source-collected`؛ مقابله تصویری روزنامه رسمی باز است.
+
+
+## پوشش ماده‌به‌ماده قانون جاری: مواد ۱ تا ۱۲۴
+پرونده‌های متن و تحلیل:
+- مواد ۱ تا ۹: [فایل](administrative-justice-court-law-articles-001-009-fa.md)
+- مواد ۱۰ تا ۱۵: [فایل](administrative-justice-court-law-articles-010-015-fa.md)
+- مواد ۱۶ تا ۳۳: [فایل](administrative-justice-court-law-articles-016-033-fa.md)
+- مواد ۳۴ تا ۶۴: [فایل](administrative-justice-court-law-articles-034-064-fa.md)
+- مواد ۶۵ تا ۷۹: [فایل](administrative-justice-court-law-articles-065-079-fa.md)
+- مواد ۸۰ تا ۹۷: [فایل](administrative-justice-court-law-articles-080-097-fa.md)
+- مواد ۹۸ تا ۱۲۴: [فایل](administrative-justice-court-law-articles-098-124-fa.md)
+
+**وضعیت پوشش:** برای شماره مواد ۱ تا ۱۲۴ پرونده‌های متن و تحلیل تهیه و ثبت شده است. اصلاحات و الحاقات قابل مشاهده در متن تلفیقی ۱۴۰۲ نیز در پرونده‌های مربوط درج شده‌اند.
+**محدودیت اعتبارسنجی:** این پوشش متنی `source-collected` است. مقابله سطر‌به‌سطر با تصویر روزنامه رسمی قانون پایه و اصلاحیه ۱۴۰۲، احراز آخرین اصلاحات احتمالی، و بازبینی مستقل مبالغ/مواعد همچنان باز است. تا پایان این کنترل‌ها برچسب `officially-checked` یا `substantively-complete` صادر نمی‌شود.
