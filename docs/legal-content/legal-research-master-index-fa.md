@@ -326,3 +326,7 @@
 - [قانون دیوان عدالت اداری، مواد ۶۵ تا ۷۹](docs/legal-content/administrative-justice-court-law-articles-065-079-fa.md)
 - [قانون دیوان عدالت اداری، مواد ۸۰ تا ۹۷](docs/legal-content/administrative-justice-court-law-articles-080-097-fa.md)
 - [قانون دیوان عدالت اداری، مواد ۹۸ تا ۱۲۴](docs/legal-content/administrative-justice-court-law-articles-098-124-fa.md)
+
+
+### قانون مدیریت خدمات کشوری: تحلیل مواد ۱ تا ۱۲
+- [مواد ۱ تا ۱۲، فصل تعاریف، متن پژوهشی و تحلیل حقوقی](docs/legal-content/civil-service-management-law-articles-001-012-fa.md) — تدوین و در شاخه main بازخوانی شده؛ مقابله با روزنامه رسمی همچنان باز است.
