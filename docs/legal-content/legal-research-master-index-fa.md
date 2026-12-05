@@ -330,3 +330,14 @@
 
 ### قانون مدیریت خدمات کشوری: تحلیل مواد ۱ تا ۱۲
 - [مواد ۱ تا ۱۲، فصل تعاریف، متن پژوهشی و تحلیل حقوقی](docs/legal-content/civil-service-management-law-articles-001-012-fa.md) — تدوین و در شاخه main بازخوانی شده؛ مقابله با روزنامه رسمی همچنان باز است.
+
+
+### قانون مدیریت خدمات کشوری: تکمیل پژوهشی مواد ۲۴ تا ۱۲۸
+- [مواد ۲۴ تا ۴۰](docs/legal-content/civil-service-management-law-articles-024-040-fa.md)
+- [مواد ۴۱ تا ۶۳](docs/legal-content/civil-service-management-law-articles-041-063-fa.md)
+- [مواد ۶۴ تا ۸۳](docs/legal-content/civil-service-management-law-articles-064-083-fa.md)
+- [مواد ۸۴ تا ۱۰۰](docs/legal-content/civil-service-management-law-articles-084-100-fa.md)
+- [مواد ۱۰۱ تا ۱۱۶](docs/legal-content/civil-service-management-law-articles-101-116-fa.md)
+- [مواد ۱۱۷ تا ۱۲۸](docs/legal-content/civil-service-management-law-articles-117-128-fa.md)
+- [رصد اصلاح ماده ۸۷ در سال ۱۴۰۵](docs/legal-content/civil-service-management-law-article-087-amendment-1405-fa.md) — خبر تصویب، تأیید و ابلاغ ثبت شده؛ روزنامه رسمی و تاریخ اجرا نیازمند احراز است.
+- وضعیت: شرح و تحلیل خلاصه همه مواد ۲۴ تا ۱۲۸ در شش پرونده ماده‌محور ثبت شده است. بازه ۱۳ تا ۲۳ هنوز فایل مستقل ندارد. مقابله رسمی و تکمیل متن کامل تبصره‌ها و جداول همچنان باز است.
