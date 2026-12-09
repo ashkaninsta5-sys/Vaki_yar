@@ -83,5 +83,46 @@ $("importFile").addEventListener("change",async e=>{
 search.addEventListener("input",render);
 if(statusFilter)statusFilter.addEventListener("change",render);
 $("clearSearch").addEventListener("click",()=>{search.value="";render();search.focus()});
+
+const repositorySearch=$("repositorySearch"),repositoryCategory=$("repositoryCategory"),repositoryResults=$("repositoryResults"),repositoryCount=$("repositoryCount"),repositoryHint=$("repositoryHint");
+let repositoryDocs=[];
+function normalizeSearch(value){
+ return String(value||"").toLocaleLowerCase("fa").replace(/[يى]/g,"ی").replace(/ك/g,"ک").replace(/[۰-۹]/g,d=>String("۰۱۲۳۴۵۶۷۸۹".indexOf(d))).replace(/[٠-٩]/g,d=>String("٠١٢٣٤٥٦٧٨٩".indexOf(d))).trim();
+}
+function renderRepositoryCatalog(){
+ if(!repositoryResults)return;
+ const q=normalizeSearch(repositorySearch.value);
+ const category=repositoryCategory.value;
+ const rows=repositoryDocs.filter(d=>(category==="all"||d.category===category)&&(!q||normalizeSearch(d.title+" "+d.searchText+" "+d.path).includes(q)));
+ repositoryCount.textContent=new Intl.NumberFormat("fa-IR").format(repositoryDocs.length)+" پرونده";
+ repositoryResults.replaceChildren();
+ if(!rows.length){const p=document.createElement("p");p.className="search-hint";p.textContent="پرونده‌ای با این عبارت پیدا نشد.";repositoryResults.append(p);return}
+ const shown=rows.slice(0,60);
+ shown.forEach(d=>{
+  const item=document.createElement("article");item.className="repository-result";
+  const title=document.createElement("b");title.textContent=d.title;
+  const meta=document.createElement("small");meta.textContent=d.category+" · "+d.path.split("/").pop();
+  const link=document.createElement("a");link.href="https://github.com/ashkaninsta5-sys/Vaki_yar/blob/main/"+d.path;link.target="_blank";link.rel="noopener noreferrer";link.textContent="بازکردن سند در GitHub ↗";
+  item.append(title,meta,link);repositoryResults.append(item);
+ });
+ if(rows.length>shown.length){const p=document.createElement("p");p.className="search-hint";p.textContent="۶۰ نتیجه نخست از "+new Intl.NumberFormat("fa-IR").format(rows.length)+" نتیجه نمایش داده شده است. برای محدودکردن نتایج، عبارت دقیق‌تری وارد کنید.";repositoryResults.append(p)}
+}
+async function loadRepositoryCatalog(){
+ if(!repositoryResults)return;
+ try{
+  const response=await fetch("legal-library-index.json",{cache:"no-cache"});
+  if(!response.ok)throw new Error("HTTP "+response.status);
+  const data=await response.json();
+  if(data.version!==1||!Array.isArray(data.documents))throw new Error("ساختار فهرست معتبر نیست");
+  repositoryDocs=data.documents.filter(d=>d&&typeof d.title==="string"&&typeof d.path==="string"&&typeof d.category==="string");
+  const categories=[...new Set(repositoryDocs.map(d=>d.category))].sort((a,b)=>a.localeCompare(b,"fa"));
+  categories.forEach(c=>{const option=document.createElement("option");option.value=c;option.textContent=c;repositoryCategory.append(option)});
+  repositoryHint.textContent="جست‌وجو در عنوان، حوزه و نام فایل "+new Intl.NumberFormat("fa-IR").format(repositoryDocs.length)+" پرونده ثبت‌شده در مخزن انجام می‌شود؛ برای متن کامل هر سند، پیوند بازکردن سند را انتخاب کنید.";
+  renderRepositoryCatalog();
+ }catch(error){repositoryCount.textContent="فهرست در دسترس نیست";repositoryResults.replaceChildren();const p=document.createElement("p");p.className="search-hint";p.textContent="بارگذاری فهرست اسناد ناموفق بود. اتصال اینترنت یا انتشار فایل فهرست را بررسی کنید.";repositoryResults.append(p);console.error(error)}
+}
+if(repositorySearch)repositorySearch.addEventListener("input",renderRepositoryCatalog);
+if(repositoryCategory)repositoryCategory.addEventListener("change",renderRepositoryCatalog);
+loadRepositoryCatalog();
 render();
 })();
