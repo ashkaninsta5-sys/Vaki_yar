@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 224,
+  "count": 225,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1346,6 +1346,12 @@
       "path": "https://1ghazi.pro/section/rulings",
       "category": "آرای وحدت رویه",
       "searchText": "آرای وحدت رویه هیأت عمومی دیوان عالی کشور متن کامل از نخستین رأی تا شماره ۸۸۴"
+    },
+    {
+      "title": "درگاه مجموعه قوانین پایه و آرای وحدت رویه",
+      "path": "docs/legal-content/core-laws-and-unity-precedents-library-fa.md",
+      "category": "کتابخانه حقوقی",
+      "searchText": "قانون مدنی قانون مجازات اسلامی کتاب‌های اول تا پنجم آرای وحدت رویه هیأت عمومی دیوان عالی کشور"
     }
   ],
   "lastUpdated": "2026-12-11"
