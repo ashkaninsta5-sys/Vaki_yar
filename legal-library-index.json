@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 229,
+  "count": 230,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1376,6 +1376,12 @@
       "path": "docs/legal-content/islamic-penal-code-1392-articles-107-134-source-capture-fa.md",
       "category": "حقوق کیفری",
       "searchText": "قانون مجازات اسلامی مواد ۱۰۷ تا ۱۳۴ مرور زمان توبه قاعده درأ شروع به جرم شرکت معاونت سردستگی گروه مجرمانه تعدد جرم ماده ۱۳۴"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۱۳۵ تا ۱۷۳، متن پایه با اصلاحات مشخص‌شده",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-135-173-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "قانون مجازات اسلامی مواد ۱۳۵ تا ۱۷۳ تعدد جرم تکرار جرم مسئولیت کیفری موانع مسئولیت دفاع مشروع ادله اثبات اقرار"
     }
   ],
   "lastUpdated": "2026-12-11"
