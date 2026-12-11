@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 238,
+  "count": 239,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1430,6 +1430,12 @@
       "path": "docs/legal-content/islamic-penal-code-1392-articles-540-590-source-capture-fa.md",
       "category": "حقوق کیفری",
       "searchText": "مواد ۵۴۰ تا ۵۹۰ تداخل دیات دیه نفس دیه اعضا مو چشم"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۵۹۱ تا ۶۴۸، دیات اعضا",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-591-648-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "مواد ۵۹۱ تا ۶۴۸ دیه پلک بینی گوش لب زبان دندان گردن فک دست پا ستون فقرات نخاع"
     }
   ],
   "lastUpdated": "2026-12-11"
