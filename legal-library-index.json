@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 266,
+  "count": 267,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1598,6 +1598,12 @@
       "path": "docs/legal-content/unity-precedents/uv-859-1403-11-23-operative-fa.md",
       "category": "آرای وحدت رویه کیفری و جرائم نیروهای مسلح",
       "searchText": "رأی وحدت رویه 859 ۱۴۰۳/۱۱/۲۳ تعزیری بودن مجازات نفی بلد در جاسوسی موضوع ماده ۲۴ قانون مجازات جرائم نیروهای مسلح"
+    },
+    {
+      "title": "رأی وحدت رویه شماره 857 هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-857-1403-10-11-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و دیات",
+      "searchText": "رأی وحدت رویه 857 ۱۴۰۳/۱۰/۱۱ دیه شکستگی متعدد مهره‌های ستون فقرات ناشی از یک رفتار واحد"
     }
   ],
   "lastUpdated": "2026-12-11"
