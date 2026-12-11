@@ -1,19 +1,577 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 290,
+  "count": 291,
   "documents": [
     {
-      "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
-      "path": "docs/legal-content/administrative-justice-articles-001-012-reconstructed-fa.md",
+      "title": "آرشیو جامع آرای وحدت رویه هیأت عمومی دیوان عالی کشور، ۶۱۰ رأی",
+      "path": "https://1ghazi.pro/section/rulings",
+      "category": "آرای وحدت رویه",
+      "searchText": "آرای وحدت رویه هیأت عمومی دیوان عالی کشور متن کامل از نخستین رأی تا شماره ۸۸۴"
+    },
+    {
+      "title": "اجرای احکام مدنی",
+      "path": "docs/legal-content/civil-enforcement-execution-third-party-objections-fa.md",
+      "category": "آیین دادرسی مدنی",
+      "searchText": "اجرای احکام مدنی civil enforcement execution third party objections fa.md"
+    },
+    {
+      "title": "ارث و وصیت",
+      "path": "docs/legal-content/inheritance-hejb-furud-shares-calculations-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "ارث و وصیت inheritance hejb furud shares calculations fa.md"
+    },
+    {
+      "title": "ارث و وصیت",
+      "path": "docs/legal-content/inheritance-wills-estate-inventory-liquidation-partition-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "ارث و وصیت inheritance wills estate inventory liquidation partition fa.md"
+    },
+    {
+      "title": "امور حسبی",
+      "path": "docs/legal-content/non-contentious-matters-estate-guardianship-missing-persons-fa.md",
+      "category": "امور حسبی",
+      "searchText": "امور حسبی non contentious matters estate guardianship missing persons fa.md"
+    },
+    {
+      "title": "اهلیت، حجر و معاملات صغار",
+      "path": "docs/legal-content/capacity-incapacity-minors-transactions-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "اهلیت، حجر و معاملات صغار capacity incapacity minors transactions fa.md"
+    },
+    {
+      "title": "پروتکل راستی‌آزمایی روزنامه رسمی",
+      "path": "docs/legal-content/official-gazette-verification-protocol-fa.md",
+      "category": "اعتبارسنجی منابع",
+      "searchText": "پروتکل راستی‌آزمایی روزنامه رسمی official gazette verification protocol fa.md"
+    },
+    {
+      "title": "حضانت، ولایت، قیمومت و حقوق کودک",
+      "path": "docs/legal-content/child-custody-guardianship-curatorship-minors-rights-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "حضانت، ولایت، قیمومت و حقوق کودک child custody guardianship curatorship minors rights fa.md"
+    },
+    {
+      "title": "حقوق تجارت",
+      "path": "docs/legal-content/commercial-law-companies-securities-instruments-bankruptcy-fa.md",
+      "category": "حقوق تجارت",
+      "searchText": "حقوق تجارت commercial law companies securities instruments bankruptcy fa.md"
+    },
+    {
+      "title": "حقوق مالی زوجه و طلاق",
+      "path": "docs/legal-content/divorce-wife-financial-rights-ojrat-nahleh-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "حقوق مالی زوجه و طلاق divorce wife financial rights ojrat nahleh fa.md"
+    },
+    {
+      "title": "حقوق و تکالیف زوجین و روابط خانوادگی",
+      "path": "docs/legal-content/spousal-rights-duties-family-relations-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "حقوق و تکالیف زوجین و روابط خانوادگی spousal rights duties family relations fa.md"
+    },
+    {
+      "title": "درگاه مجموعه قوانین پایه و آرای وحدت رویه",
+      "path": "docs/legal-content/core-laws-and-unity-precedents-library-fa.md",
+      "category": "کتابخانه حقوقی",
+      "searchText": "قانون مدنی قانون مجازات اسلامی کتاب‌های اول تا پنجم آرای وحدت رویه هیأت عمومی دیوان عالی کشور"
+    },
+    {
+      "title": "دفتر بازیابی و بازسازی اسناد حقوقی",
+      "path": "docs/legal-content/recovery-and-reconstruction-register-2026-12-05-fa.md",
+      "category": "مدیریت پژوهش",
+      "searchText": "دفتر بازیابی و بازسازی اسناد حقوقی recovery and reconstruction register 2026 12 05 fa.md"
+    },
+    {
+      "title": "دفتر جامع وضعیت تکمیل پرونده‌های حقوقی",
+      "path": "docs/legal-content/master-completion-register-2026-12-05-fa.md",
+      "category": "مدیریت پژوهش",
+      "searchText": "دفتر جامع وضعیت تکمیل پرونده‌های حقوقی master completion register 2026 12 05 fa.md"
+    },
+    {
+      "title": "دفتر مادر یکپارچه آرای وحدت رویه کیفری",
+      "path": "docs/legal-content/criminal-unity-precedents-master-register-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "آرای وحدت رویه کیفری، دیوان عالی کشور، حقوق جزای عمومی و اختصاصی، آیین دادرسی کیفری، اجرای احکام، منطوق کامل"
+    },
+    {
+      "title": "دفتر یکپارچه قوانین کتابخانه وکیل‌یار",
+      "path": "docs/legal-content/unified-laws-library-register-fa.md",
+      "category": "کتابخانه حقوقی",
+      "searchText": "دفتر یکپارچه قوانین کتابخانه وکیل‌یار unified laws library register fa"
+    },
+    {
+      "title": "رأی وحدت رویه شماره 852 هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-852-1403-06-20-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و جرائم علیه اموال",
+      "searchText": "رأی وحدت رویه 852 ۱۴۰۳/۰۶/۲۰ وصف کیفری ترهین مال منتقل‌شده به دیگری به عنوان مال خود"
+    },
+    {
+      "title": "رأی وحدت رویه شماره 853 هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-853-1403-07-17-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و آیین دادرسی کیفری",
+      "searchText": "رأی وحدت رویه 853 ۱۴۰۳/۰۷/۱۷ صلاحیت محلی در کلاهبرداری غیررایانه‌ای و محل افتتاح حساب شاکی"
+    },
+    {
+      "title": "رأی وحدت رویه شماره 854 هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-854-1403-08-08-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و آیین دادرسی کیفری",
+      "searchText": "رأی وحدت رویه 854 ۱۴۰۳/۰۸/۰۸ حدود اعاده دادرسی پس از اعمال ماده ۴۷۷ قانون آیین دادرسی کیفری"
+    },
+    {
+      "title": "رأی وحدت رویه شماره 857 هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-857-1403-10-11-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و دیات",
+      "searchText": "رأی وحدت رویه 857 ۱۴۰۳/۱۰/۱۱ دیه شکستگی متعدد مهره‌های ستون فقرات ناشی از یک رفتار واحد"
+    },
+    {
+      "title": "رأی وحدت رویه شماره 859 هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-859-1403-11-23-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و جرائم نیروهای مسلح",
+      "searchText": "رأی وحدت رویه 859 ۱۴۰۳/۱۱/۲۳ تعزیری بودن مجازات نفی بلد در جاسوسی موضوع ماده ۲۴ قانون مجازات جرائم نیروهای مسلح"
+    },
+    {
+      "title": "رأی وحدت رویه شماره 860 هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-860-1403-12-14-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و دیات",
+      "searchText": "رأی وحدت رویه 860 ۱۴۰۳/۱۲/۱۴ تعدد دیات در زوال دائمی منافع ضبط ادرار و مدفوع"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۶۲ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-862-1404-02-23-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و مواد مخدر",
+      "searchText": "رأی وحدت رویه ۸۶۲ ۱۴۰۴/۰۲/۲۳ ماده ۱۸ قانون مبارزه با مواد مخدر اجیر به خدمت گماردن یک نفر بیش از یک نفر ماده ۱۳۰ قانون مجازات اسلامی"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۶۳ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-863-1404-03-20-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و صلاحیت",
+      "searchText": "رأی وحدت رویه ۸۶۳ ۱۴۰۴/۰۳/۲۰ ماده ۳۱۱ شرکا معاونان جرم صلاحیت ذاتی محلی دادگاه کیفری انقلاب نظامی"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۶۴ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-864-1404-03-20-operative-fa.md",
+      "category": "آرای وحدت رویه حقوقی و صلاحیت",
+      "searchText": "رأی وحدت رویه ۸۶۴ ۱۴۰۴/۰۳/۲۰ مطالبه دیه خسارت بیت المال وزارت دادگستری محل اقامت خواهان محل وقوع جرم"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۶۵ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-865-1404-04-31-operative-fa.md",
+      "category": "آرای وحدت رویه حقوقی و صلاحیت",
+      "searchText": "رأی وحدت رویه ۸۶۵ ۱۴۰۴/۰۴/۳۱ دادگاه صلح دعاوی مالی منقول غیرمنقول نصاب یک میلیارد ریال ماده ۱۲ قانون شوراهای حل اختلاف تبصره ۴ ماده ۲۰"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۶۶ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-866-1404-04-31-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری",
+      "searchText": "رأی وحدت رویه ۸۶۶ ۱۴۰۴/۰۴/۳۱ اعمال کیفیات مخففه مجازات ترکیبی مواد ۳۷ و ۳۹ قانون مجازات اسلامی اختیار دادگاه تقلیل تبدیل هر مجازات"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۶۷ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-867-1404-05-28-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و نظامی",
+      "searchText": "رأی وحدت رویه ۸۶۷ ۱۴۰۴/۰۵/۲۸ تیراندازی سهوی نظامی فاقد وصف مجرمانه مسئولیت مدنی جبران خسارت ماده ۴۱ قانون مجازات جرایم نیروهای مسلح اصل ۳۶ قانون اساسی ماده ۲ قانون مجازات اسلامی"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۶۸ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-868-1404-05-28-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری",
+      "searchText": "رأی وحدت رویه ۸۶۸ ۱۴۰۴/۰۵/۲۸ صلاحیت محلی جرم پولشویی ماده ۳۱۰ آیین دادرسی کیفری ماده ۱۱ قانون مبارزه با پولشویی شعب تخصصی مرکز استان محل وقوع جرم"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۶۹ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-869-1404-06-25-operative-fa.md",
+      "category": "آرای وحدت رویه حقوقی و بیمه",
+      "searchText": "رأی وحدت رویه ۸۶۹ ۱۴۰۴/۰۶/۲۵ راننده مسبب حادثه خسارت بدنی بیمه حوادث دیه ارش قیمت یوم الاداء زمان پرداخت ماده ۳ و ۱۰ بیمه اجباری ماده ۴۹۰ مجازات اسلامی"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۷۰ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-870-1404-07-22-operative-fa.md",
+      "category": "آرای وحدت رویه حقوقی و تجاری",
+      "searchText": "رأی وحدت رویه ۸۷۰ ۱۴۰۴/۰۷/۲۲ چک صیادی ثبت سامانه صیاد چکاوک ماده ۲۱ مکرر قانون صدور چک دعوای الزام صادرکننده به ثبت چک قابلیت استماع"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۷۱ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-871-1404-09-11-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و حقوق عمومی",
+      "searchText": "رأی وحدت رویه ۸۷۱ ۱۴۰۴/۰۹/۱۱ سازمان بازرسی کل کشور مهلت بیست روز تجدیدنظرخواهی تاریخ تسلیم دفتر دادگاه مواد ۶ قانون تشکیل سازمان بازرسی ۴۳۹ و ۴۳۲ آیین دادرسی کیفری"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۷۲ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-872-1404-09-11-operative-fa.md",
+      "category": "آرای وحدت رویه حقوقی و تجاری",
+      "searchText": "رأی وحدت رویه ۸۷۲ ۱۴۰۴/۰۹/۱۱ ورشکستگی شرکت تجارتی مدیران صاحبان امضاء چک خسارت تأخیر تأدیه مواد ۴۲۱ قانون تجارت ۱۹ قانون صدور چک رأی ۱۵۵ و ۷۸۸"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۷۳ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-873-1404-09-25-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و حقوق عمومی",
+      "searchText": "رأی وحدت رویه ۸۷۳ ۱۴۰۴/۰۹/۲۵ دادگاه صلح قابلیت فرجام‌خواهی دیوان عالی کشور اسقاط حق تجدیدنظرخواهی انقضای مهلت تبصره ۵ ماده ۱۲ قانون شوراهای حل اختلاف ماده ۴۷۱"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۷۴ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-874-1404-10-23-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری",
+      "searchText": "رأی وحدت رویه ۸۷۴ ۱۴۰۴/۱۰/۲۳ ماده ۶۲ قانون مجازات اسلامی نظارت سامانه الکترونیکی پابند الکترونیکی پیش از اعزام به زندان جرایم تعزیری درجه پنج تا هشت ماده ۵۵۳ آیین دادرسی کیفری"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۷۵ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-875-1404-10-23-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری",
+      "searchText": "رأی وحدت رویه ۸۷۵ ۱۴۰۴/۱۰/۲۳ دادگاه صلح صلاحیت نسبی جرایم تعزیری درجه هفت و هشت جرم مهم‌تر رسیدگی توأمان ماده ۳۱۳ ماده ۳۱۴ ماده ۴۷۱"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۷۶، مورخ ۱۴۰۴/۱۱/۲۱، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-876-1404-11-21-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و حقوق عمومی",
+      "searchText": "رأی وحدت رویه ۸۷۶ مطالبه ضرر و زیان ناشی از جرم دستگاه دولتی دادخواست هزینه دادرسی دادستان ماده ۱۵ آیین دادرسی کیفری"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۷۷، مورخ ۱۴۰۵/۰۳/۱۲، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-877-1405-03-12-operative-fa.md",
+      "category": "آرای وحدت رویه حقوق تجارت و ورشکستگی",
+      "searchText": "رأی وحدت رویه ۸۷۷ ورشکستگی خسارت کاهش ارزش دین تورم ماده ۵۲۲ دارایی مازاد اداره تصفیه"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۷۸، مورخ ۱۴۰۵/۰۳/۲۶، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-878-1405-03-26-operative-fa.md",
+      "category": "آرای وحدت رویه قاچاق کالا و ارز",
+      "searchText": "رأی وحدت رویه ۸۷۸ مابه التفاوت نرخ ارز تأخیر تعهدات ارزی واردکنندگان تبصره ۵ ماده ۲ سازمان تعزیرات حکومتی"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۷۹، مورخ ۱۴۰۵/۰۴/۰۹، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-879-1405-04-09-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری",
+      "searchText": "رأی وحدت رویه ۸۷۹ صلاحیت دادگاه کیفری دو دادگاه صلح تغییر کاربری غیرمجاز اراضی زراعی باغ قلع و قمع بنا"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۸۰، مورخ ۱۴۰۵/۰۵/۲۰، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-880-1405-05-20-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری",
+      "searchText": "رأی وحدت رویه ۸۸۰ ممنوعیت خروج از کشور ابطال گذرنامه حمل نگهداری مواد مخدر در محدوده جغرافیایی کشور"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۸۱ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-881-1405-06-17-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری",
+      "searchText": "رأی وحدت رویه ۸۸۱ ۱۴۰۵/۰۶/۱۷ عدم تمدید پروانه حمل سلاح شکاری سه ماه ماده ۹ و ۱۸ ضبط سلاح جزای نقدی"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۸۲ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-882-1405-06-17-operative-fa.md",
+      "category": "آرای وحدت رویه حقوقی",
+      "searchText": "رأی وحدت رویه ۸۸۲ ۱۴۰۵/۰۶/۱۷ ملک واقع در طرح تملک شهرداری انتقال رسمی به ثالث مطالبه بهای روز ماده ۲۲ قانون ثبت"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۸۳ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-883-1405-07-21-operative-fa.md",
+      "category": "آرای وحدت رویه حقوقی",
+      "searchText": "رأی وحدت رویه ۸۸۳ ۱۴۰۵/۰۷/۲۱ چک غیرتاجر خسارت تأخیر تأدیه مبدأ تاریخ چک گذشت پنج سال ماده ۳ قانون صدور چک"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۸۴ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-884-1405-08-19-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری",
+      "searchText": "رأی وحدت رویه ۸۸۴ ۱۴۰۵/۰۸/۱۹ انتقال مال غیر رد اصل مال غیرمنقول ابطال سند رسمی بدون تقدیم دادخواست ماده ۴۷۱"
+    },
+    {
+      "title": "شناسنامه و وضعیت تنقیح قانون مدنی ایران",
+      "path": "docs/legal-content/iran-civil-code.json",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی شناسنامه منبع تاریخچه اصلاحات وضعیت تنقیح"
+    },
+    {
+      "title": "طلاق قضایی، عسر و حرج و وکالت در طلاق",
+      "path": "docs/legal-content/judicial-divorce-hardship-delegation-remarriage-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "طلاق قضایی، عسر و حرج و وکالت در طلاق judicial divorce hardship delegation remarriage fa.md"
+    },
+    {
+      "title": "فسخ و بطلان نکاح، تدلیس و عیوب ازدواج",
+      "path": "docs/legal-content/annulment-rescission-fraud-defects-marriage-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "فسخ و بطلان نکاح، تدلیس و عیوب ازدواج annulment rescission fraud defects marriage fa.md"
+    },
+    {
+      "title": "قانون آیین دادرسی کیفری، پرونده پژوهش",
+      "path": "docs/legal-content/criminal-procedure-code-research-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "قانون آیین دادرسی کیفری، پرونده پژوهش criminal procedure code research fa.md"
+    },
+    {
+      "title": "قانون اساسی جمهوری اسلامی ایران، پرونده پژوهش",
+      "path": "docs/legal-content/constitution-of-iran-research-fa.md",
+      "category": "حقوق عمومی",
+      "searchText": "قانون اساسی جمهوری اسلامی ایران، پرونده پژوهش constitution of iran research fa.md"
+    },
+    {
+      "title": "قانون اساسی جمهوری اسلامی ایران، دفتر ثبت مادر",
+      "path": "docs/legal-content/constitution-of-iran-master-register-fa.md",
+      "category": "حقوق عمومی",
+      "searchText": "قانون اساسی جمهوری اسلامی ایران، دفتر ثبت مادر constitution of iran master register fa.md"
+    },
+    {
+      "title": "قانون اساسی جمهوری اسلامی ایران، گزارش ممیزی",
+      "path": "docs/legal-content/constitution-amendment-1368-official-gazette-audit-fa.md",
+      "category": "حقوق عمومی",
+      "searchText": "قانون اساسی جمهوری اسلامی ایران، گزارش ممیزی constitution amendment 1368 official gazette audit fa.md"
+    },
+    {
+      "title": "قانون اساسی جمهوری اسلامی ایران، ممیزی منبع",
+      "path": "docs/legal-content/constitution-original-1358-source-audit-fa.md",
+      "category": "حقوق عمومی",
+      "searchText": "قانون اساسی جمهوری اسلامی ایران، ممیزی منبع constitution original 1358 source audit fa.md"
+    },
+    {
+      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۰۱ تا ۰۱۷",
+      "path": "docs/legal-content/constitution-principles-001-017-fa.md",
+      "category": "حقوق عمومی",
+      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۰۱ تا ۰۱۷ constitution principles 001 017 fa.md"
+    },
+    {
+      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۰۱ تا ۰۱۸",
+      "path": "docs/legal-content/constitution-articles-001-018-reconstructed-fa.md",
+      "category": "حقوق عمومی",
+      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۰۱ تا ۰۱۸ constitution articles 001 018 reconstructed fa.md"
+    },
+    {
+      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۱۸ تا ۰۴۲",
+      "path": "docs/legal-content/constitution-principles-018-042-fa.md",
+      "category": "حقوق عمومی",
+      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۱۸ تا ۰۴۲ constitution principles 018 042 fa.md"
+    },
+    {
+      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۴۳ تا ۰۶۱",
+      "path": "docs/legal-content/constitution-principles-043-061-fa.md",
+      "category": "حقوق عمومی",
+      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۴۳ تا ۰۶۱ constitution principles 043 061 fa.md"
+    },
+    {
+      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۶۲ تا ۰۷۰",
+      "path": "docs/legal-content/constitution-principles-062-070-fa.md",
+      "category": "حقوق عمومی",
+      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۶۲ تا ۰۷۰ constitution principles 062 070 fa.md"
+    },
+    {
+      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۷۱ تا ۰۸۰",
+      "path": "docs/legal-content/constitution-principles-071-080-fa.md",
+      "category": "حقوق عمومی",
+      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۷۱ تا ۰۸۰ constitution principles 071 080 fa.md"
+    },
+    {
+      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۸۱ تا ۰۹۰",
+      "path": "docs/legal-content/constitution-principles-081-090-fa.md",
+      "category": "حقوق عمومی",
+      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۸۱ تا ۰۹۰ constitution principles 081 090 fa.md"
+    },
+    {
+      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۹۱ تا ۱۰۰",
+      "path": "docs/legal-content/constitution-principles-091-100-fa.md",
+      "category": "حقوق عمومی",
+      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۹۱ تا ۱۰۰ constitution principles 091 100 fa.md"
+    },
+    {
+      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۱۰۱ تا ۱۱۰",
+      "path": "docs/legal-content/constitution-principles-101-110-fa.md",
+      "category": "حقوق عمومی",
+      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۱۰۱ تا ۱۱۰ constitution principles 101 110 fa.md"
+    },
+    {
+      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۱۱۱ تا ۱۷۷",
+      "path": "docs/legal-content/constitution-principles-111-177-fa.md",
+      "category": "حقوق عمومی",
+      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۱۱۱ تا ۱۷۷ constitution principles 111 177 fa.md"
+    },
+    {
+      "title": "قانون انتخابات ریاست‌جمهوری اسلامی ایران، متن کامل مواد ۰۰۱ تا ۰۹۴",
+      "path": "docs/legal-content/presidential-election-law-full-text-articles-001-094-fa.md",
+      "category": "حقوق انتخابات",
+      "searchText": "قانون انتخابات ریاست جمهوری اسلامی ایران متن کامل ۹۴ ماده ۲۹ تبصره متن تجمیعی اصلاحات تا ۱۴۰۳/۰۳/۰۱"
+    },
+    {
+      "title": "قانون انتخابات ریاست‌جمهوری، پرونده پژوهش",
+      "path": "docs/legal-content/presidential-election-law-research-fa.md",
+      "category": "حقوق انتخابات",
+      "searchText": "قانون انتخابات ریاست‌جمهوری، پرونده پژوهش presidential election law research fa.md"
+    },
+    {
+      "title": "قانون انتخابات مجلس شورای اسلامی، پرونده پژوهش",
+      "path": "docs/legal-content/parliamentary-election-law-research-fa.md",
+      "category": "حقوق انتخابات",
+      "searchText": "قانون انتخابات مجلس شورای اسلامی، پرونده پژوهش parliamentary election law research fa.md"
+    },
+    {
+      "title": "قانون انتخابات مجلس شورای اسلامی، متن یکپارچه مواد ۱ تا ۱۱۵",
+      "path": "docs/legal-content/parliamentary-election-law-full-text-articles-001-115-fa.md",
+      "category": "حقوق انتخابات",
+      "searchText": "قانون انتخابات مجلس شورای اسلامی متن یکپارچه مواد ۱ تا ۱۱۵ تبصره بند اصلاحات انتخابات مجلس"
+    },
+    {
+      "title": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۰۱ تا ۰۰۶",
+      "path": "docs/legal-content/parliamentary-election-law-articles-001-006-fa.md",
+      "category": "حقوق انتخابات",
+      "searchText": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۰۱ تا ۰۰۶ parliamentary election law articles 001 006 fa.md"
+    },
+    {
+      "title": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۰۷ تا ۰۲۹",
+      "path": "docs/legal-content/parliamentary-election-law-articles-007-029-fa.md",
+      "category": "حقوق انتخابات",
+      "searchText": "قانون انتخابات مجلس شورای اسلامی مواد ۷ تا ۲۹ متن جاری اصلاحات ۱۴۰۲"
+    },
+    {
+      "title": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۳۰ تا ۰۳۳",
+      "path": "docs/legal-content/parliamentary-election-law-articles-030-033-fa.md",
+      "category": "حقوق انتخابات",
+      "searchText": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۳۰ تا ۰۳۳ متن کامل مواد قانون انتخابات مجلس شورای اسلامی اصلاحات ۱۴۰۲"
+    },
+    {
+      "title": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۳۴ تا ۰۵۲",
+      "path": "docs/legal-content/parliamentary-election-law-articles-034-052-fa.md",
+      "category": "حقوق انتخابات",
+      "searchText": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۳۴ تا ۰۵۲ متن کامل مواد قانون انتخابات مجلس شورای اسلامی اصلاحات ۱۴۰۲"
+    },
+    {
+      "title": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۵۳ تا ۰۶۹",
+      "path": "docs/legal-content/parliamentary-election-law-articles-053-069-fa.md",
+      "category": "حقوق انتخابات",
+      "searchText": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۵۳ تا ۰۶۹ متن کامل مواد قانون انتخابات مجلس شورای اسلامی اصلاحات ۱۴۰۲"
+    },
+    {
+      "title": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۷۰ تا ۱۱۵ (ثبت اولیه و نیازمند مقابله)",
+      "path": "docs/legal-content/parliamentary-election-law-articles-070-115-fa.md",
+      "category": "حقوق انتخابات",
+      "searchText": "قانون انتخابات مجلس شورای اسلامی مواد ۷۰ تا ۱۱۵ متن تجمیعی اصلاحات ۱۴۰۲ ثبت اولیه نیازمند مقابله ماده ۸۳ ناقص"
+    },
+    {
+      "title": "قانون تشکیلات و انتخابات شوراها، پرونده پژوهش",
+      "path": "docs/legal-content/councils-election-law-research-fa.md",
+      "category": "حقوق انتخابات",
+      "searchText": "قانون تشکیلات و انتخابات شوراها، پرونده پژوهش councils election law research fa.md"
+    },
+    {
+      "title": "قانون تملک آپارتمان‌ها",
+      "path": "docs/legal-content/apartment-ownership-common-areas-management-fa.md",
+      "category": "املاک",
+      "searchText": "قانون تملک آپارتمان‌ها apartment ownership common areas management fa.md"
+    },
+    {
+      "title": "قانون حمایت خانواده",
+      "path": "docs/legal-content/family-law-counseling-centers-directive-1403-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "قانون حمایت خانواده family law counseling centers directive 1403 fa.md"
+    },
+    {
+      "title": "قانون حمایت خانواده",
+      "path": "docs/legal-content/family-law-custody-visitation-opinions-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "قانون حمایت خانواده family law custody visitation opinions fa.md"
+    },
+    {
+      "title": "قانون حمایت خانواده",
+      "path": "docs/legal-content/family-law-divorce-financial-rights-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "قانون حمایت خانواده family law divorce financial rights fa.md"
+    },
+    {
+      "title": "قانون حمایت خانواده",
+      "path": "docs/legal-content/family-law-financial-rights-precedents-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "قانون حمایت خانواده family law financial rights precedents fa.md"
+    },
+    {
+      "title": "قانون حمایت خانواده",
+      "path": "docs/legal-content/family-law-precedents-advisory-opinions-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "قانون حمایت خانواده family law precedents advisory opinions fa.md"
+    },
+    {
+      "title": "قانون حمایت خانواده، پرونده پژوهش",
+      "path": "docs/legal-content/family-law-research-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "قانون حمایت خانواده، پرونده پژوهش family law research fa.md"
+    },
+    {
+      "title": "قانون حمایت خانواده، ممیزی منبع",
+      "path": "docs/legal-content/family-law-source-audit-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "قانون حمایت خانواده، ممیزی منبع family law source audit fa.md"
+    },
+    {
+      "title": "قانون حمایت خانواده، مواد ۰۰۱ تا ۰۱۵",
+      "path": "docs/legal-content/family-law-executive-regulation-articles-001-015-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "قانون حمایت خانواده، مواد ۰۰۱ تا ۰۱۵ family law executive regulation articles 001 015 fa.md"
+    },
+    {
+      "title": "قانون حمایت خانواده، مواد ۰۰۱ تا ۰۲۳",
+      "path": "docs/legal-content/family-law-articles-001-023-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "قانون حمایت خانواده، مواد ۰۰۱ تا ۰۲۳ family law articles 001 023 fa.md"
+    },
+    {
+      "title": "قانون حمایت خانواده، مواد ۰۱۶ تا ۰۴۶",
+      "path": "docs/legal-content/family-law-executive-regulation-articles-016-046-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "قانون حمایت خانواده، مواد ۰۱۶ تا ۰۴۶ family law executive regulation articles 016 046 fa.md"
+    },
+    {
+      "title": "قانون حمایت خانواده، مواد ۰۲۴ تا ۰۳۹",
+      "path": "docs/legal-content/family-law-articles-024-039-divorce-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "قانون حمایت خانواده، مواد ۰۲۴ تا ۰۳۹ family law articles 024 039 divorce fa.md"
+    },
+    {
+      "title": "قانون حمایت خانواده، مواد ۰۴۰ تا ۰۴۸",
+      "path": "docs/legal-content/family-law-articles-040-048-custody-pension-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "قانون حمایت خانواده، مواد ۰۴۰ تا ۰۴۸ family law articles 040 048 custody pension fa.md"
+    },
+    {
+      "title": "قانون حمایت خانواده، مواد ۰۴۷ تا ۰۶۹",
+      "path": "docs/legal-content/family-law-executive-regulation-articles-047-069-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "قانون حمایت خانواده، مواد ۰۴۷ تا ۰۶۹ family law executive regulation articles 047 069 fa.md"
+    },
+    {
+      "title": "قانون حمایت خانواده، مواد ۰۴۹ تا ۰۵۶",
+      "path": "docs/legal-content/family-law-articles-049-056-criminal-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "قانون حمایت خانواده، مواد ۰۴۹ تا ۰۵۶ family law articles 049 056 criminal fa.md"
+    },
+    {
+      "title": "قانون حمایت خانواده، مواد ۰۵۷ تا ۰۵۸",
+      "path": "docs/legal-content/family-law-articles-057-058-and-executive-regulation-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "قانون حمایت خانواده، مواد ۰۵۷ تا ۰۵۸ family law articles 057 058 and executive regulation fa.md"
+    },
+    {
+      "title": "قانون دیوان عدالت اداری، پرونده پژوهش",
+      "path": "docs/legal-content/administrative-justice-court-law-research-fa.md",
       "category": "حقوق اداری",
-      "searchText": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲ administrative justice articles 001 012 reconstructed fa.md"
+      "searchText": "قانون دیوان عدالت اداری، پرونده پژوهش administrative justice court law research fa.md"
+    },
+    {
+      "title": "قانون دیوان عدالت اداری، دفتر تنقیح و تجمیع",
+      "path": "docs/legal-content/administrative-justice-court-law-consolidated-register-fa.md",
+      "category": "حقوق اداری",
+      "searchText": "قانون دیوان عدالت اداری، دفتر تنقیح و تجمیع administrative justice court law consolidated register fa.md"
+    },
+    {
+      "title": "قانون دیوان عدالت اداری، دفتر ثبت مادر",
+      "path": "docs/legal-content/administrative-justice-court-law-master-register-fa.md",
+      "category": "حقوق اداری",
+      "searchText": "قانون دیوان عدالت اداری، دفتر ثبت مادر administrative justice court law master register fa.md"
     },
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۰۹",
       "path": "docs/legal-content/administrative-justice-court-law-articles-001-009-fa.md",
       "category": "حقوق اداری",
       "searchText": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۰۹ administrative justice court law articles 001 009 fa.md"
+    },
+    {
+      "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
+      "path": "docs/legal-content/administrative-justice-articles-001-012-reconstructed-fa.md",
+      "category": "حقوق اداری",
+      "searchText": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲ administrative justice articles 001 012 reconstructed fa.md"
     },
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۱۰ تا ۰۱۵",
@@ -52,46 +610,388 @@
       "searchText": "قانون دیوان عدالت اداری، مواد ۰۹۸ تا ۱۲۴ administrative justice court law articles 098 124 fa.md"
     },
     {
-      "title": "قانون دیوان عدالت اداری، دفتر تنقیح و تجمیع",
-      "path": "docs/legal-content/administrative-justice-court-law-consolidated-register-fa.md",
-      "category": "حقوق اداری",
-      "searchText": "قانون دیوان عدالت اداری، دفتر تنقیح و تجمیع administrative justice court law consolidated register fa.md"
+      "title": "قانون شوراها، مواد ۰۳۴ تا ۰۵۲",
+      "path": "docs/legal-content/councils-election-law-articles-034-052-fa.md",
+      "category": "حقوق عمومی و انتخابات",
+      "searchText": "قانون تشکیلات وظایف و انتخابات شوراهای اسلامی کشور مواد 34 تا 52 شرایط انتخاب شوندگان هیأت اجرائی"
     },
     {
-      "title": "قانون دیوان عدالت اداری، دفتر ثبت مادر",
-      "path": "docs/legal-content/administrative-justice-court-law-master-register-fa.md",
-      "category": "حقوق اداری",
-      "searchText": "قانون دیوان عدالت اداری، دفتر ثبت مادر administrative justice court law master register fa.md"
+      "title": "قانون شوراها، مواد ۰۵۳ تا ۰۸۳",
+      "path": "docs/legal-content/councils-election-law-articles-053-083-fa.md",
+      "category": "حقوق عمومی و انتخابات",
+      "searchText": "مواد 53 تا 83 قانون تشکیلات وظایف و انتخابات شوراهای اسلامی کشور انتخابات نظارت اجرایی"
     },
     {
-      "title": "قانون دیوان عدالت اداری، پرونده پژوهش",
-      "path": "docs/legal-content/administrative-justice-court-law-research-fa.md",
-      "category": "حقوق اداری",
-      "searchText": "قانون دیوان عدالت اداری، پرونده پژوهش administrative justice court law research fa.md"
+      "title": "قانون شوراها، مواد ۰۸۴ تا ۱۰۱",
+      "path": "docs/legal-content/councils-election-law-articles-084-101-fa.md",
+      "category": "حقوق عمومی و انتخابات",
+      "searchText": "مواد 84 تا 101 قانون شوراها تخلفات انتخاباتی تبلیغات انتخابات"
     },
     {
-      "title": "فسخ و بطلان نکاح، تدلیس و عیوب ازدواج",
-      "path": "docs/legal-content/annulment-rescission-fraud-defects-marriage-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "فسخ و بطلان نکاح، تدلیس و عیوب ازدواج annulment rescission fraud defects marriage fa.md"
+      "title": "قانون شوراها، مواد ۱۰۲ تا ۱۱۶",
+      "path": "docs/legal-content/councils-election-law-articles-102-116-fa.md",
+      "category": "حقوق عمومی و انتخابات",
+      "searchText": "مواد 102 تا 116 قانون شوراها وظایف و اختیارات شوراها شهردار دهیار"
     },
     {
-      "title": "قانون تملک آپارتمان‌ها",
-      "path": "docs/legal-content/apartment-ownership-common-areas-management-fa.md",
-      "category": "املاک",
-      "searchText": "قانون تملک آپارتمان‌ها apartment ownership common areas management fa.md"
+      "title": "قانون شوراها، مواد ۱۱۷ تا ۱۳۰",
+      "path": "docs/legal-content/councils-election-law-articles-117-130-fa.md",
+      "category": "حقوق عمومی و انتخابات",
+      "searchText": "مواد 117 تا 130 قانون شوراها نظارت حل اختلاف تخلفات شوراها سایر مقررات"
     },
     {
-      "title": "اهلیت، حجر و معاملات صغار",
-      "path": "docs/legal-content/capacity-incapacity-minors-transactions-fa.md",
+      "title": "قانون شوراها، مواد ۱۳۱ تا ۱۳۷",
+      "path": "docs/legal-content/councils-election-law-articles-131-137-fa.md",
+      "category": "حقوق عمومی و انتخابات",
+      "searchText": "مواد ۱۳۱ تا ۱۳۷ قانون شوراهای اسلامی کشور مقامات اجرایی نسخ قوانین مقررات پایانی"
+    },
+    {
+      "title": "قانون شوراها، مواد ۳۱ (منسوخ)، ۳۱ مکرر، ۳۲ و ۳۳",
+      "path": "docs/legal-content/councils-election-law-articles-031-033-fa.md",
+      "category": "حقوق اساسی و انتخابات",
+      "searchText": "قانون شوراها ماده ۳۱ منسوخ ماده ۳۱ مکرر الحاقی ۱۴۰۳ ماده ۳۲ هیأت اجرایی شهرستان ماده ۳۳ هیأت اجرایی بخش"
+    },
+    {
+      "title": "قانون شوراهای اسلامی کشور، متن یکپارچه کامل مواد ۱ تا ۱۳۷",
+      "path": "docs/legal-content/councils-election-law-full-text-articles-001-137-fa.md",
+      "category": "حقوق عمومی و انتخابات",
+      "searchText": "متن کامل یکپارچه قانون تشکیلات وظایف و انتخابات شوراهای اسلامی کشور انتخاب شهرداران دهیاران مواد ۱ تا ۱۳۷"
+    },
+    {
+      "title": "قانون شوراهای اسلامی کشور، مواد ۰۰۱ تا ۰۰۷",
+      "path": "docs/legal-content/councils-election-law-articles-001-007-fa.md",
+      "category": "حقوق اساسی و انتخابات",
+      "searchText": "قانون شوراهای اسلامی کشور مواد 001 007 councils election law"
+    },
+    {
+      "title": "قانون شوراهای اسلامی کشور، مواد ۰۰۸ تا ۰۱۹",
+      "path": "docs/legal-content/councils-election-law-articles-008-019-fa.md",
+      "category": "حقوق اساسی و انتخابات",
+      "searchText": "قانون شوراهای اسلامی کشور مواد ۰۰۸ تا ۰۱۹ councils election law articles 008 019"
+    },
+    {
+      "title": "قانون شوراهای اسلامی کشور، مواد ۰۲۰ تا ۰۳۰",
+      "path": "docs/legal-content/councils-election-law-articles-020-030-fa.md",
+      "category": "حقوق اساسی و انتخابات",
+      "searchText": "قانون شوراهای اسلامی کشور مواد ۰۲۰ تا ۰۳۰ councils election law articles 020 030"
+    },
+    {
+      "title": "قانون کار",
+      "path": "docs/legal-content/labor-law-source-register-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار labor law source register fa.md"
+    },
+    {
+      "title": "قانون کار، پرونده پژوهش",
+      "path": "docs/legal-content/labor-law-research-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، پرونده پژوهش labor law research fa.md"
+    },
+    {
+      "title": "قانون کار، ممیزی منبع",
+      "path": "docs/legal-content/labor-law-source-audit-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، ممیزی منبع labor law source audit fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۰۰۱ تا ۰۰۶",
+      "path": "docs/legal-content/labor-law-base-extraction-articles-001-006-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۰۰۱ تا ۰۰۶ labor law base extraction articles 001 006 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۰۰۷ تا ۰۱۰",
+      "path": "docs/legal-content/labor-law-consolidation-audit-articles-007-010-014-021-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۰۰۷ تا ۰۱۰ labor law consolidation audit articles 007 010 014 021 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۰۰۷ تا ۰۱۳",
+      "path": "docs/legal-content/labor-law-base-extraction-articles-007-013-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۰۰۷ تا ۰۱۳ labor law base extraction articles 007 013 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۰۱۴ تا ۰۲۰",
+      "path": "docs/legal-content/labor-law-base-extraction-articles-014-020-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۰۱۴ تا ۰۲۰ labor law base extraction articles 014 020 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۰۲۱ تا ۰۳۳",
+      "path": "docs/legal-content/labor-law-base-extraction-articles-021-033-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۰۲۱ تا ۰۳۳ labor law base extraction articles 021 033 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۰۲۲ تا ۰۳۳",
+      "path": "docs/legal-content/labor-law-consolidation-audit-articles-022-033-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۰۲۲ تا ۰۳۳ labor law consolidation audit articles 022 033 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۰۳۴ تا ۰۵۰",
+      "path": "docs/legal-content/labor-law-base-extraction-articles-034-050-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۰۳۴ تا ۰۵۰ labor law base extraction articles 034 050 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۰۳۴ تا ۰۵۰",
+      "path": "docs/legal-content/labor-law-consolidation-audit-articles-034-050-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۰۳۴ تا ۰۵۰ labor law consolidation audit articles 034 050 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۰۵۱ تا ۰۶۱",
+      "path": "docs/legal-content/labor-law-consolidation-audit-articles-051-061-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۰۵۱ تا ۰۶۱ labor law consolidation audit articles 051 061 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۰۵۱ تا ۰۷۸",
+      "path": "docs/legal-content/labor-law-base-extraction-articles-051-078-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۰۵۱ تا ۰۷۸ labor law base extraction articles 051 078 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۰۶۲ تا ۰۷۴",
+      "path": "docs/legal-content/labor-law-consolidation-audit-articles-062-074-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۰۶۲ تا ۰۷۴ labor law consolidation audit articles 062 074 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۰۷۵ تا ۰۸۴",
+      "path": "docs/legal-content/labor-law-consolidation-audit-articles-075-084-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۰۷۵ تا ۰۸۴ labor law consolidation audit articles 075 084 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۰۷۹ تا ۱۰۷",
+      "path": "docs/legal-content/labor-law-base-extraction-articles-079-107-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۰۷۹ تا ۱۰۷ labor law base extraction articles 079 107 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۰۸۵ تا ۱۰۶",
+      "path": "docs/legal-content/labor-law-consolidation-audit-articles-085-106-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۰۸۵ تا ۱۰۶ labor law consolidation audit articles 085 106 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۱۰۷ تا ۱۲۹",
+      "path": "docs/legal-content/labor-law-consolidation-audit-articles-107-129-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۱۰۷ تا ۱۲۹ labor law consolidation audit articles 107 129 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۱۰۸ تا ۱۲۹",
+      "path": "docs/legal-content/labor-law-base-extraction-articles-108-129-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۱۰۸ تا ۱۲۹ labor law base extraction articles 108 129 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۱۳۰ تا ۱۳۸",
+      "path": "docs/legal-content/labor-law-base-extraction-articles-130-138-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۱۳۰ تا ۱۳۸ labor law base extraction articles 130 138 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۱۳۰ تا ۱۳۸",
+      "path": "docs/legal-content/labor-law-consolidation-audit-articles-130-138-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۱۳۰ تا ۱۳۸ labor law consolidation audit articles 130 138 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۱۳۹ تا ۱۴۶",
+      "path": "docs/legal-content/labor-law-consolidation-audit-articles-139-146-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۱۳۹ تا ۱۴۶ labor law consolidation audit articles 139 146 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۱۳۹ تا ۱۵۶",
+      "path": "docs/legal-content/labor-law-base-extraction-articles-139-156-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۱۳۹ تا ۱۵۶ labor law base extraction articles 139 156 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۱۴۷ تا ۱۵۶",
+      "path": "docs/legal-content/labor-law-consolidation-audit-articles-147-156-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۱۴۷ تا ۱۵۶ labor law consolidation audit articles 147 156 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۱۵۷ تا ۱۶۶",
+      "path": "docs/legal-content/labor-law-consolidation-audit-articles-157-166-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۱۵۷ تا ۱۶۶ labor law consolidation audit articles 157 166 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۱۵۷ تا ۱۸۰",
+      "path": "docs/legal-content/labor-law-base-extraction-articles-157-180-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۱۵۷ تا ۱۸۰ labor law base extraction articles 157 180 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۱۶۷ تا ۱۷۰",
+      "path": "docs/legal-content/labor-law-consolidation-audit-articles-167-170-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۱۶۷ تا ۱۷۰ labor law consolidation audit articles 167 170 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۱۷۱ تا ۱۸۶",
+      "path": "docs/legal-content/labor-law-consolidation-audit-articles-171-186-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۱۷۱ تا ۱۸۶ labor law consolidation audit articles 171 186 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۱۸۱ تا ۲۰۳",
+      "path": "docs/legal-content/labor-law-base-extraction-articles-181-203-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۱۸۱ تا ۲۰۳ labor law base extraction articles 181 203 fa.md"
+    },
+    {
+      "title": "قانون کار، مواد ۱۸۱ تا ۲۰۳",
+      "path": "docs/legal-content/labor-law-consolidation-audit-articles-181-203-fa.md",
+      "category": "حقوق کار",
+      "searchText": "قانون کار، مواد ۱۸۱ تا ۲۰۳ labor law consolidation audit articles 181 203 fa.md"
+    },
+    {
+      "title": "قانون مجازات اسلامی",
+      "path": "docs/legal-content/islamic-penal-code-limits-qisas-diyat-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "قانون مجازات اسلامی islamic penal code limits qisas diyat fa.md"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، کتاب‌های اول تا چهارم (منبع متن کامل)",
+      "path": "https://lawlex.ir/laws/mojazat",
+      "category": "حقوق کیفری",
+      "searchText": "قانون مجازات اسلامی ۱۳۹۲ کلیات حدود قصاص دیات ۷۲۸ ماده متن کامل"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۱ تا ۲۰، ثبت اولیه متن",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-001-020-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "قانون مجازات اسلامی مواد ۱ تا ۲۰ متن ماده به ماده نسخه اولیه منبع لالکس"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۱۰۷ تا ۱۳۴، متن پایه با اصلاحات مشخص‌شده",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-107-134-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "قانون مجازات اسلامی مواد ۱۰۷ تا ۱۳۴ مرور زمان توبه قاعده درأ شروع به جرم شرکت معاونت سردستگی گروه مجرمانه تعدد جرم ماده ۱۳۴"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۱۳۵ تا ۱۷۳، متن پایه با اصلاحات مشخص‌شده",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-135-173-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "قانون مجازات اسلامی مواد ۱۳۵ تا ۱۷۳ تعدد جرم تکرار جرم مسئولیت کیفری موانع مسئولیت دفاع مشروع ادله اثبات اقرار"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۱۷۴ تا ۲۱۶، شهادت، سوگند، علم قاضی و مسائل متفرقه",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-174-216-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "قانون مجازات اسلامی مواد ۱۷۴ تا ۲۱۶ شهادت شرعی شرایط شاهد جرح تعدیل سوگند علم قاضی ادله اثبات استرداد اموال"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۲۱ تا ۵۰، متن پایه",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-021-050-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "قانون مجازات اسلامی مواد ۲۱ تا ۵۰ جزای نقدی شخص حقوقی مجازات تکمیلی تخفیف تعویق تعلیق"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۲۱۷ تا ۳۰۰، حدود و آغاز قصاص",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-217-300-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "مواد ۲۱۷ تا ۳۰۰ حدود زنا لواط تفخیذ مساحقه قوادی قذف سب نبی مصرف مسکر سرقت محاربه بغی افساد فی الارض قصاص اقسام جنایت"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۳۰۱ تا ۳۴۷، شرایط قصاص و قسامه",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-301-347-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "مواد ۳۰۱ تا ۳۴۷ قصاص شرایط قصاص قسامه لوث اثبات جنایت"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۳۴۸ تا ۳۹۳، صاحب حق قصاص و قصاص عضو",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-348-393-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "مواد ۳۴۸ تا ۳۹۳ صاحب حق قصاص شرکت در جنایت اکراه در جنایت قصاص نفس قصاص عضو"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۳۹۴ تا ۴۴۳، قصاص عضو و اجرای قصاص",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-394-443-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "مواد ۳۹۴ تا ۴۴۳ شرایط قصاص عضو اجرای قصاص نفس فاضل دیه"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۴۴۳ تا ۴۹۶، اجرای قصاص و قواعد عمومی دیات",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-443-496-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "مواد ۴۴۳ تا ۴۹۶ اجرای قصاص دیات تعریف دیه ارش عاقله قسامه مهلت پرداخت دیه ضمان پزشک"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۴۹۷ تا ۵۳۹، موجبات ضمان و تعدد دیات",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-497-539-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "مواد ۴۹۷ تا ۵۳۹ ضمان پزشک تسبیب مباشرت مسئولیت دیه تصادف تداخل تعدد دیات"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۵۱ تا ۱۰۶، متن پایه با اصلاحات مشخص‌شده",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-051-106-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "قانون مجازات اسلامی مواد ۵۱ تا ۱۰۶ تعلیق اجرای مجازات نیمه آزادی آزادی مشروط مجازات جایگزین حبس اطفال نوجوانان سقوط مجازات مرور زمان"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۵۴۰ تا ۵۹۰، مقادیر دیه و دیه چشم",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-540-590-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "مواد ۵۴۰ تا ۵۹۰ تداخل دیات دیه نفس دیه اعضا مو چشم"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۵۹۱ تا ۶۴۸، دیات اعضا",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-591-648-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "مواد ۵۹۱ تا ۶۴۸ دیه پلک بینی گوش لب زبان دندان گردن فک دست پا ستون فقرات نخاع"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۶۴۹ تا ۷۰۵، دیات و منافع",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-649-705-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "مواد ۶۴۹ تا ۷۰۵ دیه نخاع نشیمنگاه دنده ترقوه بکارت افضاء اندام تناسلی پستان عقل شنوایی بینایی بویایی چشایی گفتار"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۷۰۵ تا ۷۲۸، جراحات، جنین و جنایت بر میت",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-705-728-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "مواد ۷۰۵ تا ۷۲۸ دیه منافع جراحات جنین سقط جنین دیه میت ماده ۷۲۸ اصلاح ۱۳۹۹"
+    },
+    {
+      "title": "قانون مدنی",
+      "path": "docs/legal-content/civil-code-evidence-unity-precedents-fa.md",
       "category": "حقوق مدنی",
-      "searchText": "اهلیت، حجر و معاملات صغار capacity incapacity minors transactions fa.md"
+      "searchText": "قانون مدنی civil code evidence unity precedents fa.md"
     },
     {
-      "title": "حضانت، ولایت، قیمومت و حقوق کودک",
-      "path": "docs/legal-content/child-custody-guardianship-curatorship-minors-rights-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "حضانت، ولایت، قیمومت و حقوق کودک child custody guardianship curatorship minors rights fa.md"
+      "title": "قانون مدنی",
+      "path": "docs/legal-content/civil-code-repeated-articles-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی civil code repeated articles fa.md"
+    },
+    {
+      "title": "قانون مدنی",
+      "path": "docs/legal-content/civil-code-study-repeated-articles-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی civil code study repeated articles fa.md"
+    },
+    {
+      "title": "قانون مدنی",
+      "path": "docs/legal-content/civil-code-volume-3-evidence-five-books-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی civil code volume 3 evidence five books fa.md"
+    },
+    {
+      "title": "قانون مدنی ایران، متن کامل مواد و مواد مکرر (مجموعه داده)",
+      "path": "docs/legal-content/iran-civil-code-articles.json",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی متن کامل ۱۳۳۹ رکورد مواد ۱ تا ۱۳۳۵ ماده مکرر"
     },
     {
       "title": "قانون مدنی، دفتر ثبت مادر",
@@ -100,10 +1000,130 @@
       "searchText": "قانون مدنی، دفتر ثبت مادر civil code and unity precedents master register fa.md"
     },
     {
+      "title": "قانون مدنی، گزارش ممیزی",
+      "path": "docs/legal-content/civil-code-audit-status-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، گزارش ممیزی civil code audit status fa.md"
+    },
+    {
+      "title": "قانون مدنی، گزارش ممیزی",
+      "path": "docs/legal-content/civil-code-nonstop-comparative-audit-2026-12-04-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، گزارش ممیزی civil code nonstop comparative audit 2026 12 04 fa.md"
+    },
+    {
+      "title": "قانون مدنی، ممیزی منبع",
+      "path": "docs/legal-content/civil-code-verification-audit-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، ممیزی منبع civil code verification audit fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۰۰۱ تا ۰۱۰",
+      "path": "docs/legal-content/civil-code-study-articles-001-010-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۰۰۱ تا ۰۱۰ civil code study articles 001 010 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۰۱۱ تا ۰۲۰",
+      "path": "docs/legal-content/civil-code-study-articles-011-020-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۰۱۱ تا ۰۲۰ civil code study articles 011 020 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۰۲۱ تا ۰۳۰",
+      "path": "docs/legal-content/civil-code-study-articles-021-030-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۰۲۱ تا ۰۳۰ civil code study articles 021 030 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۰۳۱ تا ۰۴۰",
+      "path": "docs/legal-content/civil-code-study-articles-031-040-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۰۳۱ تا ۰۴۰ civil code study articles 031 040 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۰۴۱ تا ۰۵۰",
+      "path": "docs/legal-content/civil-code-audit-articles-041-050-2026-12-04-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۰۴۱ تا ۰۵۰ civil code audit articles 041 050 2026 12 04 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۰۴۱ تا ۰۵۰",
+      "path": "docs/legal-content/civil-code-study-articles-041-050-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۰۴۱ تا ۰۵۰ civil code study articles 041 050 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۰۴۱ تا ۰۹۰",
+      "path": "docs/legal-content/civil-code-study-articles-041-090-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۰۴۱ تا ۰۹۰ civil code study articles 041 090 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۰۵۱ تا ۰۶۰",
+      "path": "docs/legal-content/civil-code-audit-articles-051-060-2026-12-04-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۰۵۱ تا ۰۶۰ civil code audit articles 051 060 2026 12 04 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۰۵۱ تا ۰۶۰",
+      "path": "docs/legal-content/civil-code-study-articles-051-060-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۰۵۱ تا ۰۶۰ civil code study articles 051 060 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۰۶۱ تا ۰۷۰",
+      "path": "docs/legal-content/civil-code-audit-articles-061-070-2026-12-04-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۰۶۱ تا ۰۷۰ civil code audit articles 061 070 2026 12 04 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۰۶۱ تا ۰۷۰",
+      "path": "docs/legal-content/civil-code-study-articles-061-070-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۰۶۱ تا ۰۷۰ civil code study articles 061 070 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۰۷۱ تا ۰۸۰",
+      "path": "docs/legal-content/civil-code-audit-articles-071-080-2026-12-04-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۰۷۱ تا ۰۸۰ civil code audit articles 071 080 2026 12 04 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۰۷۱ تا ۰۸۰",
+      "path": "docs/legal-content/civil-code-study-articles-071-080-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۰۷۱ تا ۰۸۰ civil code study articles 071 080 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۰۸۱ تا ۰۹۰",
+      "path": "docs/legal-content/civil-code-study-articles-081-090-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۰۸۱ تا ۰۹۰ civil code study articles 081 090 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۰۹۱ تا ۱۰۰",
+      "path": "docs/legal-content/civil-code-study-articles-091-100-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۰۹۱ تا ۱۰۰ civil code study articles 091 100 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۰۹۱ تا ۱۴۰",
+      "path": "docs/legal-content/civil-code-study-articles-091-140-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۰۹۱ تا ۱۴۰ civil code study articles 091 140 fa.md"
+    },
+    {
       "title": "قانون مدنی، مواد ۱۰۰۲ تا ۱۰۱۰",
       "path": "docs/legal-content/civil-code-articles-1002-1010-fa.md",
       "category": "حقوق مدنی",
       "searchText": "قانون مدنی، مواد ۱۰۰۲ تا ۱۰۱۰ civil code articles 1002 1010 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۱۰۱ تا ۱۱۰",
+      "path": "docs/legal-content/civil-code-study-articles-101-110-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۱۰۱ تا ۱۱۰ civil code study articles 101 110 fa.md"
     },
     {
       "title": "قانون مدنی، مواد ۱۰۱۱ تا ۱۰۲۰",
@@ -134,6 +1154,12 @@
       "path": "docs/legal-content/civil-code-articles-1041-1044-fa.md",
       "category": "حقوق مدنی",
       "searchText": "قانون مدنی، مواد ۱۰۴۱ تا ۱۰۴۴ civil code articles 1041 1044 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۱۰۴۱ تا ۱۰۹۰",
+      "path": "docs/legal-content/civil-code-study-articles-1041-1090-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۱۰۴۱ تا ۱۰۹۰ civil code study articles 1041 1090 fa.md"
     },
     {
       "title": "قانون مدنی، مواد ۱۰۴۵ تا ۱۰۴۹",
@@ -190,6 +1216,12 @@
       "searchText": "قانون مدنی، مواد ۱۰۸۷ تا ۱۰۹۴ civil code articles 1087 1094 fa.md"
     },
     {
+      "title": "قانون مدنی، مواد ۱۰۹۱ تا ۱۱۴۰",
+      "path": "docs/legal-content/civil-code-study-articles-1091-1140-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۱۰۹۱ تا ۱۱۴۰ civil code study articles 1091 1140 fa.md"
+    },
+    {
       "title": "قانون مدنی، مواد ۱۰۹۵ تا ۱۱۰۱",
       "path": "docs/legal-content/civil-code-articles-1095-1101-fa.md",
       "category": "حقوق مدنی",
@@ -200,6 +1232,12 @@
       "path": "docs/legal-content/civil-code-articles-1102-1113-fa.md",
       "category": "حقوق مدنی",
       "searchText": "قانون مدنی، مواد ۱۱۰۲ تا ۱۱۱۳ civil code articles 1102 1113 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۱۱۱ تا ۱۲۰",
+      "path": "docs/legal-content/civil-code-study-articles-111-120-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۱۱۱ تا ۱۲۰ civil code study articles 111 120 fa.md"
     },
     {
       "title": "قانون مدنی، مواد ۱۱۱۴ تا ۱۱۲۰",
@@ -224,6 +1262,12 @@
       "path": "docs/legal-content/civil-code-articles-1136-1145-fa.md",
       "category": "حقوق مدنی",
       "searchText": "قانون مدنی، مواد ۱۱۳۶ تا ۱۱۴۵ civil code articles 1136 1145 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۱۱۴۱ تا ۱۱۹۰",
+      "path": "docs/legal-content/civil-code-study-articles-1141-1190-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۱۱۴۱ تا ۱۱۹۰ civil code study articles 1141 1190 fa.md"
     },
     {
       "title": "قانون مدنی، مواد ۱۱۴۶ تا ۱۱۵۷",
@@ -262,6 +1306,12 @@
       "searchText": "قانون مدنی، مواد ۱۱۸۸ تا ۱۱۹۴ civil code articles 1188 1194 fa.md"
     },
     {
+      "title": "قانون مدنی، مواد ۱۱۹۱ تا ۱۲۴۰",
+      "path": "docs/legal-content/civil-code-study-articles-1191-1240-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۱۱۹۱ تا ۱۲۴۰ civil code study articles 1191 1240 fa.md"
+    },
+    {
       "title": "قانون مدنی، مواد ۱۱۹۵ تا ۱۲۰۶",
       "path": "docs/legal-content/civil-code-articles-1195-1206-fa.md",
       "category": "حقوق مدنی",
@@ -290,6 +1340,12 @@
       "path": "docs/legal-content/civil-code-articles-1241-1252-fa.md",
       "category": "حقوق مدنی",
       "searchText": "قانون مدنی، مواد ۱۲۴۱ تا ۱۲۵۲ civil code articles 1241 1252 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۱۲۴۱ تا ۱۲۹۰",
+      "path": "docs/legal-content/civil-code-study-articles-1241-1290-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۱۲۴۱ تا ۱۲۹۰ civil code study articles 1241 1290 fa.md"
     },
     {
       "title": "قانون مدنی، مواد ۱۲۵۳ تا ۱۲۵۶",
@@ -322,6 +1378,12 @@
       "searchText": "قانون مدنی، مواد ۱۲۸۴ تا ۱۳۰۵ civil code articles 1284 1305 fa.md"
     },
     {
+      "title": "قانون مدنی، مواد ۱۲۹۱ تا ۱۳۳۵",
+      "path": "docs/legal-content/civil-code-study-articles-1291-1335-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۱۲۹۱ تا ۱۳۳۵ civil code study articles 1291 1335 fa.md"
+    },
+    {
       "title": "قانون مدنی، مواد ۱۳۰۶ تا ۱۳۲۴",
       "path": "docs/legal-content/civil-code-articles-1306-1324-fa.md",
       "category": "حقوق مدنی",
@@ -332,222 +1394,6 @@
       "path": "docs/legal-content/civil-code-articles-1325-1335-fa.md",
       "category": "حقوق مدنی",
       "searchText": "قانون مدنی، مواد ۱۳۲۵ تا ۱۳۳۵ civil code articles 1325 1335 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۹۵۰ تا ۹۵۳",
-      "path": "docs/legal-content/civil-code-articles-950-953-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۹۵۰ تا ۹۵۳ civil code articles 950 953 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۹۵۴ تا ۹۶۰",
-      "path": "docs/legal-content/civil-code-articles-954-960-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۹۵۴ تا ۹۶۰ civil code articles 954 960 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۹۶۱ تا ۹۶۸",
-      "path": "docs/legal-content/civil-code-articles-961-968-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۹۶۱ تا ۹۶۸ civil code articles 961 968 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۹۶۹ تا ۹۷۵",
-      "path": "docs/legal-content/civil-code-articles-969-975-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۹۶۹ تا ۹۷۵ civil code articles 969 975 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد/اصول ۹۷۶",
-      "path": "docs/legal-content/civil-code-articles-976-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد/اصول ۹۷۶ civil code articles 976 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۹۷۷ تا ۹۸۳",
-      "path": "docs/legal-content/civil-code-articles-977-983-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۹۷۷ تا ۹۸۳ civil code articles 977 983 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۹۸۴ تا ۹۹۱",
-      "path": "docs/legal-content/civil-code-articles-984-991-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۹۸۴ تا ۹۹۱ civil code articles 984 991 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۹۹۲ تا ۱۰۰۱",
-      "path": "docs/legal-content/civil-code-articles-992-1001-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۹۹۲ تا ۱۰۰۱ civil code articles 992 1001 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۰۴۱ تا ۰۵۰",
-      "path": "docs/legal-content/civil-code-audit-articles-041-050-2026-12-04-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۰۴۱ تا ۰۵۰ civil code audit articles 041 050 2026 12 04 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۰۵۱ تا ۰۶۰",
-      "path": "docs/legal-content/civil-code-audit-articles-051-060-2026-12-04-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۰۵۱ تا ۰۶۰ civil code audit articles 051 060 2026 12 04 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۰۶۱ تا ۰۷۰",
-      "path": "docs/legal-content/civil-code-audit-articles-061-070-2026-12-04-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۰۶۱ تا ۰۷۰ civil code audit articles 061 070 2026 12 04 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۰۷۱ تا ۰۸۰",
-      "path": "docs/legal-content/civil-code-audit-articles-071-080-2026-12-04-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۰۷۱ تا ۰۸۰ civil code audit articles 071 080 2026 12 04 fa.md"
-    },
-    {
-      "title": "قانون مدنی، گزارش ممیزی",
-      "path": "docs/legal-content/civil-code-audit-status-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، گزارش ممیزی civil code audit status fa.md"
-    },
-    {
-      "title": "قانون مدنی",
-      "path": "docs/legal-content/civil-code-evidence-unity-precedents-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی civil code evidence unity precedents fa.md"
-    },
-    {
-      "title": "قانون مدنی، گزارش ممیزی",
-      "path": "docs/legal-content/civil-code-nonstop-comparative-audit-2026-12-04-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، گزارش ممیزی civil code nonstop comparative audit 2026 12 04 fa.md"
-    },
-    {
-      "title": "قانون مدنی",
-      "path": "docs/legal-content/civil-code-repeated-articles-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی civil code repeated articles fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۰۰۱ تا ۰۱۰",
-      "path": "docs/legal-content/civil-code-study-articles-001-010-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۰۰۱ تا ۰۱۰ civil code study articles 001 010 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۰۱۱ تا ۰۲۰",
-      "path": "docs/legal-content/civil-code-study-articles-011-020-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۰۱۱ تا ۰۲۰ civil code study articles 011 020 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۰۲۱ تا ۰۳۰",
-      "path": "docs/legal-content/civil-code-study-articles-021-030-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۰۲۱ تا ۰۳۰ civil code study articles 021 030 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۰۳۱ تا ۰۴۰",
-      "path": "docs/legal-content/civil-code-study-articles-031-040-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۰۳۱ تا ۰۴۰ civil code study articles 031 040 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۰۴۱ تا ۰۵۰",
-      "path": "docs/legal-content/civil-code-study-articles-041-050-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۰۴۱ تا ۰۵۰ civil code study articles 041 050 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۰۴۱ تا ۰۹۰",
-      "path": "docs/legal-content/civil-code-study-articles-041-090-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۰۴۱ تا ۰۹۰ civil code study articles 041 090 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۰۵۱ تا ۰۶۰",
-      "path": "docs/legal-content/civil-code-study-articles-051-060-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۰۵۱ تا ۰۶۰ civil code study articles 051 060 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۰۶۱ تا ۰۷۰",
-      "path": "docs/legal-content/civil-code-study-articles-061-070-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۰۶۱ تا ۰۷۰ civil code study articles 061 070 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۰۷۱ تا ۰۸۰",
-      "path": "docs/legal-content/civil-code-study-articles-071-080-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۰۷۱ تا ۰۸۰ civil code study articles 071 080 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۰۸۱ تا ۰۹۰",
-      "path": "docs/legal-content/civil-code-study-articles-081-090-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۰۸۱ تا ۰۹۰ civil code study articles 081 090 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۰۹۱ تا ۱۰۰",
-      "path": "docs/legal-content/civil-code-study-articles-091-100-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۰۹۱ تا ۱۰۰ civil code study articles 091 100 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۰۹۱ تا ۱۴۰",
-      "path": "docs/legal-content/civil-code-study-articles-091-140-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۰۹۱ تا ۱۴۰ civil code study articles 091 140 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۱۰۱ تا ۱۱۰",
-      "path": "docs/legal-content/civil-code-study-articles-101-110-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۱۰۱ تا ۱۱۰ civil code study articles 101 110 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۱۰۴۱ تا ۱۰۹۰",
-      "path": "docs/legal-content/civil-code-study-articles-1041-1090-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۱۰۴۱ تا ۱۰۹۰ civil code study articles 1041 1090 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۱۰۹۱ تا ۱۱۴۰",
-      "path": "docs/legal-content/civil-code-study-articles-1091-1140-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۱۰۹۱ تا ۱۱۴۰ civil code study articles 1091 1140 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۱۱۱ تا ۱۲۰",
-      "path": "docs/legal-content/civil-code-study-articles-111-120-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۱۱۱ تا ۱۲۰ civil code study articles 111 120 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۱۱۴۱ تا ۱۱۹۰",
-      "path": "docs/legal-content/civil-code-study-articles-1141-1190-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۱۱۴۱ تا ۱۱۹۰ civil code study articles 1141 1190 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۱۱۹۱ تا ۱۲۴۰",
-      "path": "docs/legal-content/civil-code-study-articles-1191-1240-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۱۱۹۱ تا ۱۲۴۰ civil code study articles 1191 1240 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۱۲۴۱ تا ۱۲۹۰",
-      "path": "docs/legal-content/civil-code-study-articles-1241-1290-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۱۲۴۱ تا ۱۲۹۰ civil code study articles 1241 1290 fa.md"
-    },
-    {
-      "title": "قانون مدنی، مواد ۱۲۹۱ تا ۱۳۳۵",
-      "path": "docs/legal-content/civil-code-study-articles-1291-1335-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، مواد ۱۲۹۱ تا ۱۳۳۵ civil code study articles 1291 1335 fa.md"
     },
     {
       "title": "قانون مدنی، مواد ۱۴۱ تا ۱۹۰",
@@ -652,40 +1498,58 @@
       "searchText": "قانون مدنی، مواد ۹۴۱ تا ۹۹۰ civil code study articles 941 990 fa.md"
     },
     {
+      "title": "قانون مدنی، مواد ۹۵۰ تا ۹۵۳",
+      "path": "docs/legal-content/civil-code-articles-950-953-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۹۵۰ تا ۹۵۳ civil code articles 950 953 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۹۵۴ تا ۹۶۰",
+      "path": "docs/legal-content/civil-code-articles-954-960-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۹۵۴ تا ۹۶۰ civil code articles 954 960 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۹۶۱ تا ۹۶۸",
+      "path": "docs/legal-content/civil-code-articles-961-968-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۹۶۱ تا ۹۶۸ civil code articles 961 968 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۹۶۹ تا ۹۷۵",
+      "path": "docs/legal-content/civil-code-articles-969-975-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۹۶۹ تا ۹۷۵ civil code articles 969 975 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۹۷۷ تا ۹۸۳",
+      "path": "docs/legal-content/civil-code-articles-977-983-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۹۷۷ تا ۹۸۳ civil code articles 977 983 fa.md"
+    },
+    {
+      "title": "قانون مدنی، مواد ۹۸۴ تا ۹۹۱",
+      "path": "docs/legal-content/civil-code-articles-984-991-fa.md",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی، مواد ۹۸۴ تا ۹۹۱ civil code articles 984 991 fa.md"
+    },
+    {
       "title": "قانون مدنی، مواد ۹۹۱ تا ۱۰۴۰",
       "path": "docs/legal-content/civil-code-study-articles-991-1040-fa.md",
       "category": "حقوق مدنی",
       "searchText": "قانون مدنی، مواد ۹۹۱ تا ۱۰۴۰ civil code study articles 991 1040 fa.md"
     },
     {
-      "title": "قانون مدنی",
-      "path": "docs/legal-content/civil-code-study-repeated-articles-fa.md",
+      "title": "قانون مدنی، مواد ۹۹۲ تا ۱۰۰۱",
+      "path": "docs/legal-content/civil-code-articles-992-1001-fa.md",
       "category": "حقوق مدنی",
-      "searchText": "قانون مدنی civil code study repeated articles fa.md"
+      "searchText": "قانون مدنی، مواد ۹۹۲ تا ۱۰۰۱ civil code articles 992 1001 fa.md"
     },
     {
-      "title": "قانون مدنی، ممیزی منبع",
-      "path": "docs/legal-content/civil-code-verification-audit-fa.md",
+      "title": "قانون مدنی، مواد/اصول ۹۷۶",
+      "path": "docs/legal-content/civil-code-articles-976-fa.md",
       "category": "حقوق مدنی",
-      "searchText": "قانون مدنی، ممیزی منبع civil code verification audit fa.md"
-    },
-    {
-      "title": "قانون مدنی",
-      "path": "docs/legal-content/civil-code-volume-3-evidence-five-books-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی civil code volume 3 evidence five books fa.md"
-    },
-    {
-      "title": "اجرای احکام مدنی",
-      "path": "docs/legal-content/civil-enforcement-execution-third-party-objections-fa.md",
-      "category": "آیین دادرسی مدنی",
-      "searchText": "اجرای احکام مدنی civil enforcement execution third party objections fa.md"
-    },
-    {
-      "title": "قانون مدیریت خدمات کشوری، مواد ۰۰۲ تا ۰۰۴",
-      "path": "docs/legal-content/civil-service-management-articles-002-004-reconstructed-fa.md",
-      "category": "حقوق اداری",
-      "searchText": "قانون مدیریت خدمات کشوری، مواد ۰۰۲ تا ۰۰۴ civil service management articles 002 004 reconstructed fa.md"
+      "searchText": "قانون مدنی، مواد/اصول ۹۷۶ civil code articles 976 fa.md"
     },
     {
       "title": "قانون مدیریت خدمات کشوری",
@@ -694,10 +1558,34 @@
       "searchText": "قانون مدیریت خدمات کشوری civil service management law article 087 amendment 1405 fa.md"
     },
     {
+      "title": "قانون مدیریت خدمات کشوری، پرونده پژوهش",
+      "path": "docs/legal-content/civil-service-management-law-research-fa.md",
+      "category": "حقوق اداری",
+      "searchText": "قانون مدیریت خدمات کشوری، پرونده پژوهش civil service management law research fa.md"
+    },
+    {
+      "title": "قانون مدیریت خدمات کشوری، دفتر تنقیح و تجمیع",
+      "path": "docs/legal-content/civil-service-management-law-consolidated-register-fa.md",
+      "category": "حقوق اداری",
+      "searchText": "قانون مدیریت خدمات کشوری، دفتر تنقیح و تجمیع civil service management law consolidated register fa.md"
+    },
+    {
+      "title": "قانون مدیریت خدمات کشوری، دفتر ثبت مادر",
+      "path": "docs/legal-content/civil-service-management-law-master-register-fa.md",
+      "category": "حقوق اداری",
+      "searchText": "قانون مدیریت خدمات کشوری، دفتر ثبت مادر civil service management law master register fa.md"
+    },
+    {
       "title": "قانون مدیریت خدمات کشوری، مواد ۰۰۱ تا ۰۱۲",
       "path": "docs/legal-content/civil-service-management-law-articles-001-012-fa.md",
       "category": "حقوق اداری",
       "searchText": "قانون مدیریت خدمات کشوری، مواد ۰۰۱ تا ۰۱۲ civil service management law articles 001 012 fa.md"
+    },
+    {
+      "title": "قانون مدیریت خدمات کشوری، مواد ۰۰۲ تا ۰۰۴",
+      "path": "docs/legal-content/civil-service-management-articles-002-004-reconstructed-fa.md",
+      "category": "حقوق اداری",
+      "searchText": "قانون مدیریت خدمات کشوری، مواد ۰۰۲ تا ۰۰۴ civil service management articles 002 004 reconstructed fa.md"
     },
     {
       "title": "قانون مدیریت خدمات کشوری، مواد ۰۱۳ تا ۰۲۳",
@@ -742,246 +1630,6 @@
       "searchText": "قانون مدیریت خدمات کشوری، مواد ۱۱۷ تا ۱۲۸ civil service management law articles 117 128 fa.md"
     },
     {
-      "title": "قانون مدیریت خدمات کشوری، دفتر تنقیح و تجمیع",
-      "path": "docs/legal-content/civil-service-management-law-consolidated-register-fa.md",
-      "category": "حقوق اداری",
-      "searchText": "قانون مدیریت خدمات کشوری، دفتر تنقیح و تجمیع civil service management law consolidated register fa.md"
-    },
-    {
-      "title": "قانون مدیریت خدمات کشوری، دفتر ثبت مادر",
-      "path": "docs/legal-content/civil-service-management-law-master-register-fa.md",
-      "category": "حقوق اداری",
-      "searchText": "قانون مدیریت خدمات کشوری، دفتر ثبت مادر civil service management law master register fa.md"
-    },
-    {
-      "title": "قانون مدیریت خدمات کشوری، پرونده پژوهش",
-      "path": "docs/legal-content/civil-service-management-law-research-fa.md",
-      "category": "حقوق اداری",
-      "searchText": "قانون مدیریت خدمات کشوری، پرونده پژوهش civil service management law research fa.md"
-    },
-    {
-      "title": "حقوق تجارت",
-      "path": "docs/legal-content/commercial-law-companies-securities-instruments-bankruptcy-fa.md",
-      "category": "حقوق تجارت",
-      "searchText": "حقوق تجارت commercial law companies securities instruments bankruptcy fa.md"
-    },
-    {
-      "title": "قانون اساسی جمهوری اسلامی ایران، گزارش ممیزی",
-      "path": "docs/legal-content/constitution-amendment-1368-official-gazette-audit-fa.md",
-      "category": "حقوق عمومی",
-      "searchText": "قانون اساسی جمهوری اسلامی ایران، گزارش ممیزی constitution amendment 1368 official gazette audit fa.md"
-    },
-    {
-      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۰۱ تا ۰۱۸",
-      "path": "docs/legal-content/constitution-articles-001-018-reconstructed-fa.md",
-      "category": "حقوق عمومی",
-      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۰۱ تا ۰۱۸ constitution articles 001 018 reconstructed fa.md"
-    },
-    {
-      "title": "قانون اساسی جمهوری اسلامی ایران، دفتر ثبت مادر",
-      "path": "docs/legal-content/constitution-of-iran-master-register-fa.md",
-      "category": "حقوق عمومی",
-      "searchText": "قانون اساسی جمهوری اسلامی ایران، دفتر ثبت مادر constitution of iran master register fa.md"
-    },
-    {
-      "title": "قانون اساسی جمهوری اسلامی ایران، پرونده پژوهش",
-      "path": "docs/legal-content/constitution-of-iran-research-fa.md",
-      "category": "حقوق عمومی",
-      "searchText": "قانون اساسی جمهوری اسلامی ایران، پرونده پژوهش constitution of iran research fa.md"
-    },
-    {
-      "title": "قانون اساسی جمهوری اسلامی ایران، ممیزی منبع",
-      "path": "docs/legal-content/constitution-original-1358-source-audit-fa.md",
-      "category": "حقوق عمومی",
-      "searchText": "قانون اساسی جمهوری اسلامی ایران، ممیزی منبع constitution original 1358 source audit fa.md"
-    },
-    {
-      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۰۱ تا ۰۱۷",
-      "path": "docs/legal-content/constitution-principles-001-017-fa.md",
-      "category": "حقوق عمومی",
-      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۰۱ تا ۰۱۷ constitution principles 001 017 fa.md"
-    },
-    {
-      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۱۸ تا ۰۴۲",
-      "path": "docs/legal-content/constitution-principles-018-042-fa.md",
-      "category": "حقوق عمومی",
-      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۱۸ تا ۰۴۲ constitution principles 018 042 fa.md"
-    },
-    {
-      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۴۳ تا ۰۶۱",
-      "path": "docs/legal-content/constitution-principles-043-061-fa.md",
-      "category": "حقوق عمومی",
-      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۴۳ تا ۰۶۱ constitution principles 043 061 fa.md"
-    },
-    {
-      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۶۲ تا ۰۷۰",
-      "path": "docs/legal-content/constitution-principles-062-070-fa.md",
-      "category": "حقوق عمومی",
-      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۶۲ تا ۰۷۰ constitution principles 062 070 fa.md"
-    },
-    {
-      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۷۱ تا ۰۸۰",
-      "path": "docs/legal-content/constitution-principles-071-080-fa.md",
-      "category": "حقوق عمومی",
-      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۷۱ تا ۰۸۰ constitution principles 071 080 fa.md"
-    },
-    {
-      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۸۱ تا ۰۹۰",
-      "path": "docs/legal-content/constitution-principles-081-090-fa.md",
-      "category": "حقوق عمومی",
-      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۸۱ تا ۰۹۰ constitution principles 081 090 fa.md"
-    },
-    {
-      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۹۱ تا ۱۰۰",
-      "path": "docs/legal-content/constitution-principles-091-100-fa.md",
-      "category": "حقوق عمومی",
-      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۰۹۱ تا ۱۰۰ constitution principles 091 100 fa.md"
-    },
-    {
-      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۱۰۱ تا ۱۱۰",
-      "path": "docs/legal-content/constitution-principles-101-110-fa.md",
-      "category": "حقوق عمومی",
-      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۱۰۱ تا ۱۱۰ constitution principles 101 110 fa.md"
-    },
-    {
-      "title": "قانون اساسی جمهوری اسلامی ایران، مواد ۱۱۱ تا ۱۷۷",
-      "path": "docs/legal-content/constitution-principles-111-177-fa.md",
-      "category": "حقوق عمومی",
-      "searchText": "قانون اساسی جمهوری اسلامی ایران، مواد ۱۱۱ تا ۱۷۷ constitution principles 111 177 fa.md"
-    },
-    {
-      "title": "قانون تشکیلات و انتخابات شوراها، پرونده پژوهش",
-      "path": "docs/legal-content/councils-election-law-research-fa.md",
-      "category": "حقوق انتخابات",
-      "searchText": "قانون تشکیلات و انتخابات شوراها، پرونده پژوهش councils election law research fa.md"
-    },
-    {
-      "title": "قانون آیین دادرسی کیفری، پرونده پژوهش",
-      "path": "docs/legal-content/criminal-procedure-code-research-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "قانون آیین دادرسی کیفری، پرونده پژوهش criminal procedure code research fa.md"
-    },
-    {
-      "title": "حقوق مالی زوجه و طلاق",
-      "path": "docs/legal-content/divorce-wife-financial-rights-ojrat-nahleh-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "حقوق مالی زوجه و طلاق divorce wife financial rights ojrat nahleh fa.md"
-    },
-    {
-      "title": "مهریه، اعسار، تقسیط و مستثنیات دین",
-      "path": "docs/legal-content/dowry-insolvency-installments-exempt-assets-fa.md",
-      "category": "اجرای احکام",
-      "searchText": "مهریه، اعسار، تقسیط و مستثنیات دین dowry insolvency installments exempt assets fa.md"
-    },
-    {
-      "title": "قانون حمایت خانواده، مواد ۰۰۱ تا ۰۲۳",
-      "path": "docs/legal-content/family-law-articles-001-023-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "قانون حمایت خانواده، مواد ۰۰۱ تا ۰۲۳ family law articles 001 023 fa.md"
-    },
-    {
-      "title": "قانون حمایت خانواده، مواد ۰۲۴ تا ۰۳۹",
-      "path": "docs/legal-content/family-law-articles-024-039-divorce-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "قانون حمایت خانواده، مواد ۰۲۴ تا ۰۳۹ family law articles 024 039 divorce fa.md"
-    },
-    {
-      "title": "قانون حمایت خانواده، مواد ۰۴۰ تا ۰۴۸",
-      "path": "docs/legal-content/family-law-articles-040-048-custody-pension-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "قانون حمایت خانواده، مواد ۰۴۰ تا ۰۴۸ family law articles 040 048 custody pension fa.md"
-    },
-    {
-      "title": "قانون حمایت خانواده، مواد ۰۴۹ تا ۰۵۶",
-      "path": "docs/legal-content/family-law-articles-049-056-criminal-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "قانون حمایت خانواده، مواد ۰۴۹ تا ۰۵۶ family law articles 049 056 criminal fa.md"
-    },
-    {
-      "title": "قانون حمایت خانواده، مواد ۰۵۷ تا ۰۵۸",
-      "path": "docs/legal-content/family-law-articles-057-058-and-executive-regulation-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "قانون حمایت خانواده، مواد ۰۵۷ تا ۰۵۸ family law articles 057 058 and executive regulation fa.md"
-    },
-    {
-      "title": "قانون حمایت خانواده",
-      "path": "docs/legal-content/family-law-counseling-centers-directive-1403-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "قانون حمایت خانواده family law counseling centers directive 1403 fa.md"
-    },
-    {
-      "title": "قانون حمایت خانواده",
-      "path": "docs/legal-content/family-law-custody-visitation-opinions-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "قانون حمایت خانواده family law custody visitation opinions fa.md"
-    },
-    {
-      "title": "قانون حمایت خانواده",
-      "path": "docs/legal-content/family-law-divorce-financial-rights-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "قانون حمایت خانواده family law divorce financial rights fa.md"
-    },
-    {
-      "title": "قانون حمایت خانواده، مواد ۰۰۱ تا ۰۱۵",
-      "path": "docs/legal-content/family-law-executive-regulation-articles-001-015-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "قانون حمایت خانواده، مواد ۰۰۱ تا ۰۱۵ family law executive regulation articles 001 015 fa.md"
-    },
-    {
-      "title": "قانون حمایت خانواده، مواد ۰۱۶ تا ۰۴۶",
-      "path": "docs/legal-content/family-law-executive-regulation-articles-016-046-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "قانون حمایت خانواده، مواد ۰۱۶ تا ۰۴۶ family law executive regulation articles 016 046 fa.md"
-    },
-    {
-      "title": "قانون حمایت خانواده، مواد ۰۴۷ تا ۰۶۹",
-      "path": "docs/legal-content/family-law-executive-regulation-articles-047-069-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "قانون حمایت خانواده، مواد ۰۴۷ تا ۰۶۹ family law executive regulation articles 047 069 fa.md"
-    },
-    {
-      "title": "قانون حمایت خانواده",
-      "path": "docs/legal-content/family-law-financial-rights-precedents-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "قانون حمایت خانواده family law financial rights precedents fa.md"
-    },
-    {
-      "title": "قانون حمایت خانواده",
-      "path": "docs/legal-content/family-law-precedents-advisory-opinions-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "قانون حمایت خانواده family law precedents advisory opinions fa.md"
-    },
-    {
-      "title": "قانون حمایت خانواده، پرونده پژوهش",
-      "path": "docs/legal-content/family-law-research-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "قانون حمایت خانواده، پرونده پژوهش family law research fa.md"
-    },
-    {
-      "title": "قانون حمایت خانواده، ممیزی منبع",
-      "path": "docs/legal-content/family-law-source-audit-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "قانون حمایت خانواده، ممیزی منبع family law source audit fa.md"
-    },
-    {
-      "title": "قانون نحوه اجرای محکومیت‌های مالی و مقررات آن، مواد ۰۰۱ تا ۰۱۰",
-      "path": "docs/legal-content/financial-judgments-enforcement-articles-001-010-fa.md",
-      "category": "اجرای احکام",
-      "searchText": "قانون نحوه اجرای محکومیت‌های مالی و مقررات آن، مواد ۰۰۱ تا ۰۱۰ financial judgments enforcement articles 001 010 fa.md"
-    },
-    {
-      "title": "قانون نحوه اجرای محکومیت‌های مالی و مقررات آن، مواد ۰۱۱ تا ۰۲۰",
-      "path": "docs/legal-content/financial-judgments-enforcement-articles-011-020-fa.md",
-      "category": "اجرای احکام",
-      "searchText": "قانون نحوه اجرای محکومیت‌های مالی و مقررات آن، مواد ۰۱۱ تا ۰۲۰ financial judgments enforcement articles 011 020 fa.md"
-    },
-    {
-      "title": "قانون نحوه اجرای محکومیت‌های مالی و مقررات آن، مواد ۰۲۱ تا ۰۲۹",
-      "path": "docs/legal-content/financial-judgments-enforcement-articles-021-029-fa.md",
-      "category": "اجرای احکام",
-      "searchText": "قانون نحوه اجرای محکومیت‌های مالی و مقررات آن، مواد ۰۲۱ تا ۰۲۹ financial judgments enforcement articles 021 029 fa.md"
-    },
-    {
       "title": "قانون نحوه اجرای محکومیت‌های مالی و مقررات آن",
       "path": "docs/legal-content/financial-judgments-enforcement-law-1394-fa.md",
       "category": "اجرای احکام",
@@ -995,9 +1643,21 @@
     },
     {
       "title": "قانون نحوه اجرای محکومیت‌های مالی و مقررات آن، مواد ۰۰۱ تا ۰۱۰",
+      "path": "docs/legal-content/financial-judgments-enforcement-articles-001-010-fa.md",
+      "category": "اجرای احکام",
+      "searchText": "قانون نحوه اجرای محکومیت‌های مالی و مقررات آن، مواد ۰۰۱ تا ۰۱۰ financial judgments enforcement articles 001 010 fa.md"
+    },
+    {
+      "title": "قانون نحوه اجرای محکومیت‌های مالی و مقررات آن، مواد ۰۰۱ تا ۰۱۰",
       "path": "docs/legal-content/financial-judgments-enforcement-regulation-1399-articles-001-010-fa.md",
       "category": "اجرای احکام",
       "searchText": "قانون نحوه اجرای محکومیت‌های مالی و مقررات آن، مواد ۰۰۱ تا ۰۱۰ financial judgments enforcement regulation 1399 articles 001 010 fa.md"
+    },
+    {
+      "title": "قانون نحوه اجرای محکومیت‌های مالی و مقررات آن، مواد ۰۱۱ تا ۰۲۰",
+      "path": "docs/legal-content/financial-judgments-enforcement-articles-011-020-fa.md",
+      "category": "اجرای احکام",
+      "searchText": "قانون نحوه اجرای محکومیت‌های مالی و مقررات آن، مواد ۰۱۱ تا ۰۲۰ financial judgments enforcement articles 011 020 fa.md"
     },
     {
       "title": "قانون نحوه اجرای محکومیت‌های مالی و مقررات آن، مواد ۰۱۱ تا ۰۲۰",
@@ -1012,622 +1672,10 @@
       "searchText": "قانون نحوه اجرای محکومیت‌های مالی و مقررات آن، مواد ۰۲۱ تا ۰۲۸ financial judgments enforcement regulation 1399 articles 021 028 fa.md"
     },
     {
-      "title": "ارث و وصیت",
-      "path": "docs/legal-content/inheritance-hejb-furud-shares-calculations-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "ارث و وصیت inheritance hejb furud shares calculations fa.md"
-    },
-    {
-      "title": "ارث و وصیت",
-      "path": "docs/legal-content/inheritance-wills-estate-inventory-liquidation-partition-fa.md",
-      "category": "حقوق مدنی",
-      "searchText": "ارث و وصیت inheritance wills estate inventory liquidation partition fa.md"
-    },
-    {
-      "title": "قانون مجازات اسلامی",
-      "path": "docs/legal-content/islamic-penal-code-limits-qisas-diyat-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "قانون مجازات اسلامی islamic penal code limits qisas diyat fa.md"
-    },
-    {
-      "title": "طلاق قضایی، عسر و حرج و وکالت در طلاق",
-      "path": "docs/legal-content/judicial-divorce-hardship-delegation-remarriage-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "طلاق قضایی، عسر و حرج و وکالت در طلاق judicial divorce hardship delegation remarriage fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۰۰۱ تا ۰۰۶",
-      "path": "docs/legal-content/labor-law-base-extraction-articles-001-006-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۰۰۱ تا ۰۰۶ labor law base extraction articles 001 006 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۰۰۷ تا ۰۱۳",
-      "path": "docs/legal-content/labor-law-base-extraction-articles-007-013-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۰۰۷ تا ۰۱۳ labor law base extraction articles 007 013 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۰۱۴ تا ۰۲۰",
-      "path": "docs/legal-content/labor-law-base-extraction-articles-014-020-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۰۱۴ تا ۰۲۰ labor law base extraction articles 014 020 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۰۲۱ تا ۰۳۳",
-      "path": "docs/legal-content/labor-law-base-extraction-articles-021-033-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۰۲۱ تا ۰۳۳ labor law base extraction articles 021 033 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۰۳۴ تا ۰۵۰",
-      "path": "docs/legal-content/labor-law-base-extraction-articles-034-050-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۰۳۴ تا ۰۵۰ labor law base extraction articles 034 050 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۰۵۱ تا ۰۷۸",
-      "path": "docs/legal-content/labor-law-base-extraction-articles-051-078-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۰۵۱ تا ۰۷۸ labor law base extraction articles 051 078 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۰۷۹ تا ۱۰۷",
-      "path": "docs/legal-content/labor-law-base-extraction-articles-079-107-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۰۷۹ تا ۱۰۷ labor law base extraction articles 079 107 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۱۰۸ تا ۱۲۹",
-      "path": "docs/legal-content/labor-law-base-extraction-articles-108-129-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۱۰۸ تا ۱۲۹ labor law base extraction articles 108 129 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۱۳۰ تا ۱۳۸",
-      "path": "docs/legal-content/labor-law-base-extraction-articles-130-138-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۱۳۰ تا ۱۳۸ labor law base extraction articles 130 138 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۱۳۹ تا ۱۵۶",
-      "path": "docs/legal-content/labor-law-base-extraction-articles-139-156-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۱۳۹ تا ۱۵۶ labor law base extraction articles 139 156 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۱۵۷ تا ۱۸۰",
-      "path": "docs/legal-content/labor-law-base-extraction-articles-157-180-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۱۵۷ تا ۱۸۰ labor law base extraction articles 157 180 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۱۸۱ تا ۲۰۳",
-      "path": "docs/legal-content/labor-law-base-extraction-articles-181-203-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۱۸۱ تا ۲۰۳ labor law base extraction articles 181 203 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۰۰۷ تا ۰۱۰",
-      "path": "docs/legal-content/labor-law-consolidation-audit-articles-007-010-014-021-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۰۰۷ تا ۰۱۰ labor law consolidation audit articles 007 010 014 021 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۰۲۲ تا ۰۳۳",
-      "path": "docs/legal-content/labor-law-consolidation-audit-articles-022-033-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۰۲۲ تا ۰۳۳ labor law consolidation audit articles 022 033 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۰۳۴ تا ۰۵۰",
-      "path": "docs/legal-content/labor-law-consolidation-audit-articles-034-050-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۰۳۴ تا ۰۵۰ labor law consolidation audit articles 034 050 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۰۵۱ تا ۰۶۱",
-      "path": "docs/legal-content/labor-law-consolidation-audit-articles-051-061-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۰۵۱ تا ۰۶۱ labor law consolidation audit articles 051 061 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۰۶۲ تا ۰۷۴",
-      "path": "docs/legal-content/labor-law-consolidation-audit-articles-062-074-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۰۶۲ تا ۰۷۴ labor law consolidation audit articles 062 074 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۰۷۵ تا ۰۸۴",
-      "path": "docs/legal-content/labor-law-consolidation-audit-articles-075-084-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۰۷۵ تا ۰۸۴ labor law consolidation audit articles 075 084 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۰۸۵ تا ۱۰۶",
-      "path": "docs/legal-content/labor-law-consolidation-audit-articles-085-106-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۰۸۵ تا ۱۰۶ labor law consolidation audit articles 085 106 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۱۰۷ تا ۱۲۹",
-      "path": "docs/legal-content/labor-law-consolidation-audit-articles-107-129-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۱۰۷ تا ۱۲۹ labor law consolidation audit articles 107 129 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۱۳۰ تا ۱۳۸",
-      "path": "docs/legal-content/labor-law-consolidation-audit-articles-130-138-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۱۳۰ تا ۱۳۸ labor law consolidation audit articles 130 138 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۱۳۹ تا ۱۴۶",
-      "path": "docs/legal-content/labor-law-consolidation-audit-articles-139-146-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۱۳۹ تا ۱۴۶ labor law consolidation audit articles 139 146 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۱۴۷ تا ۱۵۶",
-      "path": "docs/legal-content/labor-law-consolidation-audit-articles-147-156-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۱۴۷ تا ۱۵۶ labor law consolidation audit articles 147 156 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۱۵۷ تا ۱۶۶",
-      "path": "docs/legal-content/labor-law-consolidation-audit-articles-157-166-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۱۵۷ تا ۱۶۶ labor law consolidation audit articles 157 166 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۱۶۷ تا ۱۷۰",
-      "path": "docs/legal-content/labor-law-consolidation-audit-articles-167-170-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۱۶۷ تا ۱۷۰ labor law consolidation audit articles 167 170 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۱۷۱ تا ۱۸۶",
-      "path": "docs/legal-content/labor-law-consolidation-audit-articles-171-186-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۱۷۱ تا ۱۸۶ labor law consolidation audit articles 171 186 fa.md"
-    },
-    {
-      "title": "قانون کار، مواد ۱۸۱ تا ۲۰۳",
-      "path": "docs/legal-content/labor-law-consolidation-audit-articles-181-203-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، مواد ۱۸۱ تا ۲۰۳ labor law consolidation audit articles 181 203 fa.md"
-    },
-    {
-      "title": "قانون کار، پرونده پژوهش",
-      "path": "docs/legal-content/labor-law-research-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، پرونده پژوهش labor law research fa.md"
-    },
-    {
-      "title": "قانون کار، ممیزی منبع",
-      "path": "docs/legal-content/labor-law-source-audit-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار، ممیزی منبع labor law source audit fa.md"
-    },
-    {
-      "title": "قانون کار",
-      "path": "docs/legal-content/labor-law-source-register-fa.md",
-      "category": "حقوق کار",
-      "searchText": "قانون کار labor law source register fa.md"
-    },
-    {
-      "title": "قوانین روابط موجر و مستأجر",
-      "path": "docs/legal-content/landlord-tenant-laws-1356-1362-1376-fa.md",
-      "category": "املاک",
-      "searchText": "قوانین روابط موجر و مستأجر landlord tenant laws 1356 1362 1376 fa.md"
-    },
-    {
-      "title": "نمایه پژوهش حقوقی، پرونده پژوهش",
-      "path": "docs/legal-content/legal-research-master-index-fa.md",
-      "category": "مرجع پژوهش",
-      "searchText": "نمایه پژوهش حقوقی، پرونده پژوهش legal research master index fa.md"
-    },
-    {
-      "title": "نکاح و آثار زوجیت",
-      "path": "docs/legal-content/marriage-impediments-age-kinship-iddah-remarriage-foreigners-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "نکاح و آثار زوجیت marriage impediments age kinship iddah remarriage foreigners fa.md"
-    },
-    {
-      "title": "دفتر جامع وضعیت تکمیل پرونده‌های حقوقی",
-      "path": "docs/legal-content/master-completion-register-2026-12-05-fa.md",
-      "category": "مدیریت پژوهش",
-      "searchText": "دفتر جامع وضعیت تکمیل پرونده‌های حقوقی master completion register 2026 12 05 fa.md"
-    },
-    {
-      "title": "قوانین شهرداری و شهرسازی",
-      "path": "docs/legal-content/municipal-law-urban-planning-building-violations-fa.md",
-      "category": "حقوق عمومی",
-      "searchText": "قوانین شهرداری و شهرسازی municipal law urban planning building violations fa.md"
-    },
-    {
-      "title": "امور حسبی",
-      "path": "docs/legal-content/non-contentious-matters-estate-guardianship-missing-persons-fa.md",
-      "category": "امور حسبی",
-      "searchText": "امور حسبی non contentious matters estate guardianship missing persons fa.md"
-    },
-    {
-      "title": "پروتکل راستی‌آزمایی روزنامه رسمی",
-      "path": "docs/legal-content/official-gazette-verification-protocol-fa.md",
-      "category": "اعتبارسنجی منابع",
-      "searchText": "پروتکل راستی‌آزمایی روزنامه رسمی official gazette verification protocol fa.md"
-    },
-    {
-      "title": "نسب و ثبت احوال",
-      "path": "docs/legal-content/parentage-paternity-denial-farash-dna-registration-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "نسب و ثبت احوال parentage paternity denial farash dna registration fa.md"
-    },
-    {
-      "title": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۰۱ تا ۰۰۶",
-      "path": "docs/legal-content/parliamentary-election-law-articles-001-006-fa.md",
-      "category": "حقوق انتخابات",
-      "searchText": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۰۱ تا ۰۰۶ parliamentary election law articles 001 006 fa.md"
-    },
-    {
-      "title": "قانون انتخابات مجلس شورای اسلامی، پرونده پژوهش",
-      "path": "docs/legal-content/parliamentary-election-law-research-fa.md",
-      "category": "حقوق انتخابات",
-      "searchText": "قانون انتخابات مجلس شورای اسلامی، پرونده پژوهش parliamentary election law research fa.md"
-    },
-    {
-      "title": "نکاح دائم و موقت، مهریه، مدت و ثبت",
-      "path": "docs/legal-content/permanent-temporary-marriage-mahr-duration-registration-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "نکاح دائم و موقت، مهریه، مدت و ثبت permanent temporary marriage mahr duration registration fa.md"
-    },
-    {
-      "title": "قانون انتخابات ریاست‌جمهوری، پرونده پژوهش",
-      "path": "docs/legal-content/presidential-election-law-research-fa.md",
-      "category": "حقوق انتخابات",
-      "searchText": "قانون انتخابات ریاست‌جمهوری، پرونده پژوهش presidential election law research fa.md"
-    },
-    {
-      "title": "قوانین ثبت املاک و اسناد",
-      "path": "docs/legal-content/property-registration-deeds-cadastre-official-transactions-fa.md",
-      "category": "املاک",
-      "searchText": "قوانین ثبت املاک و اسناد property registration deeds cadastre official transactions fa.md"
-    },
-    {
-      "title": "دفتر بازیابی و بازسازی اسناد حقوقی",
-      "path": "docs/legal-content/recovery-and-reconstruction-register-2026-12-05-fa.md",
-      "category": "مدیریت پژوهش",
-      "searchText": "دفتر بازیابی و بازسازی اسناد حقوقی recovery and reconstruction register 2026 12 05 fa.md"
-    },
-    {
-      "title": "نفقه، عده، تمکین و نشوز",
-      "path": "docs/legal-content/spousal-maintenance-iddah-tamkin-nushuz-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "نفقه، عده، تمکین و نشوز spousal maintenance iddah tamkin nushuz fa.md"
-    },
-    {
-      "title": "حقوق و تکالیف زوجین و روابط خانوادگی",
-      "path": "docs/legal-content/spousal-rights-duties-family-relations-fa.md",
-      "category": "حقوق خانواده",
-      "searchText": "حقوق و تکالیف زوجین و روابط خانوادگی spousal rights duties family relations fa.md"
-    },
-    {
-      "title": "کتاب پنجم قانون مجازات اسلامی، تعزیرات",
-      "path": "docs/legal-content/taazirat-book-five-research-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "کتاب پنجم قانون مجازات اسلامی، تعزیرات taazirat book five research fa.md"
-    },
-    {
-      "title": "قانون مدنی ایران، متن کامل مواد و مواد مکرر (مجموعه داده)",
-      "path": "docs/legal-content/iran-civil-code-articles.json",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی متن کامل ۱۳۳۹ رکورد مواد ۱ تا ۱۳۳۵ ماده مکرر"
-    },
-    {
-      "title": "شناسنامه و وضعیت تنقیح قانون مدنی ایران",
-      "path": "docs/legal-content/iran-civil-code.json",
-      "category": "حقوق مدنی",
-      "searchText": "قانون مدنی شناسنامه منبع تاریخچه اصلاحات وضعیت تنقیح"
-    },
-    {
-      "title": "قانون مجازات اسلامی ۱۳۹۲، کتاب‌های اول تا چهارم (منبع متن کامل)",
-      "path": "https://lawlex.ir/laws/mojazat",
-      "category": "حقوق کیفری",
-      "searchText": "قانون مجازات اسلامی ۱۳۹۲ کلیات حدود قصاص دیات ۷۲۸ ماده متن کامل"
-    },
-    {
-      "title": "کتاب پنجم قانون مجازات اسلامی، تعزیرات ۱۳۷۵ (منبع متن کامل)",
-      "path": "https://lawlex.ir/laws/taazirat",
-      "category": "حقوق کیفری",
-      "searchText": "قانون مجازات اسلامی کتاب پنجم تعزیرات و مجازات‌های بازدارنده ۲۹۰ ماده متن کامل"
-    },
-    {
-      "title": "آرشیو جامع آرای وحدت رویه هیأت عمومی دیوان عالی کشور، ۶۱۰ رأی",
-      "path": "https://1ghazi.pro/section/rulings",
-      "category": "آرای وحدت رویه",
-      "searchText": "آرای وحدت رویه هیأت عمومی دیوان عالی کشور متن کامل از نخستین رأی تا شماره ۸۸۴"
-    },
-    {
-      "title": "درگاه مجموعه قوانین پایه و آرای وحدت رویه",
-      "path": "docs/legal-content/core-laws-and-unity-precedents-library-fa.md",
-      "category": "کتابخانه حقوقی",
-      "searchText": "قانون مدنی قانون مجازات اسلامی کتاب‌های اول تا پنجم آرای وحدت رویه هیأت عمومی دیوان عالی کشور"
-    },
-    {
-      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۱ تا ۲۰، ثبت اولیه متن",
-      "path": "docs/legal-content/islamic-penal-code-1392-articles-001-020-source-capture-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "قانون مجازات اسلامی مواد ۱ تا ۲۰ متن ماده به ماده نسخه اولیه منبع لالکس"
-    },
-    {
-      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۲۱ تا ۵۰، متن پایه",
-      "path": "docs/legal-content/islamic-penal-code-1392-articles-021-050-source-capture-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "قانون مجازات اسلامی مواد ۲۱ تا ۵۰ جزای نقدی شخص حقوقی مجازات تکمیلی تخفیف تعویق تعلیق"
-    },
-    {
-      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۵۱ تا ۱۰۶، متن پایه با اصلاحات مشخص‌شده",
-      "path": "docs/legal-content/islamic-penal-code-1392-articles-051-106-source-capture-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "قانون مجازات اسلامی مواد ۵۱ تا ۱۰۶ تعلیق اجرای مجازات نیمه آزادی آزادی مشروط مجازات جایگزین حبس اطفال نوجوانان سقوط مجازات مرور زمان"
-    },
-    {
-      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۱۰۷ تا ۱۳۴، متن پایه با اصلاحات مشخص‌شده",
-      "path": "docs/legal-content/islamic-penal-code-1392-articles-107-134-source-capture-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "قانون مجازات اسلامی مواد ۱۰۷ تا ۱۳۴ مرور زمان توبه قاعده درأ شروع به جرم شرکت معاونت سردستگی گروه مجرمانه تعدد جرم ماده ۱۳۴"
-    },
-    {
-      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۱۳۵ تا ۱۷۳، متن پایه با اصلاحات مشخص‌شده",
-      "path": "docs/legal-content/islamic-penal-code-1392-articles-135-173-source-capture-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "قانون مجازات اسلامی مواد ۱۳۵ تا ۱۷۳ تعدد جرم تکرار جرم مسئولیت کیفری موانع مسئولیت دفاع مشروع ادله اثبات اقرار"
-    },
-    {
-      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۱۷۴ تا ۲۱۶، شهادت، سوگند، علم قاضی و مسائل متفرقه",
-      "path": "docs/legal-content/islamic-penal-code-1392-articles-174-216-source-capture-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "قانون مجازات اسلامی مواد ۱۷۴ تا ۲۱۶ شهادت شرعی شرایط شاهد جرح تعدیل سوگند علم قاضی ادله اثبات استرداد اموال"
-    },
-    {
-      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۲۱۷ تا ۳۰۰، حدود و آغاز قصاص",
-      "path": "docs/legal-content/islamic-penal-code-1392-articles-217-300-source-capture-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "مواد ۲۱۷ تا ۳۰۰ حدود زنا لواط تفخیذ مساحقه قوادی قذف سب نبی مصرف مسکر سرقت محاربه بغی افساد فی الارض قصاص اقسام جنایت"
-    },
-    {
-      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۳۰۱ تا ۳۴۷، شرایط قصاص و قسامه",
-      "path": "docs/legal-content/islamic-penal-code-1392-articles-301-347-source-capture-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "مواد ۳۰۱ تا ۳۴۷ قصاص شرایط قصاص قسامه لوث اثبات جنایت"
-    },
-    {
-      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۳۴۸ تا ۳۹۳، صاحب حق قصاص و قصاص عضو",
-      "path": "docs/legal-content/islamic-penal-code-1392-articles-348-393-source-capture-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "مواد ۳۴۸ تا ۳۹۳ صاحب حق قصاص شرکت در جنایت اکراه در جنایت قصاص نفس قصاص عضو"
-    },
-    {
-      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۳۹۴ تا ۴۴۳، قصاص عضو و اجرای قصاص",
-      "path": "docs/legal-content/islamic-penal-code-1392-articles-394-443-source-capture-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "مواد ۳۹۴ تا ۴۴۳ شرایط قصاص عضو اجرای قصاص نفس فاضل دیه"
-    },
-    {
-      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۴۴۳ تا ۴۹۶، اجرای قصاص و قواعد عمومی دیات",
-      "path": "docs/legal-content/islamic-penal-code-1392-articles-443-496-source-capture-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "مواد ۴۴۳ تا ۴۹۶ اجرای قصاص دیات تعریف دیه ارش عاقله قسامه مهلت پرداخت دیه ضمان پزشک"
-    },
-    {
-      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۴۹۷ تا ۵۳۹، موجبات ضمان و تعدد دیات",
-      "path": "docs/legal-content/islamic-penal-code-1392-articles-497-539-source-capture-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "مواد ۴۹۷ تا ۵۳۹ ضمان پزشک تسبیب مباشرت مسئولیت دیه تصادف تداخل تعدد دیات"
-    },
-    {
-      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۵۴۰ تا ۵۹۰، مقادیر دیه و دیه چشم",
-      "path": "docs/legal-content/islamic-penal-code-1392-articles-540-590-source-capture-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "مواد ۵۴۰ تا ۵۹۰ تداخل دیات دیه نفس دیه اعضا مو چشم"
-    },
-    {
-      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۵۹۱ تا ۶۴۸، دیات اعضا",
-      "path": "docs/legal-content/islamic-penal-code-1392-articles-591-648-source-capture-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "مواد ۵۹۱ تا ۶۴۸ دیه پلک بینی گوش لب زبان دندان گردن فک دست پا ستون فقرات نخاع"
-    },
-    {
-      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۶۴۹ تا ۷۰۵، دیات و منافع",
-      "path": "docs/legal-content/islamic-penal-code-1392-articles-649-705-source-capture-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "مواد ۶۴۹ تا ۷۰۵ دیه نخاع نشیمنگاه دنده ترقوه بکارت افضاء اندام تناسلی پستان عقل شنوایی بینایی بویایی چشایی گفتار"
-    },
-    {
-      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۷۰۵ تا ۷۲۸، جراحات، جنین و جنایت بر میت",
-      "path": "docs/legal-content/islamic-penal-code-1392-articles-705-728-source-capture-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "مواد ۷۰۵ تا ۷۲۸ دیه منافع جراحات جنین سقط جنین دیه میت ماده ۷۲۸ اصلاح ۱۳۹۹"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۸۴ هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-884-1405-08-19-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری",
-      "searchText": "رأی وحدت رویه ۸۸۴ ۱۴۰۵/۰۸/۱۹ انتقال مال غیر رد اصل مال غیرمنقول ابطال سند رسمی بدون تقدیم دادخواست ماده ۴۷۱"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۸۳ هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-883-1405-07-21-operative-fa.md",
-      "category": "آرای وحدت رویه حقوقی",
-      "searchText": "رأی وحدت رویه ۸۸۳ ۱۴۰۵/۰۷/۲۱ چک غیرتاجر خسارت تأخیر تأدیه مبدأ تاریخ چک گذشت پنج سال ماده ۳ قانون صدور چک"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۸۲ هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-882-1405-06-17-operative-fa.md",
-      "category": "آرای وحدت رویه حقوقی",
-      "searchText": "رأی وحدت رویه ۸۸۲ ۱۴۰۵/۰۶/۱۷ ملک واقع در طرح تملک شهرداری انتقال رسمی به ثالث مطالبه بهای روز ماده ۲۲ قانون ثبت"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۸۱ هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-881-1405-06-17-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری",
-      "searchText": "رأی وحدت رویه ۸۸۱ ۱۴۰۵/۰۶/۱۷ عدم تمدید پروانه حمل سلاح شکاری سه ماه ماده ۹ و ۱۸ ضبط سلاح جزای نقدی"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۸۰، مورخ ۱۴۰۵/۰۵/۲۰، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-880-1405-05-20-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری",
-      "searchText": "رأی وحدت رویه ۸۸۰ ممنوعیت خروج از کشور ابطال گذرنامه حمل نگهداری مواد مخدر در محدوده جغرافیایی کشور"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۷۹، مورخ ۱۴۰۵/۰۴/۰۹، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-879-1405-04-09-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری",
-      "searchText": "رأی وحدت رویه ۸۷۹ صلاحیت دادگاه کیفری دو دادگاه صلح تغییر کاربری غیرمجاز اراضی زراعی باغ قلع و قمع بنا"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۷۸، مورخ ۱۴۰۵/۰۳/۲۶، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-878-1405-03-26-operative-fa.md",
-      "category": "آرای وحدت رویه قاچاق کالا و ارز",
-      "searchText": "رأی وحدت رویه ۸۷۸ مابه التفاوت نرخ ارز تأخیر تعهدات ارزی واردکنندگان تبصره ۵ ماده ۲ سازمان تعزیرات حکومتی"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۷۷، مورخ ۱۴۰۵/۰۳/۱۲، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-877-1405-03-12-operative-fa.md",
-      "category": "آرای وحدت رویه حقوق تجارت و ورشکستگی",
-      "searchText": "رأی وحدت رویه ۸۷۷ ورشکستگی خسارت کاهش ارزش دین تورم ماده ۵۲۲ دارایی مازاد اداره تصفیه"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۷۶، مورخ ۱۴۰۴/۱۱/۲۱، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-876-1404-11-21-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری و حقوق عمومی",
-      "searchText": "رأی وحدت رویه ۸۷۶ مطالبه ضرر و زیان ناشی از جرم دستگاه دولتی دادخواست هزینه دادرسی دادستان ماده ۱۵ آیین دادرسی کیفری"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۷۵ هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-875-1404-10-23-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری",
-      "searchText": "رأی وحدت رویه ۸۷۵ ۱۴۰۴/۱۰/۲۳ دادگاه صلح صلاحیت نسبی جرایم تعزیری درجه هفت و هشت جرم مهم‌تر رسیدگی توأمان ماده ۳۱۳ ماده ۳۱۴ ماده ۴۷۱"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۷۴ هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-874-1404-10-23-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری",
-      "searchText": "رأی وحدت رویه ۸۷۴ ۱۴۰۴/۱۰/۲۳ ماده ۶۲ قانون مجازات اسلامی نظارت سامانه الکترونیکی پابند الکترونیکی پیش از اعزام به زندان جرایم تعزیری درجه پنج تا هشت ماده ۵۵۳ آیین دادرسی کیفری"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۷۳ هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-873-1404-09-25-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری و حقوق عمومی",
-      "searchText": "رأی وحدت رویه ۸۷۳ ۱۴۰۴/۰۹/۲۵ دادگاه صلح قابلیت فرجام‌خواهی دیوان عالی کشور اسقاط حق تجدیدنظرخواهی انقضای مهلت تبصره ۵ ماده ۱۲ قانون شوراهای حل اختلاف ماده ۴۷۱"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۷۲ هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-872-1404-09-11-operative-fa.md",
-      "category": "آرای وحدت رویه حقوقی و تجاری",
-      "searchText": "رأی وحدت رویه ۸۷۲ ۱۴۰۴/۰۹/۱۱ ورشکستگی شرکت تجارتی مدیران صاحبان امضاء چک خسارت تأخیر تأدیه مواد ۴۲۱ قانون تجارت ۱۹ قانون صدور چک رأی ۱۵۵ و ۷۸۸"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۷۱ هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-871-1404-09-11-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری و حقوق عمومی",
-      "searchText": "رأی وحدت رویه ۸۷۱ ۱۴۰۴/۰۹/۱۱ سازمان بازرسی کل کشور مهلت بیست روز تجدیدنظرخواهی تاریخ تسلیم دفتر دادگاه مواد ۶ قانون تشکیل سازمان بازرسی ۴۳۹ و ۴۳۲ آیین دادرسی کیفری"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۷۰ هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-870-1404-07-22-operative-fa.md",
-      "category": "آرای وحدت رویه حقوقی و تجاری",
-      "searchText": "رأی وحدت رویه ۸۷۰ ۱۴۰۴/۰۷/۲۲ چک صیادی ثبت سامانه صیاد چکاوک ماده ۲۱ مکرر قانون صدور چک دعوای الزام صادرکننده به ثبت چک قابلیت استماع"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۶۹ هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-869-1404-06-25-operative-fa.md",
-      "category": "آرای وحدت رویه حقوقی و بیمه",
-      "searchText": "رأی وحدت رویه ۸۶۹ ۱۴۰۴/۰۶/۲۵ راننده مسبب حادثه خسارت بدنی بیمه حوادث دیه ارش قیمت یوم الاداء زمان پرداخت ماده ۳ و ۱۰ بیمه اجباری ماده ۴۹۰ مجازات اسلامی"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۶۸ هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-868-1404-05-28-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری",
-      "searchText": "رأی وحدت رویه ۸۶۸ ۱۴۰۴/۰۵/۲۸ صلاحیت محلی جرم پولشویی ماده ۳۱۰ آیین دادرسی کیفری ماده ۱۱ قانون مبارزه با پولشویی شعب تخصصی مرکز استان محل وقوع جرم"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۶۷ هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-867-1404-05-28-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری و نظامی",
-      "searchText": "رأی وحدت رویه ۸۶۷ ۱۴۰۴/۰۵/۲۸ تیراندازی سهوی نظامی فاقد وصف مجرمانه مسئولیت مدنی جبران خسارت ماده ۴۱ قانون مجازات جرایم نیروهای مسلح اصل ۳۶ قانون اساسی ماده ۲ قانون مجازات اسلامی"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۶۶ هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-866-1404-04-31-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری",
-      "searchText": "رأی وحدت رویه ۸۶۶ ۱۴۰۴/۰۴/۳۱ اعمال کیفیات مخففه مجازات ترکیبی مواد ۳۷ و ۳۹ قانون مجازات اسلامی اختیار دادگاه تقلیل تبدیل هر مجازات"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۶۵ هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-865-1404-04-31-operative-fa.md",
-      "category": "آرای وحدت رویه حقوقی و صلاحیت",
-      "searchText": "رأی وحدت رویه ۸۶۵ ۱۴۰۴/۰۴/۳۱ دادگاه صلح دعاوی مالی منقول غیرمنقول نصاب یک میلیارد ریال ماده ۱۲ قانون شوراهای حل اختلاف تبصره ۴ ماده ۲۰"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۶۴ هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-864-1404-03-20-operative-fa.md",
-      "category": "آرای وحدت رویه حقوقی و صلاحیت",
-      "searchText": "رأی وحدت رویه ۸۶۴ ۱۴۰۴/۰۳/۲۰ مطالبه دیه خسارت بیت المال وزارت دادگستری محل اقامت خواهان محل وقوع جرم"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۶۳ هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-863-1404-03-20-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری و صلاحیت",
-      "searchText": "رأی وحدت رویه ۸۶۳ ۱۴۰۴/۰۳/۲۰ ماده ۳۱۱ شرکا معاونان جرم صلاحیت ذاتی محلی دادگاه کیفری انقلاب نظامی"
-    },
-    {
-      "title": "رأی وحدت رویه شماره ۸۶۲ هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-862-1404-02-23-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری و مواد مخدر",
-      "searchText": "رأی وحدت رویه ۸۶۲ ۱۴۰۴/۰۲/۲۳ ماده ۱۸ قانون مبارزه با مواد مخدر اجیر به خدمت گماردن یک نفر بیش از یک نفر ماده ۱۳۰ قانون مجازات اسلامی"
-    },
-    {
-      "title": "رأی وحدت رویه شماره 860 هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-860-1403-12-14-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری و دیات",
-      "searchText": "رأی وحدت رویه 860 ۱۴۰۳/۱۲/۱۴ تعدد دیات در زوال دائمی منافع ضبط ادرار و مدفوع"
-    },
-    {
-      "title": "رأی وحدت رویه شماره 859 هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-859-1403-11-23-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری و جرائم نیروهای مسلح",
-      "searchText": "رأی وحدت رویه 859 ۱۴۰۳/۱۱/۲۳ تعزیری بودن مجازات نفی بلد در جاسوسی موضوع ماده ۲۴ قانون مجازات جرائم نیروهای مسلح"
-    },
-    {
-      "title": "رأی وحدت رویه شماره 857 هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-857-1403-10-11-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری و دیات",
-      "searchText": "رأی وحدت رویه 857 ۱۴۰۳/۱۰/۱۱ دیه شکستگی متعدد مهره‌های ستون فقرات ناشی از یک رفتار واحد"
-    },
-    {
-      "title": "رأی وحدت رویه شماره 854 هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-854-1403-08-08-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری و آیین دادرسی کیفری",
-      "searchText": "رأی وحدت رویه 854 ۱۴۰۳/۰۸/۰۸ حدود اعاده دادرسی پس از اعمال ماده ۴۷۷ قانون آیین دادرسی کیفری"
-    },
-    {
-      "title": "رأی وحدت رویه شماره 853 هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-853-1403-07-17-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری و آیین دادرسی کیفری",
-      "searchText": "رأی وحدت رویه 853 ۱۴۰۳/۰۷/۱۷ صلاحیت محلی در کلاهبرداری غیررایانه‌ای و محل افتتاح حساب شاکی"
-    },
-    {
-      "title": "رأی وحدت رویه شماره 852 هیأت عمومی دیوان عالی کشور، منطوق کامل",
-      "path": "docs/legal-content/unity-precedents/uv-852-1403-06-20-operative-fa.md",
-      "category": "آرای وحدت رویه کیفری و جرائم علیه اموال",
-      "searchText": "رأی وحدت رویه 852 ۱۴۰۳/۰۶/۲۰ وصف کیفری ترهین مال منتقل‌شده به دیگری به عنوان مال خود"
-    },
-    {
-      "title": "دفتر مادر یکپارچه آرای وحدت رویه کیفری",
-      "path": "docs/legal-content/criminal-unity-precedents-master-register-fa.md",
-      "category": "حقوق کیفری",
-      "searchText": "آرای وحدت رویه کیفری، دیوان عالی کشور، حقوق جزای عمومی و اختصاصی، آیین دادرسی کیفری، اجرای احکام، منطوق کامل"
+      "title": "قانون نحوه اجرای محکومیت‌های مالی و مقررات آن، مواد ۰۲۱ تا ۰۲۹",
+      "path": "docs/legal-content/financial-judgments-enforcement-articles-021-029-fa.md",
+      "category": "اجرای احکام",
+      "searchText": "قانون نحوه اجرای محکومیت‌های مالی و مقررات آن، مواد ۰۲۱ تا ۰۲۹ financial judgments enforcement articles 021 029 fa.md"
     },
     {
       "title": "قوانین انتخابات ایران، دفتر مادر یکپارچه",
@@ -1636,112 +1684,70 @@
       "searchText": "قوانین انتخابات ایران دفتر مادر یکپارچه مجلس شوراها ریاست جمهوری"
     },
     {
-      "title": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۰۷ تا ۰۲۹",
-      "path": "docs/legal-content/parliamentary-election-law-articles-007-029-fa.md",
-      "category": "حقوق انتخابات",
-      "searchText": "قانون انتخابات مجلس شورای اسلامی مواد ۷ تا ۲۹ متن جاری اصلاحات ۱۴۰۲"
+      "title": "قوانین ثبت املاک و اسناد",
+      "path": "docs/legal-content/property-registration-deeds-cadastre-official-transactions-fa.md",
+      "category": "املاک",
+      "searchText": "قوانین ثبت املاک و اسناد property registration deeds cadastre official transactions fa.md"
     },
     {
-      "title": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۳۰ تا ۰۳۳",
-      "path": "docs/legal-content/parliamentary-election-law-articles-030-033-fa.md",
-      "category": "حقوق انتخابات",
-      "searchText": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۳۰ تا ۰۳۳ متن کامل مواد قانون انتخابات مجلس شورای اسلامی اصلاحات ۱۴۰۲"
+      "title": "قوانین روابط موجر و مستأجر",
+      "path": "docs/legal-content/landlord-tenant-laws-1356-1362-1376-fa.md",
+      "category": "املاک",
+      "searchText": "قوانین روابط موجر و مستأجر landlord tenant laws 1356 1362 1376 fa.md"
     },
     {
-      "title": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۳۴ تا ۰۵۲",
-      "path": "docs/legal-content/parliamentary-election-law-articles-034-052-fa.md",
-      "category": "حقوق انتخابات",
-      "searchText": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۳۴ تا ۰۵۲ متن کامل مواد قانون انتخابات مجلس شورای اسلامی اصلاحات ۱۴۰۲"
+      "title": "قوانین شهرداری و شهرسازی",
+      "path": "docs/legal-content/municipal-law-urban-planning-building-violations-fa.md",
+      "category": "حقوق عمومی",
+      "searchText": "قوانین شهرداری و شهرسازی municipal law urban planning building violations fa.md"
     },
     {
-      "title": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۵۳ تا ۰۶۹",
-      "path": "docs/legal-content/parliamentary-election-law-articles-053-069-fa.md",
-      "category": "حقوق انتخابات",
-      "searchText": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۵۳ تا ۰۶۹ متن کامل مواد قانون انتخابات مجلس شورای اسلامی اصلاحات ۱۴۰۲"
+      "title": "کتاب پنجم قانون مجازات اسلامی، تعزیرات",
+      "path": "docs/legal-content/taazirat-book-five-research-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "کتاب پنجم قانون مجازات اسلامی، تعزیرات taazirat book five research fa.md"
     },
     {
-      "title": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۷۰ تا ۱۱۵ (ثبت اولیه و نیازمند مقابله)",
-      "path": "docs/legal-content/parliamentary-election-law-articles-070-115-fa.md",
-      "category": "حقوق انتخابات",
-      "searchText": "قانون انتخابات مجلس شورای اسلامی مواد ۷۰ تا ۱۱۵ متن تجمیعی اصلاحات ۱۴۰۲ ثبت اولیه نیازمند مقابله ماده ۸۳ ناقص"
+      "title": "کتاب پنجم قانون مجازات اسلامی، تعزیرات ۱۳۷۵ (منبع متن کامل)",
+      "path": "https://lawlex.ir/laws/taazirat",
+      "category": "حقوق کیفری",
+      "searchText": "قانون مجازات اسلامی کتاب پنجم تعزیرات و مجازات‌های بازدارنده ۲۹۰ ماده متن کامل"
     },
     {
-      "title": "قانون شوراهای اسلامی کشور، مواد ۰۰۱ تا ۰۰۷",
-      "path": "docs/legal-content/councils-election-law-articles-001-007-fa.md",
-      "category": "حقوق اساسی و انتخابات",
-      "searchText": "قانون شوراهای اسلامی کشور مواد 001 007 councils election law"
+      "title": "مهریه، اعسار، تقسیط و مستثنیات دین",
+      "path": "docs/legal-content/dowry-insolvency-installments-exempt-assets-fa.md",
+      "category": "اجرای احکام",
+      "searchText": "مهریه، اعسار، تقسیط و مستثنیات دین dowry insolvency installments exempt assets fa.md"
     },
     {
-      "title": "قانون شوراهای اسلامی کشور، مواد ۰۰۸ تا ۰۱۹",
-      "path": "docs/legal-content/councils-election-law-articles-008-019-fa.md",
-      "category": "حقوق اساسی و انتخابات",
-      "searchText": "قانون شوراهای اسلامی کشور مواد ۰۰۸ تا ۰۱۹ councils election law articles 008 019"
+      "title": "نسب و ثبت احوال",
+      "path": "docs/legal-content/parentage-paternity-denial-farash-dna-registration-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "نسب و ثبت احوال parentage paternity denial farash dna registration fa.md"
     },
     {
-      "title": "قانون شوراهای اسلامی کشور، مواد ۰۲۰ تا ۰۳۰",
-      "path": "docs/legal-content/councils-election-law-articles-020-030-fa.md",
-      "category": "حقوق اساسی و انتخابات",
-      "searchText": "قانون شوراهای اسلامی کشور مواد ۰۲۰ تا ۰۳۰ councils election law articles 020 030"
+      "title": "نفقه، عده، تمکین و نشوز",
+      "path": "docs/legal-content/spousal-maintenance-iddah-tamkin-nushuz-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "نفقه، عده، تمکین و نشوز spousal maintenance iddah tamkin nushuz fa.md"
     },
     {
-      "title": "قانون شوراها، مواد ۳۱ (منسوخ)، ۳۱ مکرر، ۳۲ و ۳۳",
-      "path": "docs/legal-content/councils-election-law-articles-031-033-fa.md",
-      "category": "حقوق اساسی و انتخابات",
-      "searchText": "قانون شوراها ماده ۳۱ منسوخ ماده ۳۱ مکرر الحاقی ۱۴۰۳ ماده ۳۲ هیأت اجرایی شهرستان ماده ۳۳ هیأت اجرایی بخش"
+      "title": "نکاح دائم و موقت، مهریه، مدت و ثبت",
+      "path": "docs/legal-content/permanent-temporary-marriage-mahr-duration-registration-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "نکاح دائم و موقت، مهریه، مدت و ثبت permanent temporary marriage mahr duration registration fa.md"
     },
     {
-      "title": "قانون شوراها، مواد ۰۳۴ تا ۰۵۲",
-      "path": "docs/legal-content/councils-election-law-articles-034-052-fa.md",
-      "category": "حقوق عمومی و انتخابات",
-      "searchText": "قانون تشکیلات وظایف و انتخابات شوراهای اسلامی کشور مواد 34 تا 52 شرایط انتخاب شوندگان هیأت اجرائی"
+      "title": "نکاح و آثار زوجیت",
+      "path": "docs/legal-content/marriage-impediments-age-kinship-iddah-remarriage-foreigners-fa.md",
+      "category": "حقوق خانواده",
+      "searchText": "نکاح و آثار زوجیت marriage impediments age kinship iddah remarriage foreigners fa.md"
     },
     {
-      "title": "قانون شوراها، مواد ۰۵۳ تا ۰۸۳",
-      "path": "docs/legal-content/councils-election-law-articles-053-083-fa.md",
-      "category": "حقوق عمومی و انتخابات",
-      "searchText": "مواد 53 تا 83 قانون تشکیلات وظایف و انتخابات شوراهای اسلامی کشور انتخابات نظارت اجرایی"
-    },
-    {
-      "title": "قانون شوراها، مواد ۰۸۴ تا ۱۰۱",
-      "path": "docs/legal-content/councils-election-law-articles-084-101-fa.md",
-      "category": "حقوق عمومی و انتخابات",
-      "searchText": "مواد 84 تا 101 قانون شوراها تخلفات انتخاباتی تبلیغات انتخابات"
-    },
-    {
-      "title": "قانون شوراها، مواد ۱۰۲ تا ۱۱۶",
-      "path": "docs/legal-content/councils-election-law-articles-102-116-fa.md",
-      "category": "حقوق عمومی و انتخابات",
-      "searchText": "مواد 102 تا 116 قانون شوراها وظایف و اختیارات شوراها شهردار دهیار"
-    },
-    {
-      "title": "قانون شوراها، مواد ۱۱۷ تا ۱۳۰",
-      "path": "docs/legal-content/councils-election-law-articles-117-130-fa.md",
-      "category": "حقوق عمومی و انتخابات",
-      "searchText": "مواد 117 تا 130 قانون شوراها نظارت حل اختلاف تخلفات شوراها سایر مقررات"
-    },
-    {
-      "title": "قانون شوراها، مواد ۱۳۱ تا ۱۳۷",
-      "path": "docs/legal-content/councils-election-law-articles-131-137-fa.md",
-      "category": "حقوق عمومی و انتخابات",
-      "searchText": "مواد ۱۳۱ تا ۱۳۷ قانون شوراهای اسلامی کشور مقامات اجرایی نسخ قوانین مقررات پایانی"
-    },
-    {
-      "title": "قانون شوراهای اسلامی کشور، متن یکپارچه کامل مواد ۱ تا ۱۳۷",
-      "path": "docs/legal-content/councils-election-law-full-text-articles-001-137-fa.md",
-      "category": "حقوق عمومی و انتخابات",
-      "searchText": "متن کامل یکپارچه قانون تشکیلات وظایف و انتخابات شوراهای اسلامی کشور انتخاب شهرداران دهیاران مواد ۱ تا ۱۳۷"
-    },
-    {
-      "title": "قانون انتخابات مجلس شورای اسلامی، متن یکپارچه مواد ۱ تا ۱۱۵",
-      "path": "docs/legal-content/parliamentary-election-law-full-text-articles-001-115-fa.md",
-      "category": "حقوق انتخابات",
-      "searchText": "قانون انتخابات مجلس شورای اسلامی متن یکپارچه مواد ۱ تا ۱۱۵ تبصره بند اصلاحات انتخابات مجلس"
-    },
-    {
-      "title": "قانون انتخابات ریاست‌جمهوری اسلامی ایران، متن کامل مواد ۰۰۱ تا ۰۹۴",
-      "path": "docs/legal-content/presidential-election-law-full-text-articles-001-094-fa.md",
-      "category": "حقوق انتخابات",
-      "searchText": "قانون انتخابات ریاست جمهوری اسلامی ایران متن کامل ۹۴ ماده ۲۹ تبصره متن تجمیعی اصلاحات تا ۱۴۰۳/۰۳/۰۱"
+      "title": "نمایه پژوهش حقوقی، پرونده پژوهش",
+      "path": "docs/legal-content/legal-research-master-index-fa.md",
+      "category": "مرجع پژوهش",
+      "searchText": "نمایه پژوهش حقوقی، پرونده پژوهش legal research master index fa.md"
     }
   ],
   "lastUpdated": "2026-12-11"
