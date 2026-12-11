@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 258,
+  "count": 259,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1550,6 +1550,12 @@
       "path": "docs/legal-content/unity-precedents/uv-868-1404-05-28-operative-fa.md",
       "category": "آرای وحدت رویه کیفری",
       "searchText": "رأی وحدت رویه ۸۶۸ ۱۴۰۴/۰۵/۲۸ صلاحیت محلی جرم پولشویی ماده ۳۱۰ آیین دادرسی کیفری ماده ۱۱ قانون مبارزه با پولشویی شعب تخصصی مرکز استان محل وقوع جرم"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۶۷ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-867-1404-05-28-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و نظامی",
+      "searchText": "رأی وحدت رویه ۸۶۷ ۱۴۰۴/۰۵/۲۸ تیراندازی سهوی نظامی فاقد وصف مجرمانه مسئولیت مدنی جبران خسارت ماده ۴۱ قانون مجازات جرایم نیروهای مسلح اصل ۳۶ قانون اساسی ماده ۲ قانون مجازات اسلامی"
     }
   ],
   "lastUpdated": "2026-12-11"
