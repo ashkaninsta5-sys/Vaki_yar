@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 254,
+  "count": 255,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1526,6 +1526,12 @@
       "path": "docs/legal-content/unity-precedents/uv-872-1404-09-11-operative-fa.md",
       "category": "آرای وحدت رویه حقوقی و تجاری",
       "searchText": "رأی وحدت رویه ۸۷۲ ۱۴۰۴/۰۹/۱۱ ورشکستگی شرکت تجارتی مدیران صاحبان امضاء چک خسارت تأخیر تأدیه مواد ۴۲۱ قانون تجارت ۱۹ قانون صدور چک رأی ۱۵۵ و ۷۸۸"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۷۱ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-871-1404-09-11-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و حقوق عمومی",
+      "searchText": "رأی وحدت رویه ۸۷۱ ۱۴۰۴/۰۹/۱۱ سازمان بازرسی کل کشور مهلت بیست روز تجدیدنظرخواهی تاریخ تسلیم دفتر دادگاه مواد ۶ قانون تشکیل سازمان بازرسی ۴۳۹ و ۴۳۲ آیین دادرسی کیفری"
     }
   ],
   "lastUpdated": "2026-12-11"
