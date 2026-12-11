@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 255,
+  "count": 256,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1532,6 +1532,12 @@
       "path": "docs/legal-content/unity-precedents/uv-871-1404-09-11-operative-fa.md",
       "category": "آرای وحدت رویه کیفری و حقوق عمومی",
       "searchText": "رأی وحدت رویه ۸۷۱ ۱۴۰۴/۰۹/۱۱ سازمان بازرسی کل کشور مهلت بیست روز تجدیدنظرخواهی تاریخ تسلیم دفتر دادگاه مواد ۶ قانون تشکیل سازمان بازرسی ۴۳۹ و ۴۳۲ آیین دادرسی کیفری"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۷۰ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-870-1404-07-22-operative-fa.md",
+      "category": "آرای وحدت رویه حقوقی و تجاری",
+      "searchText": "رأی وحدت رویه ۸۷۰ ۱۴۰۴/۰۷/۲۲ چک صیادی ثبت سامانه صیاد چکاوک ماده ۲۱ مکرر قانون صدور چک دعوای الزام صادرکننده به ثبت چک قابلیت استماع"
     }
   ],
   "lastUpdated": "2026-12-11"
