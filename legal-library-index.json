@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 240,
+  "count": 241,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1442,6 +1442,12 @@
       "path": "docs/legal-content/islamic-penal-code-1392-articles-649-705-source-capture-fa.md",
       "category": "حقوق کیفری",
       "searchText": "مواد ۶۴۹ تا ۷۰۵ دیه نخاع نشیمنگاه دنده ترقوه بکارت افضاء اندام تناسلی پستان عقل شنوایی بینایی بویایی چشایی گفتار"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۷۰۵ تا ۷۲۸، جراحات، جنین و جنایت بر میت",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-705-728-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "مواد ۷۰۵ تا ۷۲۸ دیه منافع جراحات جنین سقط جنین دیه میت ماده ۷۲۸ اصلاح ۱۳۹۹"
     }
   ],
   "lastUpdated": "2026-12-11"
