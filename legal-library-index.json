@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 281,
+  "count": 282,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1688,6 +1688,12 @@
       "path": "docs/legal-content/councils-election-law-articles-031-033-fa.md",
       "category": "حقوق اساسی و انتخابات",
       "searchText": "قانون شوراها ماده ۳۱ منسوخ ماده ۳۱ مکرر الحاقی ۱۴۰۳ ماده ۳۲ هیأت اجرایی شهرستان ماده ۳۳ هیأت اجرایی بخش"
+    },
+    {
+      "title": "قانون شوراها، مواد ۰۳۴ تا ۰۵۲",
+      "path": "docs/legal-content/councils-election-law-articles-034-052-fa.md",
+      "category": "حقوق عمومی و انتخابات",
+      "searchText": "قانون تشکیلات وظایف و انتخابات شوراهای اسلامی کشور مواد 34 تا 52 شرایط انتخاب شوندگان هیأت اجرائی"
     }
   ],
   "lastUpdated": "2026-12-11"
