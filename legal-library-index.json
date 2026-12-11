@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 257,
+  "count": 258,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1544,6 +1544,12 @@
       "path": "docs/legal-content/unity-precedents/uv-869-1404-06-25-operative-fa.md",
       "category": "آرای وحدت رویه حقوقی و بیمه",
       "searchText": "رأی وحدت رویه ۸۶۹ ۱۴۰۴/۰۶/۲۵ راننده مسبب حادثه خسارت بدنی بیمه حوادث دیه ارش قیمت یوم الاداء زمان پرداخت ماده ۳ و ۱۰ بیمه اجباری ماده ۴۹۰ مجازات اسلامی"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۶۸ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-868-1404-05-28-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری",
+      "searchText": "رأی وحدت رویه ۸۶۸ ۱۴۰۴/۰۵/۲۸ صلاحیت محلی جرم پولشویی ماده ۳۱۰ آیین دادرسی کیفری ماده ۱۱ قانون مبارزه با پولشویی شعب تخصصی مرکز استان محل وقوع جرم"
     }
   ],
   "lastUpdated": "2026-12-11"
