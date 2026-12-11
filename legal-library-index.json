@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 236,
+  "count": 237,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1418,6 +1418,12 @@
       "path": "docs/legal-content/islamic-penal-code-1392-articles-443-496-source-capture-fa.md",
       "category": "حقوق کیفری",
       "searchText": "مواد ۴۴۳ تا ۴۹۶ اجرای قصاص دیات تعریف دیه ارش عاقله قسامه مهلت پرداخت دیه ضمان پزشک"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۴۹۷ تا ۵۳۹، موجبات ضمان و تعدد دیات",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-497-539-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "مواد ۴۹۷ تا ۵۳۹ ضمان پزشک تسبیب مباشرت مسئولیت دیه تصادف تداخل تعدد دیات"
     }
   ],
   "lastUpdated": "2026-12-11"
