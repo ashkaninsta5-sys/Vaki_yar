@@ -6,7 +6,7 @@
 - قانون پایه: مصوب ۱۳۷۸/۰۹/۰۷.
 - متن تجمیعی شناسایی‌شده: ۱۱۵ ماده؛ اصلاحات مهم از جمله اصلاحیه ۱۴۰۲/۰۵/۰۱.
 - پرونده پژوهش: [قانون انتخابات مجلس شورای اسلامی](parliamentary-election-law-research-fa.md)
-- بخش متن مواد موجود در مخزن: [مواد ۱ تا ۶](parliamentary-election-law-articles-001-006-fa.md) و [مواد ۷ تا ۲۹](parliamentary-election-law-articles-007-029-fa.md)، [مواد ۳۰ تا ۳۳](parliamentary-election-law-articles-030-033-fa.md)، [مواد ۳۴ تا ۵۲](parliamentary-election-law-articles-034-052-fa.md) و [مواد ۵۳ تا ۶۹](parliamentary-election-law-articles-053-069-fa.md)
+- بخش متن مواد موجود در مخزن: [مواد ۱ تا ۶](parliamentary-election-law-articles-001-006-fa.md)، [مواد ۷ تا ۲۹](parliamentary-election-law-articles-007-029-fa.md)، [مواد ۳۰ تا ۳۳](parliamentary-election-law-articles-030-033-fa.md)، [مواد ۳۴ تا ۵۲](parliamentary-election-law-articles-034-052-fa.md)، [مواد ۵۳ تا ۶۹](parliamentary-election-law-articles-053-069-fa.md) و [مواد ۷۰ تا ۱۱۵ (ثبت اولیه و نیازمند مقابله)](parliamentary-election-law-articles-070-115-fa.md)
 - منابع بررسی‌شده:
   - متن تجمیعی: https://law-ir.ir/law/cat/1775/
   - نسخه ۱۱۵ ماده‌ای و تاریخ اصلاحات: https://lawlex.ir/laws/antkhabat-mjls-shvrai-msvb-akhrin-aslahat
@@ -43,7 +43,7 @@
 - [x] شناسایی ساختار ۱۱۵ ماده‌ای قانون انتخابات مجلس و ثبت بخش مواد ۱ تا ۶ در مخزن.
 - [x] شناسایی متن تجمیعی ۱۳۷ ماده‌ای قانون شوراها تا اصلاحات ۱۴۰۳/۱۲/۱۹.
 - [x] ثبت اصلاح ماده ۱۹ و وضعیت نسخ ماده ۲۲ قانون انتخابات ریاست‌جمهوری.
-- [ ] ورود متن کامل و مقابله‌شده همه مواد قانون انتخابات مجلس.
+- [ ] تکمیل و مقابله نهایی متن مواد قانون انتخابات مجلس؛ فایل مواد ۷۰ تا ۱۱۵ فعلاً ثبت اولیه است و ماده ۸۳ ناقص علامت‌گذاری شده است.
 - [ ] ورود متن کامل و مقابله‌شده همه مواد قانون شوراها.
 - [ ] ورود متن کامل و مقابله‌شده همه مواد قانون انتخابات ریاست‌جمهوری.
 - [ ] مقابله هر ماده و تبصره با روزنامه رسمی و منابع رسمی مجلس.
