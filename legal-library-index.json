@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 272,
+  "count": 273,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1634,6 +1634,12 @@
       "path": "docs/legal-content/election-laws-master-register-fa.md",
       "category": "حقوق انتخابات",
       "searchText": "قوانین انتخابات ایران دفتر مادر یکپارچه مجلس شوراها ریاست جمهوری"
+    },
+    {
+      "title": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۰۷ تا ۰۲۹",
+      "path": "docs/legal-content/parliamentary-election-law-articles-007-029-fa.md",
+      "category": "حقوق انتخابات",
+      "searchText": "قانون انتخابات مجلس شورای اسلامی مواد ۷ تا ۲۹ متن جاری اصلاحات ۱۴۰۲"
     }
   ],
   "lastUpdated": "2026-12-11"
