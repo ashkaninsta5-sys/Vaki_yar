@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 241,
+  "count": 242,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1448,6 +1448,12 @@
       "path": "docs/legal-content/islamic-penal-code-1392-articles-705-728-source-capture-fa.md",
       "category": "حقوق کیفری",
       "searchText": "مواد ۷۰۵ تا ۷۲۸ دیه منافع جراحات جنین سقط جنین دیه میت ماده ۷۲۸ اصلاح ۱۳۹۹"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۸۴ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-884-1405-08-19-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری",
+      "searchText": "رأی وحدت رویه ۸۸۴ ۱۴۰۵/۰۸/۱۹ انتقال مال غیر رد اصل مال غیرمنقول ابطال سند رسمی بدون تقدیم دادخواست ماده ۴۷۱"
     }
   ],
   "lastUpdated": "2026-12-11"
