@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 270,
+  "count": 271,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1622,6 +1622,12 @@
       "path": "docs/legal-content/unity-precedents/uv-852-1403-06-20-operative-fa.md",
       "category": "آرای وحدت رویه کیفری و جرائم علیه اموال",
       "searchText": "رأی وحدت رویه 852 ۱۴۰۳/۰۶/۲۰ وصف کیفری ترهین مال منتقل‌شده به دیگری به عنوان مال خود"
+    },
+    {
+      "title": "دفتر مادر یکپارچه آرای وحدت رویه کیفری",
+      "path": "docs/legal-content/criminal-unity-precedents-master-register-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "آرای وحدت رویه کیفری، دیوان عالی کشور، حقوق جزای عمومی و اختصاصی، آیین دادرسی کیفری، اجرای احکام، منطوق کامل"
     }
   ],
   "lastUpdated": "2026-12-11"
