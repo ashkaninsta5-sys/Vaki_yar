@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 260,
+  "count": 261,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1562,6 +1562,12 @@
       "path": "docs/legal-content/unity-precedents/uv-866-1404-04-31-operative-fa.md",
       "category": "آرای وحدت رویه کیفری",
       "searchText": "رأی وحدت رویه ۸۶۶ ۱۴۰۴/۰۴/۳۱ اعمال کیفیات مخففه مجازات ترکیبی مواد ۳۷ و ۳۹ قانون مجازات اسلامی اختیار دادگاه تقلیل تبدیل هر مجازات"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۶۵ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-865-1404-04-31-operative-fa.md",
+      "category": "آرای وحدت رویه حقوقی و صلاحیت",
+      "searchText": "رأی وحدت رویه ۸۶۵ ۱۴۰۴/۰۴/۳۱ دادگاه صلح دعاوی مالی منقول غیرمنقول نصاب یک میلیارد ریال ماده ۱۲ قانون شوراهای حل اختلاف تبصره ۴ ماده ۲۰"
     }
   ],
   "lastUpdated": "2026-12-11"
