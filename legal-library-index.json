@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 289,
+  "count": 290,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1736,6 +1736,12 @@
       "path": "docs/legal-content/parliamentary-election-law-full-text-articles-001-115-fa.md",
       "category": "حقوق انتخابات",
       "searchText": "قانون انتخابات مجلس شورای اسلامی متن یکپارچه مواد ۱ تا ۱۱۵ تبصره بند اصلاحات انتخابات مجلس"
+    },
+    {
+      "title": "قانون انتخابات ریاست‌جمهوری اسلامی ایران، متن کامل مواد ۰۰۱ تا ۰۹۴",
+      "path": "docs/legal-content/presidential-election-law-full-text-articles-001-094-fa.md",
+      "category": "حقوق انتخابات",
+      "searchText": "قانون انتخابات ریاست جمهوری اسلامی ایران متن کامل ۹۴ ماده ۲۹ تبصره متن تجمیعی اصلاحات تا ۱۴۰۳/۰۳/۰۱"
     }
   ],
   "lastUpdated": "2026-12-11"
