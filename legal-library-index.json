@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 287,
+  "count": 288,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1724,6 +1724,12 @@
       "path": "docs/legal-content/councils-election-law-articles-131-137-fa.md",
       "category": "حقوق عمومی و انتخابات",
       "searchText": "مواد ۱۳۱ تا ۱۳۷ قانون شوراهای اسلامی کشور مقامات اجرایی نسخ قوانین مقررات پایانی"
+    },
+    {
+      "title": "قانون شوراهای اسلامی کشور، متن یکپارچه کامل مواد ۱ تا ۱۳۷",
+      "path": "docs/legal-content/councils-election-law-full-text-articles-001-137-fa.md",
+      "category": "حقوق عمومی و انتخابات",
+      "searchText": "متن کامل یکپارچه قانون تشکیلات وظایف و انتخابات شوراهای اسلامی کشور انتخاب شهرداران دهیاران مواد ۱ تا ۱۳۷"
     }
   ],
   "lastUpdated": "2026-12-11"
