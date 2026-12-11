@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 267,
+  "count": 270,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1604,6 +1604,24 @@
       "path": "docs/legal-content/unity-precedents/uv-857-1403-10-11-operative-fa.md",
       "category": "آرای وحدت رویه کیفری و دیات",
       "searchText": "رأی وحدت رویه 857 ۱۴۰۳/۱۰/۱۱ دیه شکستگی متعدد مهره‌های ستون فقرات ناشی از یک رفتار واحد"
+    },
+    {
+      "title": "رأی وحدت رویه شماره 854 هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-854-1403-08-08-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و آیین دادرسی کیفری",
+      "searchText": "رأی وحدت رویه 854 ۱۴۰۳/۰۸/۰۸ حدود اعاده دادرسی پس از اعمال ماده ۴۷۷ قانون آیین دادرسی کیفری"
+    },
+    {
+      "title": "رأی وحدت رویه شماره 853 هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-853-1403-07-17-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و آیین دادرسی کیفری",
+      "searchText": "رأی وحدت رویه 853 ۱۴۰۳/۰۷/۱۷ صلاحیت محلی در کلاهبرداری غیررایانه‌ای و محل افتتاح حساب شاکی"
+    },
+    {
+      "title": "رأی وحدت رویه شماره 852 هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-852-1403-06-20-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و جرائم علیه اموال",
+      "searchText": "رأی وحدت رویه 852 ۱۴۰۳/۰۶/۲۰ وصف کیفری ترهین مال منتقل‌شده به دیگری به عنوان مال خود"
     }
   ],
   "lastUpdated": "2026-12-11"
