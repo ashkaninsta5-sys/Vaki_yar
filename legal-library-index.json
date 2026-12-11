@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 252,
+  "count": 253,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1514,6 +1514,12 @@
       "path": "docs/legal-content/unity-precedents/uv-874-1404-10-23-operative-fa.md",
       "category": "آرای وحدت رویه کیفری",
       "searchText": "رأی وحدت رویه ۸۷۴ ۱۴۰۴/۱۰/۲۳ ماده ۶۲ قانون مجازات اسلامی نظارت سامانه الکترونیکی پابند الکترونیکی پیش از اعزام به زندان جرایم تعزیری درجه پنج تا هشت ماده ۵۵۳ آیین دادرسی کیفری"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۷۳ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-873-1404-09-25-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و حقوق عمومی",
+      "searchText": "رأی وحدت رویه ۸۷۳ ۱۴۰۴/۰۹/۲۵ دادگاه صلح قابلیت فرجام‌خواهی دیوان عالی کشور اسقاط حق تجدیدنظرخواهی انقضای مهلت تبصره ۵ ماده ۱۲ قانون شوراهای حل اختلاف ماده ۴۷۱"
     }
   ],
   "lastUpdated": "2026-12-11"
