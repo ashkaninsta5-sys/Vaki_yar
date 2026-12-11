@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 261,
+  "count": 262,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1568,6 +1568,12 @@
       "path": "docs/legal-content/unity-precedents/uv-865-1404-04-31-operative-fa.md",
       "category": "آرای وحدت رویه حقوقی و صلاحیت",
       "searchText": "رأی وحدت رویه ۸۶۵ ۱۴۰۴/۰۴/۳۱ دادگاه صلح دعاوی مالی منقول غیرمنقول نصاب یک میلیارد ریال ماده ۱۲ قانون شوراهای حل اختلاف تبصره ۴ ماده ۲۰"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۶۴ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-864-1404-03-20-operative-fa.md",
+      "category": "آرای وحدت رویه حقوقی و صلاحیت",
+      "searchText": "رأی وحدت رویه ۸۶۴ ۱۴۰۴/۰۳/۲۰ مطالبه دیه خسارت بیت المال وزارت دادگستری محل اقامت خواهان محل وقوع جرم"
     }
   ],
   "lastUpdated": "2026-12-11"
