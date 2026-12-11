@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 233,
+  "count": 234,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1400,6 +1400,12 @@
       "path": "docs/legal-content/islamic-penal-code-1392-articles-301-347-source-capture-fa.md",
       "category": "حقوق کیفری",
       "searchText": "مواد ۳۰۱ تا ۳۴۷ قصاص شرایط قصاص قسامه لوث اثبات جنایت"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۳۴۸ تا ۳۹۳، صاحب حق قصاص و قصاص عضو",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-348-393-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "مواد ۳۴۸ تا ۳۹۳ صاحب حق قصاص شرکت در جنایت اکراه در جنایت قصاص نفس قصاص عضو"
     }
   ],
   "lastUpdated": "2026-12-11"
