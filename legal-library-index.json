@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 228,
+  "count": 229,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1370,6 +1370,12 @@
       "path": "docs/legal-content/islamic-penal-code-1392-articles-051-106-source-capture-fa.md",
       "category": "حقوق کیفری",
       "searchText": "قانون مجازات اسلامی مواد ۵۱ تا ۱۰۶ تعلیق اجرای مجازات نیمه آزادی آزادی مشروط مجازات جایگزین حبس اطفال نوجوانان سقوط مجازات مرور زمان"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۱۰۷ تا ۱۳۴، متن پایه با اصلاحات مشخص‌شده",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-107-134-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "قانون مجازات اسلامی مواد ۱۰۷ تا ۱۳۴ مرور زمان توبه قاعده درأ شروع به جرم شرکت معاونت سردستگی گروه مجرمانه تعدد جرم ماده ۱۳۴"
     }
   ],
   "lastUpdated": "2026-12-11"
