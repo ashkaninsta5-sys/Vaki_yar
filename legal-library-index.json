@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 246,
+  "count": 247,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1478,6 +1478,12 @@
       "path": "docs/legal-content/unity-precedents/uv-880-1405-05-20-operative-fa.md",
       "category": "آرای وحدت رویه کیفری",
       "searchText": "رأی وحدت رویه ۸۸۰ ممنوعیت خروج از کشور ابطال گذرنامه حمل نگهداری مواد مخدر در محدوده جغرافیایی کشور"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۷۹، مورخ ۱۴۰۵/۰۴/۰۹، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-879-1405-04-09-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری",
+      "searchText": "رأی وحدت رویه ۸۷۹ صلاحیت دادگاه کیفری دو دادگاه صلح تغییر کاربری غیرمجاز اراضی زراعی باغ قلع و قمع بنا"
     }
   ],
   "lastUpdated": "2026-12-11"
