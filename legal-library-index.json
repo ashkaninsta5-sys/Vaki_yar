@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 230,
+  "count": 231,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1382,6 +1382,12 @@
       "path": "docs/legal-content/islamic-penal-code-1392-articles-135-173-source-capture-fa.md",
       "category": "حقوق کیفری",
       "searchText": "قانون مجازات اسلامی مواد ۱۳۵ تا ۱۷۳ تعدد جرم تکرار جرم مسئولیت کیفری موانع مسئولیت دفاع مشروع ادله اثبات اقرار"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۱۷۴ تا ۲۱۶، شهادت، سوگند، علم قاضی و مسائل متفرقه",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-174-216-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "قانون مجازات اسلامی مواد ۱۷۴ تا ۲۱۶ شهادت شرعی شرایط شاهد جرح تعدیل سوگند علم قاضی ادله اثبات استرداد اموال"
     }
   ],
   "lastUpdated": "2026-12-11"
