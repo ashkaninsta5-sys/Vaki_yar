@@ -6,7 +6,7 @@
 - قانون پایه: مصوب ۱۳۷۸/۰۹/۰۷.
 - متن تجمیعی شناسایی‌شده: ۱۱۵ ماده؛ اصلاحات مهم از جمله اصلاحیه ۱۴۰۲/۰۵/۰۱.
 - پرونده پژوهش: [قانون انتخابات مجلس شورای اسلامی](parliamentary-election-law-research-fa.md)
-- بخش متن مواد موجود در مخزن: [مواد ۱ تا ۶](parliamentary-election-law-articles-001-006-fa.md)
+- بخش متن مواد موجود در مخزن: [مواد ۱ تا ۶](parliamentary-election-law-articles-001-006-fa.md) و [مواد ۷ تا ۲۹](parliamentary-election-law-articles-007-029-fa.md)
 - منابع بررسی‌شده:
   - متن تجمیعی: https://law-ir.ir/law/cat/1775/
   - نسخه ۱۱۵ ماده‌ای و تاریخ اصلاحات: https://lawlex.ir/laws/antkhabat-mjls-shvrai-msvb-akhrin-aslahat
