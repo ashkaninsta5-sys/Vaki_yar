@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 249,
+  "count": 250,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1496,6 +1496,12 @@
       "path": "docs/legal-content/unity-precedents/uv-877-1405-03-12-operative-fa.md",
       "category": "آرای وحدت رویه حقوق تجارت و ورشکستگی",
       "searchText": "رأی وحدت رویه ۸۷۷ ورشکستگی خسارت کاهش ارزش دین تورم ماده ۵۲۲ دارایی مازاد اداره تصفیه"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۷۶، مورخ ۱۴۰۴/۱۱/۲۱، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-876-1404-11-21-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و حقوق عمومی",
+      "searchText": "رأی وحدت رویه ۸۷۶ مطالبه ضرر و زیان ناشی از جرم دستگاه دولتی دادخواست هزینه دادرسی دادستان ماده ۱۵ آیین دادرسی کیفری"
     }
   ],
   "lastUpdated": "2026-12-11"
