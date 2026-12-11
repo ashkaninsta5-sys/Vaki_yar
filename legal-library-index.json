@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 278,
+  "count": 279,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1670,6 +1670,12 @@
       "path": "docs/legal-content/councils-election-law-articles-001-007-fa.md",
       "category": "حقوق اساسی و انتخابات",
       "searchText": "قانون شوراهای اسلامی کشور مواد 001 007 councils election law"
+    },
+    {
+      "title": "قانون شوراهای اسلامی کشور، مواد ۰۰۸ تا ۰۱۹",
+      "path": "docs/legal-content/councils-election-law-articles-008-019-fa.md",
+      "category": "حقوق اساسی و انتخابات",
+      "searchText": "قانون شوراهای اسلامی کشور مواد ۰۰۸ تا ۰۱۹ councils election law articles 008 019"
     }
   ],
   "lastUpdated": "2026-12-11"
