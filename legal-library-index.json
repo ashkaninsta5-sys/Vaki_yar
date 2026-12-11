@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 251,
+  "count": 252,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1508,6 +1508,12 @@
       "path": "docs/legal-content/unity-precedents/uv-875-1404-10-23-operative-fa.md",
       "category": "آرای وحدت رویه کیفری",
       "searchText": "رأی وحدت رویه ۸۷۵ ۱۴۰۴/۱۰/۲۳ دادگاه صلح صلاحیت نسبی جرایم تعزیری درجه هفت و هشت جرم مهم‌تر رسیدگی توأمان ماده ۳۱۳ ماده ۳۱۴ ماده ۴۷۱"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۷۴ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-874-1404-10-23-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری",
+      "searchText": "رأی وحدت رویه ۸۷۴ ۱۴۰۴/۱۰/۲۳ ماده ۶۲ قانون مجازات اسلامی نظارت سامانه الکترونیکی پابند الکترونیکی پیش از اعزام به زندان جرایم تعزیری درجه پنج تا هشت ماده ۵۵۳ آیین دادرسی کیفری"
     }
   ],
   "lastUpdated": "2026-12-11"
