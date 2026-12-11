@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 227,
+  "count": 228,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1364,6 +1364,12 @@
       "path": "docs/legal-content/islamic-penal-code-1392-articles-021-050-source-capture-fa.md",
       "category": "حقوق کیفری",
       "searchText": "قانون مجازات اسلامی مواد ۲۱ تا ۵۰ جزای نقدی شخص حقوقی مجازات تکمیلی تخفیف تعویق تعلیق"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۵۱ تا ۱۰۶، متن پایه با اصلاحات مشخص‌شده",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-051-106-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "قانون مجازات اسلامی مواد ۵۱ تا ۱۰۶ تعلیق اجرای مجازات نیمه آزادی آزادی مشروط مجازات جایگزین حبس اطفال نوجوانان سقوط مجازات مرور زمان"
     }
   ],
   "lastUpdated": "2026-12-11"
