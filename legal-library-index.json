@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 232,
+  "count": 233,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1394,6 +1394,12 @@
       "path": "docs/legal-content/islamic-penal-code-1392-articles-217-300-source-capture-fa.md",
       "category": "حقوق کیفری",
       "searchText": "مواد ۲۱۷ تا ۳۰۰ حدود زنا لواط تفخیذ مساحقه قوادی قذف سب نبی مصرف مسکر سرقت محاربه بغی افساد فی الارض قصاص اقسام جنایت"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۳۰۱ تا ۳۴۷، شرایط قصاص و قسامه",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-301-347-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "مواد ۳۰۱ تا ۳۴۷ قصاص شرایط قصاص قسامه لوث اثبات جنایت"
     }
   ],
   "lastUpdated": "2026-12-11"
