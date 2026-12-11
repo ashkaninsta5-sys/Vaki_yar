@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 264,
+  "count": 265,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1586,6 +1586,12 @@
       "path": "docs/legal-content/unity-precedents/uv-862-1404-02-23-operative-fa.md",
       "category": "آرای وحدت رویه کیفری و مواد مخدر",
       "searchText": "رأی وحدت رویه ۸۶۲ ۱۴۰۴/۰۲/۲۳ ماده ۱۸ قانون مبارزه با مواد مخدر اجیر به خدمت گماردن یک نفر بیش از یک نفر ماده ۱۳۰ قانون مجازات اسلامی"
+    },
+    {
+      "title": "رأی وحدت رویه شماره 860 هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-860-1403-12-14-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و دیات",
+      "searchText": "رأی وحدت رویه 860 ۱۴۰۳/۱۲/۱۴ تعدد دیات در زوال دائمی منافع ضبط ادرار و مدفوع"
     }
   ],
   "lastUpdated": "2026-12-11"
