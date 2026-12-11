@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 286,
+  "count": 287,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1718,6 +1718,12 @@
       "path": "docs/legal-content/councils-election-law-articles-117-130-fa.md",
       "category": "حقوق عمومی و انتخابات",
       "searchText": "مواد 117 تا 130 قانون شوراها نظارت حل اختلاف تخلفات شوراها سایر مقررات"
+    },
+    {
+      "title": "قانون شوراها، مواد ۱۳۱ تا ۱۳۷",
+      "path": "docs/legal-content/councils-election-law-articles-131-137-fa.md",
+      "category": "حقوق عمومی و انتخابات",
+      "searchText": "مواد ۱۳۱ تا ۱۳۷ قانون شوراهای اسلامی کشور مقامات اجرایی نسخ قوانین مقررات پایانی"
     }
   ],
   "lastUpdated": "2026-12-11"
