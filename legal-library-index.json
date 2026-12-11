@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 235,
+  "count": 236,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1412,6 +1412,12 @@
       "path": "docs/legal-content/islamic-penal-code-1392-articles-394-443-source-capture-fa.md",
       "category": "حقوق کیفری",
       "searchText": "مواد ۳۹۴ تا ۴۴۳ شرایط قصاص عضو اجرای قصاص نفس فاضل دیه"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۴۴۳ تا ۴۹۶، اجرای قصاص و قواعد عمومی دیات",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-443-496-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "مواد ۴۴۳ تا ۴۹۶ اجرای قصاص دیات تعریف دیه ارش عاقله قسامه مهلت پرداخت دیه ضمان پزشک"
     }
   ],
   "lastUpdated": "2026-12-11"
