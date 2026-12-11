@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 277,
+  "count": 278,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1664,6 +1664,12 @@
       "path": "docs/legal-content/parliamentary-election-law-articles-070-115-fa.md",
       "category": "حقوق انتخابات",
       "searchText": "قانون انتخابات مجلس شورای اسلامی مواد ۷۰ تا ۱۱۵ متن تجمیعی اصلاحات ۱۴۰۲ ثبت اولیه نیازمند مقابله ماده ۸۳ ناقص"
+    },
+    {
+      "title": "قانون شوراهای اسلامی کشور، مواد ۰۰۱ تا ۰۰۳",
+      "path": "docs/legal-content/councils-election-law-articles-001-003-fa.md",
+      "category": "حقوق اساسی و انتخابات",
+      "searchText": "قانون شوراهای اسلامی کشور مواد 001 003 councils election law"
     }
   ],
   "lastUpdated": "2026-12-11"
