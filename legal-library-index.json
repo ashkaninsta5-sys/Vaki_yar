@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 248,
+  "count": 249,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1490,6 +1490,12 @@
       "path": "docs/legal-content/unity-precedents/uv-878-1405-03-26-operative-fa.md",
       "category": "آرای وحدت رویه قاچاق کالا و ارز",
       "searchText": "رأی وحدت رویه ۸۷۸ مابه التفاوت نرخ ارز تأخیر تعهدات ارزی واردکنندگان تبصره ۵ ماده ۲ سازمان تعزیرات حکومتی"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۷۷، مورخ ۱۴۰۵/۰۳/۱۲، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-877-1405-03-12-operative-fa.md",
+      "category": "آرای وحدت رویه حقوق تجارت و ورشکستگی",
+      "searchText": "رأی وحدت رویه ۸۷۷ ورشکستگی خسارت کاهش ارزش دین تورم ماده ۵۲۲ دارایی مازاد اداره تصفیه"
     }
   ],
   "lastUpdated": "2026-12-11"
