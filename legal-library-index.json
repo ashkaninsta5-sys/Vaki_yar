@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 271,
+  "count": 272,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1628,6 +1628,12 @@
       "path": "docs/legal-content/criminal-unity-precedents-master-register-fa.md",
       "category": "حقوق کیفری",
       "searchText": "آرای وحدت رویه کیفری، دیوان عالی کشور، حقوق جزای عمومی و اختصاصی، آیین دادرسی کیفری، اجرای احکام، منطوق کامل"
+    },
+    {
+      "title": "قوانین انتخابات ایران، دفتر مادر یکپارچه",
+      "path": "docs/legal-content/election-laws-master-register-fa.md",
+      "category": "حقوق انتخابات",
+      "searchText": "قوانین انتخابات ایران دفتر مادر یکپارچه مجلس شوراها ریاست جمهوری"
     }
   ],
   "lastUpdated": "2026-12-11"
