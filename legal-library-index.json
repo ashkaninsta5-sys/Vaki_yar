@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 225,
+  "count": 226,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1352,6 +1352,12 @@
       "path": "docs/legal-content/core-laws-and-unity-precedents-library-fa.md",
       "category": "کتابخانه حقوقی",
       "searchText": "قانون مدنی قانون مجازات اسلامی کتاب‌های اول تا پنجم آرای وحدت رویه هیأت عمومی دیوان عالی کشور"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۱ تا ۲۰، ثبت اولیه متن",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-001-020-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "قانون مجازات اسلامی مواد ۱ تا ۲۰ متن ماده به ماده نسخه اولیه منبع لالکس"
     }
   ],
   "lastUpdated": "2026-12-11"
