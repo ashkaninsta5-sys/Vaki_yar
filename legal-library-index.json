@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 234,
+  "count": 235,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1406,6 +1406,12 @@
       "path": "docs/legal-content/islamic-penal-code-1392-articles-348-393-source-capture-fa.md",
       "category": "حقوق کیفری",
       "searchText": "مواد ۳۴۸ تا ۳۹۳ صاحب حق قصاص شرکت در جنایت اکراه در جنایت قصاص نفس قصاص عضو"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۳۹۴ تا ۴۴۳، قصاص عضو و اجرای قصاص",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-394-443-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "مواد ۳۹۴ تا ۴۴۳ شرایط قصاص عضو اجرای قصاص نفس فاضل دیه"
     }
   ],
   "lastUpdated": "2026-12-11"
