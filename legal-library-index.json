@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 262,
+  "count": 263,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1574,6 +1574,12 @@
       "path": "docs/legal-content/unity-precedents/uv-864-1404-03-20-operative-fa.md",
       "category": "آرای وحدت رویه حقوقی و صلاحیت",
       "searchText": "رأی وحدت رویه ۸۶۴ ۱۴۰۴/۰۳/۲۰ مطالبه دیه خسارت بیت المال وزارت دادگستری محل اقامت خواهان محل وقوع جرم"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۶۳ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-863-1404-03-20-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و صلاحیت",
+      "searchText": "رأی وحدت رویه ۸۶۳ ۱۴۰۴/۰۳/۲۰ ماده ۳۱۱ شرکا معاونان جرم صلاحیت ذاتی محلی دادگاه کیفری انقلاب نظامی"
     }
   ],
   "lastUpdated": "2026-12-11"
