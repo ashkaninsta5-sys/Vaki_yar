@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 256,
+  "count": 257,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1538,6 +1538,12 @@
       "path": "docs/legal-content/unity-precedents/uv-870-1404-07-22-operative-fa.md",
       "category": "آرای وحدت رویه حقوقی و تجاری",
       "searchText": "رأی وحدت رویه ۸۷۰ ۱۴۰۴/۰۷/۲۲ چک صیادی ثبت سامانه صیاد چکاوک ماده ۲۱ مکرر قانون صدور چک دعوای الزام صادرکننده به ثبت چک قابلیت استماع"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۶۹ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-869-1404-06-25-operative-fa.md",
+      "category": "آرای وحدت رویه حقوقی و بیمه",
+      "searchText": "رأی وحدت رویه ۸۶۹ ۱۴۰۴/۰۶/۲۵ راننده مسبب حادثه خسارت بدنی بیمه حوادث دیه ارش قیمت یوم الاداء زمان پرداخت ماده ۳ و ۱۰ بیمه اجباری ماده ۴۹۰ مجازات اسلامی"
     }
   ],
   "lastUpdated": "2026-12-11"
