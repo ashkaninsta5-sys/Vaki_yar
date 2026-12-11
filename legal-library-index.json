@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 237,
+  "count": 238,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1424,6 +1424,12 @@
       "path": "docs/legal-content/islamic-penal-code-1392-articles-497-539-source-capture-fa.md",
       "category": "حقوق کیفری",
       "searchText": "مواد ۴۹۷ تا ۵۳۹ ضمان پزشک تسبیب مباشرت مسئولیت دیه تصادف تداخل تعدد دیات"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مواد ۵۴۰ تا ۵۹۰، مقادیر دیه و دیه چشم",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles-540-590-source-capture-fa.md",
+      "category": "حقوق کیفری",
+      "searchText": "مواد ۵۴۰ تا ۵۹۰ تداخل دیات دیه نفس دیه اعضا مو چشم"
     }
   ],
   "lastUpdated": "2026-12-11"
