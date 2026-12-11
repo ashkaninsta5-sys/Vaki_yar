@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 282,
+  "count": 286,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1694,6 +1694,30 @@
       "path": "docs/legal-content/councils-election-law-articles-034-052-fa.md",
       "category": "حقوق عمومی و انتخابات",
       "searchText": "قانون تشکیلات وظایف و انتخابات شوراهای اسلامی کشور مواد 34 تا 52 شرایط انتخاب شوندگان هیأت اجرائی"
+    },
+    {
+      "title": "قانون شوراها، مواد ۰۵۳ تا ۰۸۳",
+      "path": "docs/legal-content/councils-election-law-articles-053-083-fa.md",
+      "category": "حقوق عمومی و انتخابات",
+      "searchText": "مواد 53 تا 83 قانون تشکیلات وظایف و انتخابات شوراهای اسلامی کشور انتخابات نظارت اجرایی"
+    },
+    {
+      "title": "قانون شوراها، مواد ۰۸۴ تا ۱۰۱",
+      "path": "docs/legal-content/councils-election-law-articles-084-101-fa.md",
+      "category": "حقوق عمومی و انتخابات",
+      "searchText": "مواد 84 تا 101 قانون شوراها تخلفات انتخاباتی تبلیغات انتخابات"
+    },
+    {
+      "title": "قانون شوراها، مواد ۱۰۲ تا ۱۱۶",
+      "path": "docs/legal-content/councils-election-law-articles-102-116-fa.md",
+      "category": "حقوق عمومی و انتخابات",
+      "searchText": "مواد 102 تا 116 قانون شوراها وظایف و اختیارات شوراها شهردار دهیار"
+    },
+    {
+      "title": "قانون شوراها، مواد ۱۱۷ تا ۱۳۰",
+      "path": "docs/legal-content/councils-election-law-articles-117-130-fa.md",
+      "category": "حقوق عمومی و انتخابات",
+      "searchText": "مواد 117 تا 130 قانون شوراها نظارت حل اختلاف تخلفات شوراها سایر مقررات"
     }
   ],
   "lastUpdated": "2026-12-11"
