@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 250,
+  "count": 251,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1502,6 +1502,12 @@
       "path": "docs/legal-content/unity-precedents/uv-876-1404-11-21-operative-fa.md",
       "category": "آرای وحدت رویه کیفری و حقوق عمومی",
       "searchText": "رأی وحدت رویه ۸۷۶ مطالبه ضرر و زیان ناشی از جرم دستگاه دولتی دادخواست هزینه دادرسی دادستان ماده ۱۵ آیین دادرسی کیفری"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۷۵ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-875-1404-10-23-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری",
+      "searchText": "رأی وحدت رویه ۸۷۵ ۱۴۰۴/۱۰/۲۳ دادگاه صلح صلاحیت نسبی جرایم تعزیری درجه هفت و هشت جرم مهم‌تر رسیدگی توأمان ماده ۳۱۳ ماده ۳۱۴ ماده ۴۷۱"
     }
   ],
   "lastUpdated": "2026-12-11"
