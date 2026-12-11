@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 244,
+  "count": 245,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1466,6 +1466,12 @@
       "path": "docs/legal-content/unity-precedents/uv-882-1405-06-17-operative-fa.md",
       "category": "آرای وحدت رویه حقوقی",
       "searchText": "رأی وحدت رویه ۸۸۲ ۱۴۰۵/۰۶/۱۷ ملک واقع در طرح تملک شهرداری انتقال رسمی به ثالث مطالبه بهای روز ماده ۲۲ قانون ثبت"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۸۱ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-881-1405-06-17-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری",
+      "searchText": "رأی وحدت رویه ۸۸۱ ۱۴۰۵/۰۶/۱۷ عدم تمدید پروانه حمل سلاح شکاری سه ماه ماده ۹ و ۱۸ ضبط سلاح جزای نقدی"
     }
   ],
   "lastUpdated": "2026-12-11"
