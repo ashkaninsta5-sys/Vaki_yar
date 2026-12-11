@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 288,
+  "count": 289,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1730,6 +1730,12 @@
       "path": "docs/legal-content/councils-election-law-full-text-articles-001-137-fa.md",
       "category": "حقوق عمومی و انتخابات",
       "searchText": "متن کامل یکپارچه قانون تشکیلات وظایف و انتخابات شوراهای اسلامی کشور انتخاب شهرداران دهیاران مواد ۱ تا ۱۳۷"
+    },
+    {
+      "title": "قانون انتخابات مجلس شورای اسلامی، متن یکپارچه مواد ۱ تا ۱۱۵",
+      "path": "docs/legal-content/parliamentary-election-law-full-text-articles-001-115-fa.md",
+      "category": "حقوق انتخابات",
+      "searchText": "قانون انتخابات مجلس شورای اسلامی متن یکپارچه مواد ۱ تا ۱۱۵ تبصره بند اصلاحات انتخابات مجلس"
     }
   ],
   "lastUpdated": "2026-12-11"
