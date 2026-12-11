@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 263,
+  "count": 264,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1580,6 +1580,12 @@
       "path": "docs/legal-content/unity-precedents/uv-863-1404-03-20-operative-fa.md",
       "category": "آرای وحدت رویه کیفری و صلاحیت",
       "searchText": "رأی وحدت رویه ۸۶۳ ۱۴۰۴/۰۳/۲۰ ماده ۳۱۱ شرکا معاونان جرم صلاحیت ذاتی محلی دادگاه کیفری انقلاب نظامی"
+    },
+    {
+      "title": "رأی وحدت رویه شماره ۸۶۲ هیأت عمومی دیوان عالی کشور، منطوق کامل",
+      "path": "docs/legal-content/unity-precedents/uv-862-1404-02-23-operative-fa.md",
+      "category": "آرای وحدت رویه کیفری و مواد مخدر",
+      "searchText": "رأی وحدت رویه ۸۶۲ ۱۴۰۴/۰۲/۲۳ ماده ۱۸ قانون مبارزه با مواد مخدر اجیر به خدمت گماردن یک نفر بیش از یک نفر ماده ۱۳۰ قانون مجازات اسلامی"
     }
   ],
   "lastUpdated": "2026-12-11"
