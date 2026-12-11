@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 273,
+  "count": 276,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1640,6 +1640,24 @@
       "path": "docs/legal-content/parliamentary-election-law-articles-007-029-fa.md",
       "category": "حقوق انتخابات",
       "searchText": "قانون انتخابات مجلس شورای اسلامی مواد ۷ تا ۲۹ متن جاری اصلاحات ۱۴۰۲"
+    },
+    {
+      "title": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۳۰ تا ۰۳۳",
+      "path": "docs/legal-content/parliamentary-election-law-articles-030-033-fa.md",
+      "category": "حقوق انتخابات",
+      "searchText": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۳۰ تا ۰۳۳ متن کامل مواد قانون انتخابات مجلس شورای اسلامی اصلاحات ۱۴۰۲"
+    },
+    {
+      "title": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۳۴ تا ۰۵۲",
+      "path": "docs/legal-content/parliamentary-election-law-articles-034-052-fa.md",
+      "category": "حقوق انتخابات",
+      "searchText": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۳۴ تا ۰۵۲ متن کامل مواد قانون انتخابات مجلس شورای اسلامی اصلاحات ۱۴۰۲"
+    },
+    {
+      "title": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۵۳ تا ۰۶۹",
+      "path": "docs/legal-content/parliamentary-election-law-articles-053-069-fa.md",
+      "category": "حقوق انتخابات",
+      "searchText": "قانون انتخابات مجلس شورای اسلامی، مواد ۰۵۳ تا ۰۶۹ متن کامل مواد قانون انتخابات مجلس شورای اسلامی اصلاحات ۱۴۰۲"
     }
   ],
   "lastUpdated": "2026-12-11"
