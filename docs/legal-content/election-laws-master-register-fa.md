@@ -21,7 +21,7 @@
   - اصلاحیه ۱۴۰۳/۱۲/۱۹: https://www.abdimedia.net/sites/default/files/1403-12/قانون_اصلاح_موادی_از_قانون_شوراهای_اسلامی.pdf
   - متن اصلاحیه و توضیحات: https://www.ekhtebar.ir/قانون-اصلاح-موادی-از-قانون-تشکیلات،-وظایف-و-انتخاب-شوراهای-اسلامی-کشور-و-انتخاب-شهرداران/
 
-- متن مواد ثبت‌شده: [مواد ۱ تا ۷](councils-election-law-articles-001-007-fa.md)، [مواد ۸ تا ۱۹](councils-election-law-articles-008-019-fa.md)، [مواد ۲۰ تا ۳۰](councils-election-law-articles-020-030-fa.md)، [مواد ۳۱ تا ۳۳](councils-election-law-articles-031-033-fa.md)، [مواد ۳۴ تا ۵۲](councils-election-law-articles-034-052-fa.md)، [مواد ۵۳ تا ۸۳](councils-election-law-articles-053-083-fa.md)، [مواد ۸۴ تا ۱۰۱](councils-election-law-articles-084-101-fa.md)، [مواد ۱۰۲ تا ۱۱۶](councils-election-law-articles-102-116-fa.md) و [مواد ۱۱۷ تا ۱۳۰](councils-election-law-articles-117-130-fa.md). مواد ۱۳۱ تا ۱۳۷ باقی است.
+- متن مواد ثبت‌شده: [مواد ۱ تا ۷](councils-election-law-articles-001-007-fa.md)، [مواد ۸ تا ۱۹](councils-election-law-articles-008-019-fa.md)، [مواد ۲۰ تا ۳۰](councils-election-law-articles-020-030-fa.md)، [مواد ۳۱ تا ۳۳](councils-election-law-articles-031-033-fa.md)، [مواد ۳۴ تا ۵۲](councils-election-law-articles-034-052-fa.md)، [مواد ۵۳ تا ۸۳](councils-election-law-articles-053-083-fa.md)، [مواد ۸۴ تا ۱۰۱](councils-election-law-articles-084-101-fa.md)، [مواد ۱۰۲ تا ۱۱۶](councils-election-law-articles-102-116-fa.md) و [مواد ۱۱۷ تا ۱۳۰](councils-election-law-articles-117-130-fa.md)، [مواد ۱۳۱ تا ۱۳۷](councils-election-law-articles-131-137-fa.md).
 
 ## ۳. قانون انتخابات ریاست‌جمهوری اسلامی ایران
 - قانون پایه: مصوب ۱۳۶۴/۰۴/۰۵.
@@ -52,7 +52,7 @@
 - [x] ثبت متن مواد ۸۴ تا ۱۰۱.
 - [x] ثبت متن مواد ۱۰۲ تا ۱۱۶.
 - [x] ثبت متن مواد ۱۱۷ تا ۱۳۰.
-- [ ] ثبت مواد ۱۳۱ تا ۱۳۷.
+- [x] ثبت متن مواد ۱۳۱ تا ۱۳۷.
 - [ ] مقابله نهایی حرف‌به‌حرف مواد ثبت‌شده با روزنامه رسمی و اصلاح هرگونه اختلاف.
 - [ ] ورود متن کامل و مقابله‌شده همه مواد قانون انتخابات ریاست‌جمهوری.
 - [ ] مقابله هر ماده و تبصره با روزنامه رسمی و منابع رسمی مجلس.
