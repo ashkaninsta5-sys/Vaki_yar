@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedFrom": "repository tree",
-  "count": 219,
+  "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
+  "count": 224,
   "documents": [
     {
       "title": "قانون دیوان عدالت اداری، مواد ۰۰۱ تا ۰۱۲",
@@ -1316,6 +1316,37 @@
       "path": "docs/legal-content/taazirat-book-five-research-fa.md",
       "category": "حقوق کیفری",
       "searchText": "کتاب پنجم قانون مجازات اسلامی، تعزیرات taazirat book five research fa.md"
+    },
+    {
+      "title": "قانون مدنی ایران، متن کامل مواد و مواد مکرر (مجموعه داده)",
+      "path": "docs/legal-content/iran-civil-code-articles.json",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی متن کامل ۱۳۳۹ رکورد مواد ۱ تا ۱۳۳۵ ماده مکرر"
+    },
+    {
+      "title": "شناسنامه و وضعیت تنقیح قانون مدنی ایران",
+      "path": "docs/legal-content/iran-civil-code.json",
+      "category": "حقوق مدنی",
+      "searchText": "قانون مدنی شناسنامه منبع تاریخچه اصلاحات وضعیت تنقیح"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، کتاب‌های اول تا چهارم (منبع متن کامل)",
+      "path": "https://lawlex.ir/laws/mojazat",
+      "category": "حقوق کیفری",
+      "searchText": "قانون مجازات اسلامی ۱۳۹۲ کلیات حدود قصاص دیات ۷۲۸ ماده متن کامل"
+    },
+    {
+      "title": "کتاب پنجم قانون مجازات اسلامی، تعزیرات ۱۳۷۵ (منبع متن کامل)",
+      "path": "https://lawlex.ir/laws/taazirat",
+      "category": "حقوق کیفری",
+      "searchText": "قانون مجازات اسلامی کتاب پنجم تعزیرات و مجازات‌های بازدارنده ۲۹۰ ماده متن کامل"
+    },
+    {
+      "title": "آرشیو جامع آرای وحدت رویه هیأت عمومی دیوان عالی کشور، ۶۱۰ رأی",
+      "path": "https://1ghazi.pro/section/rulings",
+      "category": "آرای وحدت رویه",
+      "searchText": "آرای وحدت رویه هیأت عمومی دیوان عالی کشور متن کامل از نخستین رأی تا شماره ۸۸۴"
     }
-  ]
+  ],
+  "lastUpdated": "2026-12-11"
 }
