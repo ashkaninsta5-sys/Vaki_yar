@@ -3,6 +3,7 @@
 const DATA=[
  {key:"islamic-penal-code-1392",url:"docs/legal-content/islamic-penal-code-1392-articles.json"},
  {key:"taazirat-book-five-1375",url:"docs/legal-content/taazirat-book-five-1375-articles.json"},
+ {key:"computer-crimes-law-1388",url:"docs/legal-content/computer-crimes-law-1388-articles.json"},
  {key:"criminal-procedure-code-1392",url:"docs/legal-content/criminal-procedure-code-1392-articles.json"}
 ];
 const $=id=>document.getElementById(id);
