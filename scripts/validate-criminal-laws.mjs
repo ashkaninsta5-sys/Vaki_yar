@@ -13,7 +13,7 @@ const specs = [
   ["transfer-of-nonowned-property-law-1308", 9, "1", "9"],
   ["introducing-nonowned-property-law-1308", 3, "1", "3"],
   ["collusion-to-commit-fraud-law-1307", 2, "1", "2"],
-  ["anti-narcotics-law-1367", 47, "1", "46"],
+  ["anti-narcotics-law-1367", 43, "1", "46"],
 ];
 const fail = message => { console.error("CRIMINAL LAW VALIDATION FAILED: " + message); process.exitCode = 1; };
 const read = file => fs.readFileSync(path.join(root, file), "utf8");
@@ -48,6 +48,7 @@ for (const [key, expectedCount, first, last] of specs) {
 const historicalSpecs = [
   ["taazirat-book-five-1375", 233, 498, 730],
   ["computer-crimes-law-1388", 56, 729, 784],
+  ["anti-narcotics-law-1367", 47, 1, 46],
 ];
 for (const [key, expectedCount, first, last] of historicalSpecs) {
   const file = `docs/legal-content/${key}-historical-articles.json`;
