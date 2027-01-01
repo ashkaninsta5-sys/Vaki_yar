@@ -131,7 +131,10 @@ async function loadRepositoryCatalog(){
    {key:"taazirat-book-five-1375",url:"docs/legal-content/taazirat-book-five-1375-articles.json"},
    {key:"computer-crimes-law-1388",url:"docs/legal-content/computer-crimes-law-1388-articles.json"},
    {key:"electronic-evidence-regulation-1393",url:"docs/legal-content/electronic-evidence-regulation-1393-articles.json"},
-   {key:"criminal-procedure-code-1392",url:"docs/legal-content/criminal-procedure-code-1392-articles.json"}
+   {key:"criminal-procedure-code-1392",url:"docs/legal-content/criminal-procedure-code-1392-articles.json"},
+   {key:"anti-corruption-fraud-law-1367",url:"docs/legal-content/anti-corruption-fraud-law-1367-articles.json"},
+   {key:"transfer-of-nonowned-property-law-1308",url:"docs/legal-content/transfer-of-nonowned-property-law-1308-articles.json"},
+   {key:"introducing-nonowned-property-law-1308",url:"docs/legal-content/introducing-nonowned-property-law-1308-articles.json"}
   ];
   const criminalSets=await Promise.all(criminalSources.map(async source=>{
    const response=await fetch(source.url,{cache:"no-cache"});
