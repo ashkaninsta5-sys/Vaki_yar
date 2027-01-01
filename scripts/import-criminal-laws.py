@@ -588,7 +588,7 @@ def main():
         if spec["key"] in {"taazirat-book-five-1375", "computer-crimes-law-1388"}:
             historical_articles = [dict(item) for item in articles]
             historical_numbers = sorted({
-                int(re.match(r"\\d+", item["article"].translate(DIGITS)).group())
+                int(re.match(r"\d+", item["article"].translate(DIGITS)).group())
                 for item in historical_articles
             })
             historical_expected = set(range(spec["start_number"], spec["max_number"] + 1))
@@ -613,7 +613,7 @@ def main():
             }
             historical_target = OUT / f'{spec["key"]}-historical-articles.json'
             historical_target.write_text(
-                json.dumps(historical_payload, ensure_ascii=False, indent=2) + "\\n",
+                json.dumps(historical_payload, ensure_ascii=False, indent=2) + "\n",
                 encoding="utf-8"
             )
             print(f'{historical_target.relative_to(ROOT)}: {len(historical_articles)} historical articles')
