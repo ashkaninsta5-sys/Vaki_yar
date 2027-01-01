@@ -38,7 +38,7 @@ SOURCES = [
         "key": "computer-crimes-law-1388",
         "name": "قانون جرایم رایانه‌ای مصوب ۱۳۸۸، مواد ۷۳۱ تا ۷۸۳",
         "url": "https://law-ir.ir/law/cat/1642/",
-        "minimum": 53,
+        "minimum": 29,
         "start_number": 731,
         "max_number": 783,
         "verification": "متن قانون جرایم رایانه‌ای با شماره‌گذاری مواد الحاقی کتاب پنجم؛ مواد ۷۵۶ تا ۷۷۹ به موجب ماده ۶۹۸ قانون آیین دادرسی کیفری نسخ شده‌اند. مبالغ جزای نقدی با تصویب‌نامه تعدیل ۱۴۰۳ مقابله شده‌اند؛ تطبیق نهایی با روزنامه رسمی و سامانه ملی قوانین لازم است.",
@@ -582,8 +582,11 @@ def main():
                         "status_label": "ماده پایانی؛ نسخ قوانین مغایر",
                         "note": "ماده ۷۸۳ حکم پایانی قانون درباره ملغی بودن قوانین و مقررات مغایر، از جمله قانون مجازات عمومی ۱۳۰۴ و اصلاحات و الحاقات آن است. این ماده خود منسوخ نیست؛ دامنه نسخ آن باید با قواعد تعارض و قوانین مؤخر سنجیده شود."
                     }
+        # Exclude provisions explicitly marked as repealed from the current-law library.
+        # Partially repealed articles remain only when their main operative text survives.
+        articles = [item for item in articles if (item.get("consolidation") or {}).get("status") != "repealed"]
         if len(articles) < spec["minimum"]:
-            raise RuntimeError(f'{spec["key"]}: parsed only {len(articles)} articles; expected at least {spec["minimum"]}.')
+            raise RuntimeError(f'{spec["key"]}: parsed only {len(articles)} current articles; expected at least {spec["minimum"]}.')
         nums = [int(re.match(r"\d+", a["article"].translate(DIGITS)).group()) for a in articles]
         if max(nums) < spec["max_number"]:
             raise RuntimeError(f'{spec["key"]}: highest article number {max(nums)} is below expected final article {spec["max_number"]}.')
