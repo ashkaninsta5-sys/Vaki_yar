@@ -136,7 +136,7 @@ def parse_articles(html: str):
     current_number = None
     current_chunks = []
     article_line = re.compile(
-        r"^ماده\s*([0-9۰-۹٠-٩]+(?:\s*مکرر)?)\s*(?:[ـ\-–—:：]\s*)?(.*)$"
+        r"^ماده\s*([0-9۰-۹٠-٩]+|اول|دوم|سوم)(?:\s*مکرر)?\s*(?:[ـ\-–—:：]\s*)?(.*)$"
     )
     for line in lines:
         if not line:
