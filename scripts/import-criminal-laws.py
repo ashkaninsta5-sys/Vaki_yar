@@ -64,7 +64,7 @@ SOURCES = [
     {
         "key": "anti-corruption-fraud-law-1367",
         "name": "قانون تشدید مجازات مرتکبین ارتشاء، اختلاس و کلاهبرداری مصوب ۱۳۶۷",
-        "url": "https://lawlex.ir/laws/tashdid",
+        "url": "https://qavanin.ir/Law/PrintText/?IDS=10842884964381905461&font=",
         "minimum": 8,
         "start_number": 1,
         "max_number": 8,
@@ -74,9 +74,9 @@ SOURCES = [
         "key": "transfer-of-nonowned-property-law-1308",
         "name": "قانون مجازات راجع به انتقال مال غیر مصوب ۱۳۰۸",
         "url": "https://law-ir.ir/law/cat/308/",
-        "minimum": 9,
+        "minimum": 1,
         "start_number": 1,
-        "max_number": 9,
+        "max_number": 1,
         "verification": "متن ۹ ماده از مجموعه قوانین Law-ir وارد می‌شود؛ به علت قدمت قانون و ارجاع تاریخی ماده ۱ به ماده ۲۳۸ قانون مجازات عمومی، اثر قوانین لاحق به‌ویژه قانون تشدید و اصلاحات ماده ۱۰۴ باید جداگانه سنجیده شود. متن رسمی مقابله نهایی لازم است.",
     },
     {
