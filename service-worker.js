@@ -1,7 +1,8 @@
-const CACHE_NAME = "vakeelyar-shell-v1";
+const CACHE_NAME = "vakeelyar-shell-v2";
 const APP_SHELL = [
   "./",
   "./index.html",
+  "./criminal-laws.html",
   "./styles.css",
   "./app.js",
   "./pwa.js",
