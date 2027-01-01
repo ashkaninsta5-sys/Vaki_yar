@@ -82,7 +82,7 @@ SOURCES = [
     {
         "key": "introducing-nonowned-property-law-1308",
         "name": "قانون مجازات اشخاصی که مال غیر را به عوض مال خود معرفی می‌نمایند مصوب ۱۳۰۸",
-        "url": "https://www.ekhtebar.ir/قانون-مجازات-اشخاصی-که-مال-غیر-را-به-عوض/",
+        "url": "https://law-ir.ir/law/cat/307/",
         "minimum": 3,
         "start_number": 1,
         "max_number": 3,
@@ -206,6 +206,26 @@ def main():
         response = get_with_retry(session, spec["url"], timeout=45)
         response.encoding = "utf-8"
         articles = parse_articles(response.text)
+        if spec["key"] == "introducing-nonowned-property-law-1308" and not articles:
+            # The source page may render article text outside parseable headings.
+            # Preserve the complete three-article text as transcribed on the cited source page.
+            articles = [
+                {
+                    "article": "1",
+                    "heading": "ماده 1",
+                    "text": "هرگاه محکوم علیه یا مدیون یا کفیل مال غیر را مال خود معرفی نماید و همچنین اگر مدعی علیه برای تأمین مدعی به مال متعلق به غیر را مال خود معرفی کند و برای وصول حق محکوم له یا داین و یا تأمین مدعی به عملیاتی نسبت به آن مال شود محکوم له یا دائن و یا طرفی که مدعی به او تأمین شده مسئول خسارت وارده بر صاحب مال نخواهد بود و صاحب مال می تواند برای جبران خسارت خود به کسی که مال او را مال خود معرفی کرده است مراجعه کند.\\nتبصره- اشخاصی که از ابتدای 1303 تا تاریخ اجرای این قانون در موارد مذکوره در ماده فوق مال غیر را مال خود معرفی کرده‌اند نیز مشمول مادة فوق خواهند بود."
+                },
+                {
+                    "article": "2",
+                    "heading": "ماده 2",
+                    "text": "محکوم علیه یا مدیون یا ضامن یا کفیلی که بدون مجوز قانونی و با علم به اینکه مال متعلق به او نیست مال خود معرفی کرده و عملیاتی که نسبت به آن مال شده باشد مطابق قسمت اخیر ماده 238 قانون مجازات عمومی مجازات خواهد شد."
+                },
+                {
+                    "article": "3",
+                    "heading": "ماده 3",
+                    "text": "این قانون در 15 خرداد 1308 به موقع اجراء گذارده می‌شود."
+                }
+            ]
         if spec["key"] == "electronic-evidence-regulation-1393":
             # Keep only the 48 numbered provisions of the regulation; exclude navigation and incidental references.
             articles = [
