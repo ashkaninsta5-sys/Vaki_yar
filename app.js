@@ -102,7 +102,7 @@ function renderRepositoryCatalog(){
   const item=document.createElement("article");item.className="repository-result";
   const title=document.createElement("b");title.textContent=d.title;
   const meta=document.createElement("small");meta.textContent=d.category+" · "+d.path.split("/").pop();
-  const link=document.createElement("a");link.href="https://github.com/ashkaninsta5-sys/Vaki_yar/blob/main/"+d.path;link.target="_blank";link.rel="noopener noreferrer";link.textContent="بازکردن سند در GitHub ↗";
+  const link=document.createElement("a");link.href=/^https?:\\/\\//i.test(d.path)?d.path:"https://github.com/ashkaninsta5-sys/Vaki_yar/blob/main/"+d.path;link.target="_blank";link.rel="noopener noreferrer";link.textContent="بازکردن سند در GitHub ↗";
   item.append(title,meta,link);repositoryResults.append(item);
  });
  if(rows.length>shown.length){const p=document.createElement("p");p.className="search-hint";p.textContent="۶۰ نتیجه نخست از "+new Intl.NumberFormat("fa-IR").format(rows.length)+" نتیجه نمایش داده شده است. برای محدودکردن نتایج، عبارت دقیق‌تری وارد کنید.";repositoryResults.append(p)}
