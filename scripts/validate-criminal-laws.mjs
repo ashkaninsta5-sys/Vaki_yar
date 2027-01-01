@@ -6,7 +6,7 @@ const root = process.cwd();
 const specs = [
   ["islamic-penal-code-1392", 728, "1", "728"],
   ["taazirat-book-five-1375", 217, "498", "730"],
-  ["computer-crimes-law-1388", 31, "729", "783"],
+  ["computer-crimes-law-1388", 32, "729", "784"],
   ["electronic-evidence-regulation-1393", 48, "1", "48"],
   ["criminal-procedure-code-1392", 699, "1", "699"],
   ["anti-corruption-fraud-law-1367", 8, "1", "8"],
@@ -45,7 +45,7 @@ for (const [key, expectedCount, first, last] of specs) {
 
 const historicalSpecs = [
   ["taazirat-book-five-1375", 233, 498, 730],
-  ["computer-crimes-law-1388", 55, 729, 783],
+  ["computer-crimes-law-1388", 56, 729, 784],
 ];
 for (const [key, expectedCount, first, last] of historicalSpecs) {
   const file = `docs/legal-content/${key}-historical-articles.json`;
