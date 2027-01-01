@@ -12,6 +12,7 @@ const specs = [
   ["anti-corruption-fraud-law-1367", 8, "1", "8"],
   ["transfer-of-nonowned-property-law-1308", 9, "1", "9"],
   ["introducing-nonowned-property-law-1308", 3, "1", "3"],
+  ["collusion-to-commit-fraud-law-1307", 2, "1", "2"],
 ];
 const fail = message => { console.error("CRIMINAL LAW VALIDATION FAILED: " + message); process.exitCode = 1; };
 const read = file => fs.readFileSync(path.join(root, file), "utf8");
