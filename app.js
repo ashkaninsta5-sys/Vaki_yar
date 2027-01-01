@@ -156,7 +156,7 @@ async function loadRepositoryCatalog(){
   const precedentMap=new Map();
   precedentData.links.forEach(link=>{
    if(!link||typeof link.lawKey!=="string"||typeof link.article!=="string"||!link.precedent||typeof link.precedent.number!=="string")return;
-   const key=link.lawKey+"|"+normalizeSearch(link.article).replace(/\\s/g,"");
+   const key=link.lawKey+"|"+normalizeSearch(link.article).replace(/\s/g,"");
    if(!precedentMap.has(key))precedentMap.set(key,[]);
    precedentMap.get(key).push(link);
   });
@@ -166,7 +166,7 @@ async function loadRepositoryCatalog(){
     const match=article.path.match(/[?&]article=([^&]+)/);
     if(!match)return;
     const number=decodeURIComponent(match[1]);
-    article.relatedPrecedents=precedentMap.get(lawKey+"|"+normalizeSearch(number).replace(/\\s/g,""))||[];
+    article.relatedPrecedents=precedentMap.get(lawKey+"|"+normalizeSearch(number).replace(/\s/g,""))||[];
    });
   });
   repositoryDocs.push(...criminalSets.flat());
