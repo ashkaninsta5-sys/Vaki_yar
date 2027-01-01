@@ -13,7 +13,7 @@ const specs = [
   ["transfer-of-nonowned-property-law-1308", 9, "1", "9"],
   ["introducing-nonowned-property-law-1308", 3, "1", "3"],
   ["collusion-to-commit-fraud-law-1307", 2, "1", "2"],
-  ["anti-narcotics-law-1367", 43, "1", "46"],
+  ["anti-narcotics-law-1367", 44, "1", "46"],
   ["arms-and-ammunition-law-1390", 28, "1", "28"],
 ];
 const fail = message => { console.error("CRIMINAL LAW VALIDATION FAILED: " + message); process.exitCode = 1; };
@@ -86,6 +86,16 @@ for (const id of ["614", "684"]) {
   const note = taaziratCurrent.articles.find(item => String(item.article) === id)?.consolidation?.note || "";
   if (!note.includes("تبصره از این تغییر مستثناست"))
     fail(`Taazirat Article ${id}: exception for its note is missing`);
+}
+
+const narcoticsCurrent = JSON.parse(read("docs/legal-content/anti-narcotics-law-1367-articles.json"));
+const narcoticsIds = new Set(narcoticsCurrent.articles.map(item => String(item.article).replace(/\\s/g, "")));
+for (const id of ["10", "32", "32مکرر"]) {
+  if (narcoticsIds.has(id)) fail(`Anti-narcotics Article ${id} is repealed but appears in current-law dataset`);
+}
+for (let id = 1; id <= 46; id++) {
+  if (![10, 32].includes(id) && !narcoticsIds.has(String(id)))
+    fail(`Anti-narcotics current-law dataset is missing Article ${id}`);
 }
 
 const cyberCurrent = JSON.parse(read("docs/legal-content/computer-crimes-law-1388-articles.json"));

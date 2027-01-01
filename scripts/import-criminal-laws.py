@@ -330,6 +330,12 @@ def main():
                 if item["article"].translate(DIGITS).replace(" ", "") == "32مکرر"
                 or (item["article"].translate(DIGITS).isdigit() and 1 <= int(item["article"].translate(DIGITS)) <= 46)
             ]
+            # The source page's heading order is not numeric; normalize it before
+            # creating both current and historical datasets.
+            articles.sort(key=lambda item: (
+                int(re.match(r"\\d+", item["article"].translate(DIGITS)).group()),
+                "مکرر" in item["article"]
+            ))
         if spec["key"] == "computer-crimes-law-1388":
             # Lawlex exposes the complete 56-article act on one consolidated page.
             # Fetch it once to avoid 56 individual requests that trigger HTTP 429.
