@@ -37,7 +37,7 @@ SOURCES = [
     {
         "key": "computer-crimes-law-1388",
         "name": "قانون جرایم رایانه‌ای مصوب ۱۳۸۸، مواد ۷۲۹ تا ۷۸۴",
-        "url": "https://lawlex.ir/laws/taazirat/",
+        "url": "https://lawlex.ir/laws/jarayem-rayaneei",
         "minimum": 31,
         "start_number": 729,
         "max_number": 784,
@@ -209,33 +209,34 @@ def main():
                 and 1 <= int(item["article"].translate(DIGITS)) <= 48
             ]
         if spec["key"] == "computer-crimes-law-1388":
-            # The index is a directory only. Fetch each provision's own page.
-            articles = []
-            for number in range(729, 785):
-                article_url = f"https://lawlex.ir/laws/taazirat/{number}"
-                article_response = get_with_retry(session, article_url, timeout=45)
-                # Avoid hammering the host even when requests are succeeding.
-                time.sleep(1.5)
-                article_response.encoding = "utf-8"
-                parsed = parse_articles(article_response.text)
-                matches = [
-                    item for item in parsed
-                    if item["article"].translate(DIGITS).isdigit()
-                    and int(item["article"].translate(DIGITS)) == number
-                    and item["text"].strip()
-                ]
-                if len(matches) != 1:
-                    raise RuntimeError(
-                        f"computer-crimes-law-1388: expected one non-empty "
-                        f"article {number} at {article_url}; parsed {len(matches)}"
-                    )
-                item = matches[0]
-                item["source_url"] = article_url
-                articles.append(item)
-            if len(articles) != 56:
+            # Lawlex exposes the complete 56-article act on one consolidated page.
+            # Fetch it once to avoid 56 individual requests that trigger HTTP 429.
+            base_articles = [
+                item for item in articles
+                if item["article"].translate(DIGITS).isdigit()
+                and 1 <= int(item["article"].translate(DIGITS)) <= 56
+                and item["text"].strip()
+            ]
+            by_number = {}
+            for item in base_articles:
+                number = int(item["article"].translate(DIGITS))
+                if number not in by_number or len(item["text"]) > len(by_number[number]["text"]):
+                    by_number[number] = item
+            expected_base = set(range(1, 57))
+            missing_base = sorted(expected_base - set(by_number))
+            extra_base = sorted(set(by_number) - expected_base)
+            if missing_base or extra_base or len(by_number) != 56:
                 raise RuntimeError(
-                    f"computer-crimes-law-1388: expected 56 articles; got {len(articles)}"
+                    "computer-crimes-law-1388: consolidated page did not yield "
+                    f"exactly 56 base articles; missing={missing_base}, extra={extra_base}"
                 )
+            articles = []
+            for base_number in range(1, 57):
+                item = dict(by_number[base_number])
+                item["article"] = str(base_number + 728)
+                item["source_url"] = spec["url"]
+                item["source_article_number"] = base_number
+                articles.append(item)
         if spec["key"] == "taazirat-book-five-1375":
             # Keep complete criminal law datasets searchable in the UI through computer-crime Article 783, with repealed procedure provisions distinctly labelled.
             consolidation = {
