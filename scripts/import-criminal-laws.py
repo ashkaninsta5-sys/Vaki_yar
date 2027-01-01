@@ -58,7 +58,7 @@ def heading_article(tag: Tag):
 def parse_articles(html: str):
     soup = BeautifulSoup(html, "html.parser")
     # Prefer the article-bearing main content to avoid navigation/menu headings.
-    main = soup.find("main") or soup.find("article") or soup.body or soup
+    main = soup
     headings = []
     for h in main.find_all(["h1", "h2", "h3", "h4", "h5", "h6"]):
         parsed = heading_article(h)
@@ -96,6 +96,9 @@ def main():
         response.raise_for_status()
         response.encoding = response.apparent_encoding or "utf-8"
         articles = parse_articles(response.text)
+        if not articles:
+            soup = BeautifulSoup(response.text, "html.parser")
+            print("DEBUG", spec["key"], "url=", response.url, "title=", soup.title.get_text(" ", strip=True) if soup.title else "no-title", "bytes=", len(response.text), "headings=", [clean(h.get_text(" ", strip=True))[:100] for h in soup.find_all(["h1","h2","h3","h4","h5","h6"])[:30]], "article-text=", [x[:100] for x in re.findall(r"ماده.{0,30}", soup.get_text(" ", strip=True))[:20]])
         if len(articles) < spec["minimum"]:
             raise RuntimeError(f'{spec["key"]}: parsed only {len(articles)} articles; expected at least {spec["minimum"]}.')
         nums = [int(re.match(r"\d+", a["article"].translate(DIGITS)).group()) for a in articles]
