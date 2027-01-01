@@ -801,7 +801,7 @@ def main():
                 item_number = item["article"].translate(DIGITS).replace(" ", "")
                 if item_number in cheque_status:
                     item["consolidation"] = cheque_status[item_number]
-            articles.sort(key=lambda item: (int(re.match(r"\\d+", item["article"].translate(DIGITS)).group()), "مکرر" in item["article"]))
+            articles.sort(key=lambda item: (int(re.match(r"\d+", item["article"].translate(DIGITS)).group()), "مکرر" in item["article"]))
         # Preserve a separate historical archive before removing expressly repealed provisions
         # from the current-law dataset. This keeps source text available without presenting it as law in force.
         if spec["key"] in {"taazirat-book-five-1375", "computer-crimes-law-1388", "anti-narcotics-law-1367"}:
