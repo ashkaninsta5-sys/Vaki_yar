@@ -28,6 +28,8 @@ jobs:
         run: python scripts/import-criminal-laws.py
       - name: Validate Civil Code dataset
         run: node scripts/validate-civil-code.mjs
+      - name: Validate criminal law datasets and search integration
+        run: node scripts/validate-criminal-laws.mjs
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
