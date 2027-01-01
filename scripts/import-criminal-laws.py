@@ -145,7 +145,7 @@ def main():
                 and not ("تا" in item["heading"] and item["article"].translate(DIGITS) == "756")
             ]
         if spec["key"] == "taazirat-book-five-1375":
-            # Keep post-1399 amendments, computer-crime article coverage through 783, repealed procedure provisions, 1403 fine adjustments, and legal cross-references in metadata.
+            # Keep complete criminal law datasets searchable in the UI through computer-crime Article 783, with repealed procedure provisions distinctly labelled.
             consolidation = {
                 "608": {
                     "status": "amended",
