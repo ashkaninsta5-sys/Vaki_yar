@@ -6,7 +6,7 @@ its source, retrieval date, and verification caveat. This script fails closed if
 the article headings cannot be parsed or the expected corpus is incomplete.
 """
 from __future__ import annotations
-import json, re, sys
+import json, re, sys, time
 from datetime import datetime, timezone
 from pathlib import Path
 import requests
@@ -163,13 +163,42 @@ def parse_articles(html: str):
             unique[key] = item
     return list(unique.values())
 
+def get_with_retry(session: requests.Session, url: str, timeout: int = 45):
+    """Fetch a public source politely, retrying transient rate limits and server errors."""
+    last_error = None
+    for attempt in range(7):
+        try:
+            response = session.get(url, timeout=timeout)
+            if response.status_code == 429 or 500 <= response.status_code < 600:
+                retry_after = response.headers.get("Retry-After")
+                try:
+                    delay = min(60, max(2, int(retry_after))) if retry_after else min(60, 2 ** attempt * 2)
+                except ValueError:
+                    delay = min(60, 2 ** attempt * 2)
+                if attempt == 6:
+                    response.raise_for_status()
+                print(f"Temporary HTTP {response.status_code} for {url}; retrying in {delay}s (attempt {attempt + 1}/7).", flush=True)
+                time.sleep(delay)
+                continue
+            response.raise_for_status()
+            return response
+        except requests.RequestException as exc:
+            last_error = exc
+            if attempt == 6:
+                raise
+            delay = min(60, 2 ** attempt * 2)
+            print(f"Temporary request error for {url}: {exc}; retrying in {delay}s (attempt {attempt + 1}/7).", flush=True)
+            time.sleep(delay)
+    if last_error:
+        raise last_error
+    raise RuntimeError(f"Unable to fetch {url}")
+
 def main():
     session = requests.Session()
-    session.headers.update({"User-Agent": "Vakeel-Yar-Legal-Library/1.0 (public legal text indexing)"})
+    session.headers.update({"User-Agent": "Vakeel-Yar-Legal-Library/1.0 (public legal text indexing)", "Accept": "text/html,application/xhtml+xml"})
     stamp = datetime.now(timezone.utc).isoformat()
     for spec in SOURCES:
-        response = session.get(spec["url"], timeout=45)
-        response.raise_for_status()
+        response = get_with_retry(session, spec["url"], timeout=45)
         response.encoding = "utf-8"
         articles = parse_articles(response.text)
         if spec["key"] == "electronic-evidence-regulation-1393":
@@ -184,8 +213,9 @@ def main():
             articles = []
             for number in range(729, 785):
                 article_url = f"https://lawlex.ir/laws/taazirat/{number}"
-                article_response = session.get(article_url, timeout=45)
-                article_response.raise_for_status()
+                article_response = get_with_retry(session, article_url, timeout=45)
+                # Avoid hammering the host even when requests are succeeding.
+                time.sleep(1.5)
                 article_response.encoding = "utf-8"
                 parsed = parse_articles(article_response.text)
                 matches = [
