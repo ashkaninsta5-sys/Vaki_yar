@@ -123,6 +123,16 @@ else {
   }
 }
 
+for (const key of ["taazirat-book-five-1375", "computer-crimes-law-1388", "anti-narcotics-law-1367"]) {
+  const archiveKey = `historical:${key}`;
+  if (!read("criminal-laws.html").includes(`value="${archiveKey}"`))
+    fail(`criminal-laws.html has no separate historical archive option for ${key}`);
+  if (!read("criminal-laws.js").includes(`key:"${archiveKey}"`))
+    fail(`criminal-laws.js does not load historical archive for ${key}`);
+}
+if (!read("criminal-laws.js").includes("آرشیو تاریخی، نه قانون جاری"))
+  fail("historical archive warning is missing from the article display");
+
 const page = read("criminal-laws.html");
 const pageScript = read("criminal-laws.js");
 const app = read("app.js");

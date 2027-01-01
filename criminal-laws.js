@@ -49,7 +49,7 @@ function show(rows){
 }
 function filter(){
  const q=norm(search.value),key=select.value;
- const rows=all.filter(x=>(key==="all"||x.law.key===key)&&(!q||norm(x.item.article+" "+x.item.heading+" "+x.item.text).includes(q)));
+ const rows=all.filter(x=>(key==="all"?!x.law.historical:x.law.key===key)&&(!q||norm(x.item.article+" "+x.item.heading+" "+x.item.text).includes(q)));
  show(rows);status.textContent=rows.length+" ماده/نتیجه از متن داخلی قوانین";
 }
 async function load(){
@@ -71,7 +71,7 @@ $("criminalLawGo").addEventListener("click",()=>{
  const n=fa(article.value).replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/\s+/g,"").trim();
  if(!n){status.textContent="شماره ماده را وارد کن.";return}
  const key=select.value;
- const rows=all.filter(x=>(key==="all"||x.law.key===key)&&String(x.item.article).replace(/\s+/g,"")===n);
+ const rows=all.filter(x=>(key==="all"?!x.law.historical:x.law.key===key)&&String(x.item.article).replace(/\s+/g,"")===n);
  show(rows);status.textContent=rows.length?"ماده "+n+" نمایش داده شد.": "ماده "+n+" در مجموعه انتخاب‌شده پیدا نشد.";
 });
 load();
