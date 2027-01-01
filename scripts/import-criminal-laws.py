@@ -583,6 +583,40 @@ def main():
                         "status_label": "ماده پایانی؛ نسخ قوانین مغایر",
                         "note": "ماده ۷۸۳ حکم پایانی قانون درباره ملغی بودن قوانین و مقررات مغایر، از جمله قانون مجازات عمومی ۱۳۰۴ و اصلاحات و الحاقات آن است. این ماده خود منسوخ نیست؛ دامنه نسخ آن باید با قواعد تعارض و قوانین مؤخر سنجیده شود."
                     }
+        # Preserve a separate historical archive before removing expressly repealed provisions
+        # from the current-law dataset. This keeps source text available without presenting it as law in force.
+        if spec["key"] in {"taazirat-book-five-1375", "computer-crimes-law-1388"}:
+            historical_articles = [dict(item) for item in articles]
+            historical_numbers = sorted({
+                int(re.match(r"\\d+", item["article"].translate(DIGITS)).group())
+                for item in historical_articles
+            })
+            historical_expected = set(range(spec["start_number"], spec["max_number"] + 1))
+            historical_missing = sorted(historical_expected - set(historical_numbers))
+            historical_payload = {
+                "format": "vakeelyar-criminal-law-historical-articles",
+                "version": 1,
+                "title": spec["name"] + "؛ آرشیو تاریخی شامل مواد منسوخ",
+                "source_url": spec["url"],
+                "retrieved_at": stamp,
+                "article_count": len(historical_articles),
+                "coverage": {
+                    "start_number": spec["start_number"],
+                    "expected_final_number": spec["max_number"],
+                    "present_base_numbers": len(historical_numbers),
+                    "missing_base_numbers": historical_missing,
+                    "note": "این آرشیو برای سابقه و پژوهش است؛ وجود ماده در این فایل به معنی اعتبار و لازم‌الاجرا بودن آن نیست."
+                },
+                "verification": spec["verification"],
+                "status": "historical_source_text_includes_repealed_provisions_not_current_law",
+                "articles": historical_articles,
+            }
+            historical_target = OUT / f'{spec["key"]}-historical-articles.json'
+            historical_target.write_text(
+                json.dumps(historical_payload, ensure_ascii=False, indent=2) + "\\n",
+                encoding="utf-8"
+            )
+            print(f'{historical_target.relative_to(ROOT)}: {len(historical_articles)} historical articles')
         # Exclude provisions explicitly marked as repealed from the current-law library.
         # Partially repealed articles remain only when their main operative text survives.
         articles = [item for item in articles if (item.get("consolidation") or {}).get("status") != "repealed"]
