@@ -236,6 +236,11 @@
       "url": "https://www.ekhtebar.ir/قانون-اصلاح-قانون-آیین-دادرسی-کیفری-مصوب/",
       "classification": "secondary_republication",
       "used_for": "cross-check"
+    },
+    {
+      "url": "https://rc.majlis.ir/fa/law/show/934354",
+      "classification": "official_parliament_research_center_hosted_historical_amendment_text",
+      "used_for": "ماده ۴ اصلاحیه ۱۳۹۴ و تغییر تبصره ماده ۴۸"
     }
   ],
   "status": "official_gazette_reconciliation_required",
@@ -243,6 +248,36 @@
     "۳۷ ماده اصلاحیه به ۳۷ موضع قانون اصلی نگاشت شده‌اند؛ ماده ۳۸ صرفاً تاریخ اجرا را تعیین می‌کند.",
     "این فایل دفتر ثبت و فراداده است و متن مواد قانون اصلی یا متن تلفیقی را جایگزین نمی‌کند.",
     "مشخصات انتشار روزنامه رسمی تا دریافت تصویر یا PDF رسمی مستقل، تأییدنشده باقی می‌ماند.",
-    "فهرست‌هایی که مواد ۱۲۵، ۱۵۰ و ۳۳۲ را به‌جای ۱۴۵، ۱۵۱ و ۳۴۲ ذکر می‌کنند، با متن کامل اصلاحیه مقابله و رد شدند."
-  ]
+    "فهرست‌هایی که مواد ۱۲۵، ۱۵۰ و ۳۳۲ را به‌جای ۱۴۵، ۱۵۱ و ۳۴۲ ذکر می‌کنند، با متن کامل اصلاحیه مقابله و رد شدند.",
+    "برای ماده ۴ اصلاحیه ۱۳۹۴، متن دستور حذف تبصره پیشین و جایگزینی تبصره جدید ماده ۴۸ جداگانه ثبت شده است؛ بدنه ماده ۴۸ در این اصلاحیه تغییر نکرده است."
+  ],
+  "amendment_details": {
+    "article_4": {
+      "amendment_article": "4",
+      "target": "تبصره ماده 48 قانون آیین دادرسی کیفری",
+      "action": "delete_previous_subparagraph_and_replace",
+      "effective_date": "1394/04/01",
+      "historical_amendment_text": "در جرائم علیه امنیت داخلی یا خارجی و همچنین جرائم سازمان یافته که مجازات آنها مشمول ماده (۳۰۲) این قانون است، در مرحله تحقیقات مقدماتی طرفین دعوی، وکیل یا وکلای خود را از بین وکلای رسمی دادگستری که مورد تأیید رئیس قوه قضائیه باشد، انتخاب می‌نمایند. اسامی وکلای مزبور توسط رئیس قوه قضائیه اعلام می‌گردد.",
+      "base_article_body_unchanged": true,
+      "historical_text_note": "این متن، متن دستور اصلاحی ماده ۴ اصلاحیه ۱۳۹۴ است؛ نباید با متن تاریخی تبصره پیشین یا متن جاری تلفیقی ماده ۴۸ خلط شود.",
+      "sources": [
+        {
+          "url": "https://rc.majlis.ir/fa/law/show/934354",
+          "classification": "official_parliament_research_center_hosted_historical_amendment_text",
+          "used_for": "متن تاریخی ماده ۴ اصلاحیه"
+        },
+        {
+          "url": "https://www.ekhtebar.ir/قانون-اصلاح-قانون-آیین-دادرسی-کیفری-مصوب/",
+          "classification": "secondary_republication",
+          "used_for": "مقابله متن ماده ۴ اصلاحیه"
+        },
+        {
+          "url": "https://hoghogh.ai/",
+          "classification": "secondary_current_provision_page",
+          "used_for": "کنترل ثانویه متن جاری ماده ۴۸"
+        }
+      ],
+      "status": "historical_amendment_text_retrieved; official_gazette_image_reconciliation_pending"
+    }
+  }
 }
