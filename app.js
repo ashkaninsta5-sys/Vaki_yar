@@ -80,7 +80,7 @@ $("importFile").addEventListener("change",async e=>{
  }catch(err){alert(err instanceof Error?err.message:"خواندن فایل پشتیبان ناموفق بود.");}
  finally{e.target.value="";}
 });
-search.addEventListener("input",render);
+search.addEventListener("input",()=>{render();if(repositorySearch){repositorySearch.value=search.value;renderRepositoryCatalog();}});
 if(statusFilter)statusFilter.addEventListener("change",render);
 $("clearSearch").addEventListener("click",()=>{search.value="";render();search.focus()});
 
