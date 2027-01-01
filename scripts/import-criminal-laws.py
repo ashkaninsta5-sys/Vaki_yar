@@ -80,6 +80,15 @@ SOURCES = [
         "verification": "متن ۹ ماده از مجموعه قوانین Law-ir وارد می‌شود؛ به علت قدمت قانون و ارجاع تاریخی ماده ۱ به ماده ۲۳۸ قانون مجازات عمومی، اثر قوانین لاحق به‌ویژه قانون تشدید و اصلاحات ماده ۱۰۴ باید جداگانه سنجیده شود. متن رسمی مقابله نهایی لازم است.",
     },
     {
+        "key": "anti-narcotics-law-1367",
+        "name": "قانون مبارزه با مواد مخدر مصوب ۱۳۶۷/۰۸/۰۳ با اصلاحات و الحاقات بعدی",
+        "url": "https://lawlex.ir/laws/mavad-mokhader",
+        "minimum": 47,
+        "start_number": 1,
+        "max_number": 46,
+        "verification": "متن تجمیعی ۴۷ عنوان ماده (مواد ۱ تا ۴۶ و ماده ۳۲ مکرر) از بازنشر Lawlex که منبع رسمی پایه را مرکز پژوهش‌های مجلس معرفی می‌کند. ماده ۱۰ و مواد ۳۲ و ۳۲ مکرر در همین منبع منسوخ علامت‌گذاری شده‌اند. اصلاحات و مبالغ جزای نقدی و اثر قوانین لاحق باید با متن رسمی و روزنامه رسمی مقابله شود؛ این داده گواهی تنقیح رسمی نیست.",
+    },
+    {
         "key": "collusion-to-commit-fraud-law-1307",
         "name": "قانون مجازات اشخاصی که برای بردن مال غیر تبانی می‌نمایند مصوب ۱۳۰۷",
         "url": "https://lawlex.ir/laws/mjazat-ashkhasi-brdn-mal-ghir-tbani-mi-nmaind",
@@ -88,7 +97,8 @@ SOURCES = [
         "max_number": 2,
         "verification": "متن دو ماده و تبصره از بازنشر Lawlex با معرفی متن رسمی مرکز پژوهش‌های مجلس مقابله شده است؛ نسخه رسمی روزنامه/تصویر مصوبه و وضعیت تنقیحی و کیفر جاری باید جداگانه بررسی شود. ارجاع ماده ۱ به ماده ۲۳۸ قانون مجازات عمومی تاریخی است و مجازات جاری را به‌تنهایی تعیین نمی‌کند.",
     },
-
+    {
+        "key": "introducing-nonowned-property-law-1308",
         "name": "قانون مجازات اشخاصی که مال غیر را به عوض مال خود معرفی می‌نمایند مصوب ۱۳۰۸",
         "url": "https://law-ir.ir/law/cat/307/",
         "minimum": 3,
@@ -114,7 +124,7 @@ def heading_article(tag: Tag):
     m = HEAD_RE.match(label.translate(DIGITS))
     if not m:
         return None
-    return label, normalize_article_number(m.group(1))
+    return label, normalize_article_number(m.group(1) + (" مکرر" if m.group(2) else ""))
 
 def parse_articles(html: str):
     soup = BeautifulSoup(html, "html.parser")
@@ -157,9 +167,9 @@ def parse_articles(html: str):
                     "heading": current_label,
                     "text": "\n".join(current_chunks).strip()
                 })
-            current_number = normalize_article_number(match.group(1))
+            current_number = normalize_article_number(match.group(1) + (" مکرر" if match.group(2) else ""))
             current_label = line
-            current_chunks = [match.group(2).strip()] if match.group(2).strip() else []
+            current_chunks = [match.group(3).strip()] if match.group(3).strip() else []
         elif current_number:
             current_chunks.append(line)
     if current_number and current_chunks:
@@ -257,6 +267,8 @@ def main():
                 if item["article"].translate(DIGITS).isdigit()
                 and 1 <= int(item["article"].translate(DIGITS)) <= 48
             ]
+        if spec["key"] == "anti-narcotics-law-1367":
+            articles = [item for item in articles if item["article"].translate(DIGITS).replace(" ", "") == "32مکرر" or (item["article"].translate(DIGITS).isdigit() and 1 <= int(item["article"].translate(DIGITS)) <= 46)]
         if spec["key"] == "computer-crimes-law-1388":
             # Lawlex exposes the complete 56-article act on one consolidated page.
             # Fetch it once to avoid 56 individual requests that trigger HTTP 429.
