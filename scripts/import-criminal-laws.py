@@ -507,7 +507,7 @@ def main():
                 item_number = item["article"].translate(DIGITS)
                 if item_number in cyber_consolidation:
                     item["consolidation"] = cyber_consolidation[item_number]
-                elif 756 <= int(re.match(r"\\d+", item_number).group()) <= 779:
+                elif 756 <= int(re.match(r"\d+", item_number).group()) <= 779:
                     item["consolidation"] = {
                         "status": "repealed",
                         "status_label": "منسوخ صریح؛ مقررات آیین دادرسی کیفری",
