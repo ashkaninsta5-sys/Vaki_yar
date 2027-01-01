@@ -11,7 +11,10 @@ const DATA=[
  {key:"introducing-nonowned-property-law-1308",url:"docs/legal-content/introducing-nonowned-property-law-1308-articles.json"},
  {key:"collusion-to-commit-fraud-law-1307",url:"docs/legal-content/collusion-to-commit-fraud-law-1307-articles.json"},
  {key:"anti-narcotics-law-1367",url:"docs/legal-content/anti-narcotics-law-1367-articles.json"},
- {key:"arms-and-ammunition-law-1390",url:"docs/legal-content/arms-and-ammunition-law-1390-articles.json"}
+ {key:"arms-and-ammunition-law-1390",url:"docs/legal-content/arms-and-ammunition-law-1390-articles.json"},
+ {key:"historical:taazirat-book-five-1375",url:"docs/legal-content/taazirat-book-five-1375-historical-articles.json",historical:true},
+ {key:"historical:computer-crimes-law-1388",url:"docs/legal-content/computer-crimes-law-1388-historical-articles.json",historical:true},
+ {key:"historical:anti-narcotics-law-1367",url:"docs/legal-content/anti-narcotics-law-1367-historical-articles.json",historical:true}
 ];
 const $=id=>document.getElementById(id);
 const select=$("criminalLawSelect"),search=$("criminalLawSearch"),article=$("criminalLawArticle"),results=$("criminalLawResults"),status=$("criminalLawStatus");
@@ -26,6 +29,11 @@ function show(rows){
  rows.slice(0,40).forEach(({law,item})=>{
   const card=document.createElement("article");card.className="criminal-law-article";
   const h=document.createElement("h3");h.textContent=law.title+" · ماده "+item.article;
+  if(law.historical){
+   const warning=document.createElement("strong");warning.className="criminal-law-status";warning.textContent="آرشیو تاریخی، نه قانون جاری";
+   const note=document.createElement("p");note.className="criminal-law-consolidation-note";note.textContent="این متن برای سابقه و پژوهش نگهداری شده است. وجود آن در آرشیو به معنی اعتبار یا لازم‌الاجرا بودن نیست.";
+   card.append(warning,note);
+  }
   const body=document.createElement("p");body.textContent=item.text;
   const meta=document.createElement("small");meta.textContent=law.verification;
   card.append(h,body);
@@ -52,7 +60,7 @@ async function load(){
    return {...v,key:d.key};
   }));
   all=laws.flatMap(law=>law.articles.map(item=>({law,item})));
-  status.textContent=laws.map(l=>l.title+": "+l.article_count+" ماده"+(l.coverage?"؛ "+l.coverage.missing_base_numbers.length+" شماره پایه نیازمند بررسی":"")).join(" | ");
+  status.textContent="متن جاری و آرشیو تاریخی جداگانه قابل انتخاب‌اند. آرشیو تاریخی برای استناد به حکم لازم‌الاجرا نیست.";
   const initialLaw=initialParams.get("law"),initialArticle=initialParams.get("article");
   if(initialLaw&&DATA.some(d=>d.key===initialLaw))select.value=initialLaw;
   if(initialArticle){article.value=initialArticle;search.value="";const target=all.filter(x=>(!initialLaw||x.law.key===initialLaw)&&String(x.item.article).replace(/\s+/g,"")===String(initialArticle).replace(/\s+/g,""));if(target.length){show(target);status.textContent="ماده "+initialArticle+" از پیوند جست‌وجوی یکپارچه نمایش داده شد."}else filter()}else filter();
