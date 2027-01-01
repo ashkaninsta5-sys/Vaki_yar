@@ -43,10 +43,10 @@ async function load(){
 }
 search.addEventListener("input",filter);select.addEventListener("change",filter);
 $("criminalLawGo").addEventListener("click",()=>{
- const n=fa(article.value).replace(/[^0-9]/g,"");
+ const n=fa(article.value).replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/\s+/g,"").trim();
  if(!n){status.textContent="شماره ماده را وارد کن.";return}
  const key=select.value;
- const rows=all.filter(x=>(key==="all"||x.law.key===key)&&x.item.article===n);
+ const rows=all.filter(x=>(key==="all"||x.law.key===key)&&String(x.item.article).replace(/\s+/g,"")===n);
  show(rows);status.textContent=rows.length?"ماده "+n+" نمایش داده شد.": "ماده "+n+" در مجموعه انتخاب‌شده پیدا نشد.";
 });
 load();
