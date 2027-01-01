@@ -67,6 +67,48 @@ for (const [key, expectedCount, first, last] of historicalSpecs) {
   console.log(`OK ${key} historical archive: ${data.articles.length} articles; ${repealed} marked repealed`);
 }
 
+// Legal-status regression checks for provisions whose historical text must not leak into current law.
+const taaziratCurrent = JSON.parse(read("docs/legal-content/taazirat-book-five-1375-articles.json"));
+const taaziratHistory = JSON.parse(read("docs/legal-content/taazirat-book-five-1375-historical-articles.json"));
+const taaziratCurrentIds = new Set(taaziratCurrent.articles.map(item => String(item.article)));
+const taaziratHistoryById = new Map(taaziratHistory.articles.map(item => [String(item.article), item]));
+const requiredTaaziratRepeals = ["613", "625", "626", "627", "628", "629", "642", "645", "646", "655", "660", "666", "686", "726", "727", "728"];
+for (const id of requiredTaaziratRepeals) {
+  if (taaziratCurrentIds.has(id)) fail(`Taazirat Article ${id} is repealed but appears in current-law dataset`);
+  if (taaziratHistoryById.get(id)?.consolidation?.status !== "repealed")
+    fail(`Taazirat Article ${id} is not explicitly marked repealed in historical archive`);
+}
+for (const id of ["614", "684"]) {
+  const note = taaziratCurrent.articles.find(item => String(item.article) === id)?.consolidation?.note || "";
+  if (!note.includes("تبصره از این تغییر مستثناست"))
+    fail(`Taazirat Article ${id}: exception for its note is missing`);
+}
+
+const cyberCurrent = JSON.parse(read("docs/legal-content/computer-crimes-law-1388-articles.json"));
+const cyberHistory = JSON.parse(read("docs/legal-content/computer-crimes-law-1388-historical-articles.json"));
+const cyberCurrentIds = new Set(cyberCurrent.articles.map(item => Number(String(item.article))));
+const cyberHistoryById = new Map(cyberHistory.articles.map(item => [Number(String(item.article)), item]));
+for (let id = 756; id <= 779; id++) {
+  if (cyberCurrentIds.has(id)) fail(`Computer Crimes Article ${id} is repealed but appears in current-law dataset`);
+  if (cyberHistoryById.get(id)?.consolidation?.status !== "repealed")
+    fail(`Computer Crimes Article ${id} is not explicitly marked repealed in historical archive`);
+}
+
+// Python dictionaries silently overwrite duplicate keys; reject that risk in legal annotations.
+const importer = read("scripts/import-criminal-laws.py");
+const mapStart = importer.indexOf("            consolidation = {");
+const mapEnd = importer.indexOf("            for item in articles:", mapStart);
+if (mapStart < 0 || mapEnd < 0) fail("Could not locate Taazirat consolidation map for duplicate-key audit");
+else {
+  const mapText = importer.slice(mapStart, mapEnd);
+  const keys = [...mapText.matchAll(/^                "([^"]+)": {/gm)].map(match => match[1]);
+  const seen = new Set();
+  for (const key of keys) {
+    if (seen.has(key)) fail(`Duplicate Taazirat consolidation key: ${key}`);
+    seen.add(key);
+  }
+}
+
 const page = read("criminal-laws.html");
 const pageScript = read("criminal-laws.js");
 const app = read("app.js");
