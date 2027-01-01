@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0b1220"/>
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="#14243a" stroke="#d7b778" stroke-width="8"/>
+  <path d="M256 84v54m-90 18h180M166 156l-54 142h108l-54-142Zm180 0-54 142h108l-54-142ZM166 156h180M96 324h320" fill="none" stroke="#f0d7a4" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="256" y="438" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="82" font-weight="700" fill="#f0d7a4">و</text>
+</svg>
