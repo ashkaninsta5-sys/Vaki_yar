@@ -79,26 +79,26 @@ def parse_articles(html: str):
     if not headings:
         # Some authoritative text mirrors publish article headings as paragraph text rather than h-tags.
         # Parse line-oriented article labels without confusing cross-references inside article bodies.
-        lines = [clean(line) for line in soup.get_text("\\n").splitlines()]
+        lines = [clean(line) for line in soup.get_text("\n").splitlines()]
         parsed_articles = []
         current_label = None
         current_number = None
         current_chunks = []
-        article_line = re.compile(r"^ماده\\s*([0-9۰-۹٠-٩]+(?:\\s*مکرر)?)\\s*(?:[ـ\\-–—:：]\\s*)?(.*)$")
+        article_line = re.compile(r"^ماده\s*([0-9۰-۹٠-٩]+(?:\s*مکرر)?)\s*(?:[ـ\-–—:：]\s*)?(.*)$")
         for line in lines:
             if not line:
                 continue
             match = article_line.match(line.translate(DIGITS))
             if match:
                 if current_number and current_chunks:
-                    parsed_articles.append({"article": current_number, "heading": current_label, "text": "\\n".join(current_chunks).strip()})
+                    parsed_articles.append({"article": current_number, "heading": current_label, "text": "\n".join(current_chunks).strip()})
                 current_number = match.group(1).replace(" ", "")
                 current_label = line
                 current_chunks = [match.group(2).strip()] if match.group(2).strip() else []
             elif current_number:
                 current_chunks.append(line)
         if current_number and current_chunks:
-            parsed_articles.append({"article": current_number, "heading": current_label, "text": "\\n".join(current_chunks).strip()})
+            parsed_articles.append({"article": current_number, "heading": current_label, "text": "\n".join(current_chunks).strip()})
         unique_lines = {}
         for item in parsed_articles:
             if item["article"] not in unique_lines or len(item["text"]) > len(unique_lines[item["article"]]["text"]):
