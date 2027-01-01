@@ -560,6 +560,97 @@
       "relationType": "historical_or_analogous",
       "basis": "رأی ۶۳۵ به مواد ۶۵۱ تا ۶۵۴ تعزیرات وقت درباره شروع به سرقت اشاره دارد.",
       "note": "این ارجاع تاریخی است؛ برای اعمال امروز باید متن جاری مواد و اصلاحات بعدی بررسی شود."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "428",
+      "precedent": {
+        "number": "743",
+        "date": "۱۳۹۴/۰۸/۰۵",
+        "title": "رأی وحدت رویه شماره ۷۴۳",
+        "path": "docs/legal-content/unity-precedents/narcotics-crimes-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۴۲۸ قانون آیین دادرسی کیفری از مبانی صریح رأی درباره قابلیت فرجام‌خواهی احکام اعدام در جرایم مواد مخدر است.",
+      "note": "رأی پس از نسخ ماده ۳۲ قانون مبارزه با مواد مخدر، امکان فرجام‌خواهی را در چارچوب مقررات عمومی آیین دادرسی کیفری بررسی می‌کند."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "570",
+      "precedent": {
+        "number": "743",
+        "date": "۱۳۹۴/۰۸/۰۵",
+        "title": "رأی وحدت رویه شماره ۷۴۳",
+        "path": "docs/legal-content/unity-precedents/narcotics-crimes-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۵۷۰ از مبانی صریح رأی ۷۴۳ در بحث نسخ مقررات سابق آیین دادرسی کیفری است.",
+      "note": "برای تعیین اثر نسخ ماده ۳۲ قانون مبارزه با مواد مخدر و مقررات سابق فرجام‌خواهی، تاریخ صدور حکم و مقررات انتقالی باید لحاظ شود."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "311",
+      "precedent": {
+        "number": "863",
+        "date": "۱۴۰۴/۰۳/۲۰",
+        "title": "رأی وحدت رویه شماره ۸۶۳",
+        "path": "docs/legal-content/unity-precedents/military-crimes-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۳۱۱ از مبانی صریح رأی درباره مرجع صالح در مشارکت یا معاونت نظامی با متهم غیرنظامی است.",
+      "note": "رأی بر وحدت مرجع رسیدگی به شرکا و معاونان جرم واحد تأکید دارد؛ استثناهای قانونی، از جمله مقررات خاص اطفال و نوجوانان، محفوظ است."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "312",
+      "precedent": {
+        "number": "863",
+        "date": "۱۴۰۴/۰۳/۲۰",
+        "title": "رأی وحدت رویه شماره ۸۶۳",
+        "path": "docs/legal-content/unity-precedents/military-crimes-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۳۱۲ از مبانی صریح رأی درباره مرجع صالح در مشارکت یا معاونت نظامی با متهم غیرنظامی است.",
+      "note": "برای تشخیص مرجع واحد رسیدگی باید وحدت جرم و رابطه مشارکت یا معاونت احراز شود و استثناهای قانونی جداگانه بررسی گردد."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "130",
+      "precedent": {
+        "number": "862",
+        "date": "۱۴۰۴/۰۲/۲۳",
+        "title": "رأی وحدت رویه شماره ۸۶۲",
+        "path": "docs/legal-content/unity-precedents/narcotics-crimes-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "تبصره ۱ ماده ۱۳۰ قانون مجازات اسلامی از مبانی صریح رأی درباره مفهوم اجیر کردن یا به خدمت گماردن اشخاص در ماده ۱۸ قانون مبارزه با مواد مخدر است.",
+      "note": "رأی تحقق عنوان مورد بحث را منوط به دخالت بیش از یک نفر می‌داند؛ انطباق با سایر عناصر و عنوان خاص قانون مبارزه با مواد مخدر ضروری است."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "120",
+      "precedent": {
+        "number": "862",
+        "date": "۱۴۰۴/۰۲/۲۳",
+        "title": "رأی وحدت رویه شماره ۸۶۲",
+        "path": "docs/legal-content/unity-precedents/narcotics-crimes-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۱۲۰ قانون مجازات اسلامی از مبانی صریح رأی ۸۶۲ است.",
+      "note": "قاعده در حدود موضوع رأی و با توجه به اصل تفسیر مضیق قوانین کیفری و تردید در تحقق عنوان مجرمانه بررسی شود."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "2",
+      "precedent": {
+        "number": "867",
+        "date": "۱۴۰۴/۰۵/۲۸",
+        "title": "رأی وحدت رویه شماره ۸۶۷",
+        "path": "docs/legal-content/unity-precedents/military-crimes-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۲ قانون مجازات اسلامی و اصل قانونی بودن جرم و مجازات از مبانی صریح رأی درباره تیراندازی سهوی نظامی است.",
+      "note": "رأی ناظر به فرض خاص تیراندازی سهوی مورد اختلاف شعب است؛ عمد یا تحقق عنوان کیفری مستقل دیگر باید جداگانه احراز شود. مسئولیت مدنی منتفی نیست."
     }
   ]
 }
