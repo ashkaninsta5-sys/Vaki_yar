@@ -8,7 +8,7 @@ permissions:
   pages: write
   id-token: write
 concurrency:
-  group: pages-criminal-library
+  group: pages-criminal-library-v2
   cancel-in-progress: true
 jobs:
   build:
