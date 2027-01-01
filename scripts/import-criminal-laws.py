@@ -250,6 +250,7 @@ def main():
                 }
             ]
 
+        if spec["key"] == "electronic-evidence-regulation-1393":
             # Keep only the 48 numbered provisions of the regulation; exclude navigation and incidental references.
             articles = [
                 item for item in articles
