@@ -64,7 +64,7 @@ SOURCES = [
     {
         "key": "anti-corruption-fraud-law-1367",
         "name": "قانون تشدید مجازات مرتکبین ارتشاء، اختلاس و کلاهبرداری مصوب ۱۳۶۷",
-        "url": "https://qavanin.ir/Law/PrintText/?IDS=10842884964381905461&font=",
+        "url": "https://www.ekhtebar.ir/قانون-تشدید-مجازات-مرتکبین-ارتشاء،-اختلاس-و-کلاهبرداری/",
         "minimum": 8,
         "start_number": 1,
         "max_number": 8,
