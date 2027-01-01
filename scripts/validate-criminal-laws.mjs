@@ -43,6 +43,30 @@ for (const [key, expectedCount, first, last] of specs) {
   console.log(`OK ${key}: ${data.articles.length} articles; missing base numbers: ${data.coverage.missing_base_numbers.length}`);
 }
 
+const historicalSpecs = [
+  ["taazirat-book-five-1375", 233, 498, 730],
+  ["computer-crimes-law-1388", 55, 729, 783],
+];
+for (const [key, expectedCount, first, last] of historicalSpecs) {
+  const file = `docs/legal-content/${key}-historical-articles.json`;
+  let data;
+  try { data = JSON.parse(read(file)); }
+  catch (error) { fail(`${file}: ${error.message}`); continue; }
+  if (data.status !== "historical_source_text_includes_repealed_provisions_not_current_law")
+    fail(`${key}: historical archive is not clearly marked as non-current`);
+  if (!Array.isArray(data.articles) || data.articles.length !== expectedCount)
+    fail(`${key}: expected ${expectedCount} historical articles`);
+  const ids = (data.articles || []).map(item => Number(String(item.article).replace(/[^0-9]/g, "")));
+  for (let n = first; n <= last; n++) {
+    if (!ids.includes(n)) fail(`${key}: historical archive missing article ${n}`);
+  }
+  if ((data.articles || []).some(item => !String(item.text || "").trim()))
+    fail(`${key}: historical archive contains an empty article body`);
+  const repealed = (data.articles || []).filter(item => item?.consolidation?.status === "repealed").length;
+  if (!repealed) fail(`${key}: historical archive contains no explicitly marked repealed provisions`);
+  console.log(`OK ${key} historical archive: ${data.articles.length} articles; ${repealed} marked repealed`);
+}
+
 const page = read("criminal-laws.html");
 const pageScript = read("criminal-laws.js");
 const app = read("app.js");
