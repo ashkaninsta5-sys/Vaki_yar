@@ -287,12 +287,29 @@ def main():
                 and 1 <= int(item["article"].translate(DIGITS)) <= 48
             ]
         if spec["key"] == "arms-and-ammunition-law-1390":
-            # Apply the 1403/12/22 amendment (approved by Guardian Council 1404/01/20)
-            # to the 1390 base text. The original final three articles are renumbered 26-28.
-            by_number = {item["article"].translate(DIGITS).strip(): dict(item) for item in articles}
+            # Some public mirrors intermittently return a partial HTML response with HTTP 200.
+            # Retry parsing before failing closed; never substitute guessed or partial base text.
             required = {str(n) for n in range(1, 22)}
+            by_number = {item["article"].translate(DIGITS).strip(): dict(item) for item in articles}
+            for retry in range(3):
+                if required.issubset(by_number):
+                    break
+                print(
+                    "arms-and-ammunition-law-1390: incomplete source response; "
+                    f"parsed={sorted(by_number)}; refetching ({retry + 1}/3)",
+                    flush=True,
+                )
+                time.sleep(2 ** retry)
+                retry_response = get_with_retry(session, spec["url"], timeout=45)
+                retry_response.encoding = "utf-8"
+                retry_articles = parse_articles(retry_response.text)
+                by_number = {item["article"].translate(DIGITS).strip(): dict(item) for item in retry_articles}
             if not required.issubset(by_number):
-                raise RuntimeError("arms-and-ammunition-law-1390: base text missing article numbers")
+                missing = sorted(required - set(by_number), key=int)
+                raise RuntimeError(
+                    "arms-and-ammunition-law-1390: base text missing article numbers "
+                    + ", ".join(missing)
+                )
             articles = [by_number[str(n)] for n in range(1, 19)]
             articles.extend([
                 {"article":"19","heading":"ماده ۱۹ (الحاقی ۱۴۰۳/۱۲/۲۲)","text":"وسیله نقلیه حامل سلاح غیرمجاز بیش از یک قبضه انواع سلاح گرم جنگی یا قطعات مؤثر از چند قبضه یا بیش از صد تیر انواع مهمات آن یا بیش از یک قبضه نارنجک جنگی و موشک آر.پی.جی یا بیش از یک قبضه انواع سلاح شکاری یا بیش از چهارصد فشنگ آن یا هر میزان مواد میکروبی یا رادیواکتیو یا منفجره نظامی، بیش از دویست کیلوگرم مواد ناریه یا مواد منفجره غیرنظامی یا گازهای بیهوش‌کننده، بیش از صد کیلوگرم گازهای بی‌حس‌کننده، بیش از چهارصد کیلوگرم مواد محترقه، بیش از پانصد کیلوگرم گازهای اشک‌آور، بیش از یک‌هزار کیلوگرم مواد شیمیایی موضوع این قانون یا بیش از صد دستگاه شوک‌دهنده‌ها به نفع دولت ضبط می‌شود."},
