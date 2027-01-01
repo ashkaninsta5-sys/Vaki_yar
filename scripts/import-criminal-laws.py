@@ -113,7 +113,7 @@ def normalize_article_number(value: str) -> str:
     value = value.translate(DIGITS).replace(" ", "")
     return ORDINAL_ARTICLES.get(value, value)
 
-HEAD_RE = re.compile(r"^\s*ماده\s*([0-9۰-۹٠-٩]+|اول|دوم|سوم)(?:\s*مکرر)?", re.I)
+HEAD_RE = re.compile(r"^\s*ماده\s*([0-9۰-۹٠-٩]+|اول|دوم|سوم)(?:\s*(مکرر))?", re.I)
 
 def clean(text: str) -> str:
     text = text.replace("\xa0", " ")
@@ -154,7 +154,7 @@ def parse_articles(html: str):
     current_number = None
     current_chunks = []
     article_line = re.compile(
-        r"^ماده\s*([0-9۰-۹٠-٩]+|اول|دوم|سوم)(?:\s*مکرر)?\s*(?:[ـ\-–—:：]\s*)?(.*)$"
+        r"^ماده\s*([0-9۰-۹٠-٩]+|اول|دوم|سوم)(?:\s*(مکرر))?\s*(?:[ـ\-–—:：]\s*)?(.*)$"
     )
     for line in lines:
         if not line:
