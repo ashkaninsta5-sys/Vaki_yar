@@ -1,0 +1,53 @@
+(() => {
+"use strict";
+const DATA=[
+ {key:"islamic-penal-code-1392",url:"docs/legal-content/islamic-penal-code-1392-articles.json"},
+ {key:"taazirat-book-five-1375",url:"docs/legal-content/taazirat-book-five-1375-articles.json"},
+ {key:"criminal-procedure-code-1392",url:"docs/legal-content/criminal-procedure-code-1392-articles.json"}
+];
+const $=id=>document.getElementById(id);
+const select=$("criminalLawSelect"),search=$("criminalLawSearch"),article=$("criminalLawArticle"),results=$("criminalLawResults"),status=$("criminalLawStatus");
+let laws=[],all=[];
+const fa=s=>String(s??"").replace(/[۰-۹]/g,d=>"۰۱۲۳۴۵۶۷۸۹".indexOf(d));
+const norm=s=>String(s??"").toLocaleLowerCase("fa").replace(/[يى]/g,"ی").replace(/ك/g,"ک").trim();
+function show(rows){
+ results.replaceChildren();
+ if(!rows.length){results.textContent="ماده‌ای با این جست‌وجو پیدا نشد.";return}
+ const frag=document.createDocumentFragment();
+ rows.slice(0,40).forEach(({law,item})=>{
+  const card=document.createElement("article");card.className="criminal-law-article";
+  const h=document.createElement("h3");h.textContent=law.title+" · ماده "+item.article;
+  const body=document.createElement("p");body.textContent=item.text;
+  const meta=document.createElement("small");meta.textContent=law.verification;
+  card.append(h,body,meta);frag.append(card);
+ });
+ results.append(frag);
+ if(rows.length>40){const more=document.createElement("p");more.className="doc-meta";more.textContent="۴۰ نتیجه نخست از "+rows.length+" نتیجه نمایش داده شد. عبارت جست‌وجو را دقیق‌تر کن.";results.append(more)}
+}
+function filter(){
+ const q=norm(search.value),key=select.value;
+ const rows=all.filter(x=>(key==="all"||x.law.key===key)&&(!q||norm(x.item.article+" "+x.item.heading+" "+x.item.text).includes(q)));
+ show(rows);status.textContent=rows.length+" ماده/نتیجه از متن داخلی قوانین";
+}
+async function load(){
+ try{
+  laws=await Promise.all(DATA.map(async d=>{
+   const r=await fetch(d.url,{cache:"no-store"});if(!r.ok)throw new Error("بارگذاری "+d.key+" ناموفق بود");
+   const v=await r.json();if(!Array.isArray(v.articles)||!v.articles.length)throw new Error("مجموعه مواد خالی است: "+d.key);
+   return {...v,key:d.key};
+  }));
+  all=laws.flatMap(law=>law.articles.map(item=>({law,item})));
+  status.textContent=laws.map(l=>l.title+": "+l.article_count+" ماده").join(" | ");
+  filter();
+ }catch(e){status.textContent="بارگذاری متن کامل ناموفق بود: "+e.message+"؛ اتصال اینترنت را بررسی و صفحه را تازه‌سازی کن."}
+}
+search.addEventListener("input",filter);select.addEventListener("change",filter);
+$("criminalLawGo").addEventListener("click",()=>{
+ const n=fa(article.value).replace(/[^0-9]/g,"");
+ if(!n){status.textContent="شماره ماده را وارد کن.";return}
+ const key=select.value;
+ const rows=all.filter(x=>(key==="all"||x.law.key===key)&&x.item.article===n);
+ show(rows);status.textContent=rows.length?"ماده "+n+" نمایش داده شد.": "ماده "+n+" در مجموعه انتخاب‌شده پیدا نشد.";
+});
+load();
+})();
