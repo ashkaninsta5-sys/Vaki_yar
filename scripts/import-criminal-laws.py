@@ -99,6 +99,31 @@ def main():
         response.raise_for_status()
         response.encoding = "utf-8"
         articles = parse_articles(response.text)
+        if spec["key"] == "taazirat-book-five-1375":
+            consolidation = {
+                "613": {
+                    "status": "repealed",
+                    "status_label": "منسوخ",
+                    "effective_date": "۱۳۹۹/۰۲/۲۳",
+                    "note": "ماده ۶۱۳ به موجب ماده ۱۵ قانون کاهش مجازات حبس تعزیری نسخ شده است؛ متن منبع فقط برای تاریخچه نگهداری می‌شود."
+                },
+                "614": {
+                    "status": "amended",
+                    "status_label": "اصلاح‌شده",
+                    "effective_date": "۱۳۹۹/۰۲/۲۳",
+                    "note": "به موجب بند الف ماده ۱ قانون کاهش مجازات حبس تعزیری، حبس صدر ماده به حبس درجه شش تبدیل شده است؛ تبصره از این تغییر مستثناست."
+                },
+                "621": {
+                    "status": "amended_with_repealed_paragraph",
+                    "status_label": "اصلاح‌شده؛ تبصره منسوخ",
+                    "effective_date": "۱۳۹۹/۰۲/۲۳",
+                    "note": "صدر ماده به موجب بند ب ماده ۱ اصلاح شده؛ تبصره سابق به موجب بند پ همان ماده نسخ و شروع به جرم تابع ماده ۱۲۲ قانون مجازات اسلامی است."
+                }
+            }
+            for item in articles:
+                item_number = item["article"].translate(DIGITS)
+                if item_number in consolidation:
+                    item["consolidation"] = consolidation[item_number]
         if len(articles) < spec["minimum"]:
             raise RuntimeError(f'{spec["key"]}: parsed only {len(articles)} articles; expected at least {spec["minimum"]}.')
         nums = [int(re.match(r"\d+", a["article"].translate(DIGITS)).group()) for a in articles]
