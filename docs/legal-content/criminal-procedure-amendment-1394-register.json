@@ -1,0 +1,248 @@
+{
+  "title": "دفتر ثبت ساختاری اصلاحیه قانون آیین دادرسی کیفری ۱۳۹۴",
+  "base_law": {
+    "name": "قانون آیین دادرسی کیفری",
+    "adoption_date": "1392/12/04"
+  },
+  "amendment": {
+    "name": "قانون اصلاح قانون آیین دادرسی کیفری",
+    "adoption_date": "1394/03/24",
+    "approval_date": "1394/03/27",
+    "majlis_letter": {
+      "number": "22292/500",
+      "date": "1394/04/01"
+    },
+    "presidential_notification": {
+      "number": "45313",
+      "date": "1394/04/10"
+    },
+    "effective_date": "1394/04/01",
+    "articles_count": 38,
+    "target_base_provisions_count": 37
+  },
+  "mappings": [
+    {
+      "amendment_article": "1",
+      "target": "ماده 7",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "2",
+      "target": "تبصره 2 ماده 13",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "3",
+      "target": "بند ب ماده 29",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "4",
+      "target": "تبصره ماده 48",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "5",
+      "target": "ماده 66 و تبصره 1؛ ابقای تبصره‌های 2 و 3 و الحاق تبصره 4",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "6",
+      "target": "ماده 80",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "7",
+      "target": "ماده 85",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "8",
+      "target": "ماده 92",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "9",
+      "target": "ماده 98",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "10",
+      "target": "ماده 102 و تبصره 1",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "11",
+      "target": "تبصره ماده 145",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "12",
+      "target": "ماده 151",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "13",
+      "target": "ماده 159",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "14",
+      "target": "تبصره 1 ماده 190",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "15",
+      "target": "ماده 236",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "16",
+      "target": "بند الف ماده 237",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "17",
+      "target": "ماده 286",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "18",
+      "target": "ماده 293",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "19",
+      "target": "ماده 296",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "20",
+      "target": "ماده 297",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "21",
+      "target": "ماده 298",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "22",
+      "target": "بندهای پ و ت ماده 302",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "23",
+      "target": "ماده 306",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "24",
+      "target": "ماده 307",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "25",
+      "target": "ماده 315",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "26",
+      "target": "ماده 342",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "27",
+      "target": "ماده 404 و تبصره آن",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "28",
+      "target": "ماده 425",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "29",
+      "target": "ماده 426",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "30",
+      "target": "ماده 428",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "31",
+      "target": "بند ث ماده 450",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "32",
+      "target": "ماده 463",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "33",
+      "target": "بند پ ماده 470",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "34",
+      "target": "تبصره ماده 478",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "35",
+      "target": "ماده 484",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "36",
+      "target": "تبصره ماده 552",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    },
+    {
+      "amendment_article": "37",
+      "target": "ماده 559 و تبصره آن",
+      "verification_status": "secondary_text_reconciled_official_gazette_check_pending"
+    }
+  ],
+  "final_clause": {
+    "amendment_article": "38",
+    "effect": "effective_date_clause_only",
+    "effective_date": "1394/04/01"
+  },
+  "excluded_false_matches": [
+    {
+      "base_provision": "ماده 125",
+      "reason": "در متن ۳۸ ماده اصلاحیه تغییر داده نشده است."
+    },
+    {
+      "base_provision": "ماده 150",
+      "reason": "در متن ۳۸ ماده اصلاحیه تغییر داده نشده است."
+    },
+    {
+      "base_provision": "ماده 332",
+      "reason": "در متن ۳۸ ماده اصلاحیه تغییر داده نشده است."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://iranprisons.ir/قانون-اصلاحیه-آیین-دادرسی-کیفری/",
+      "classification": "secondary_republication_of_legislative_text",
+      "used_for": "full text and article-by-article mapping"
+    },
+    {
+      "url": "https://www.ekhtebar.ir/قانون-اصلاح-قانون-آیین-دادرسی-کیفری-مصوب/",
+      "classification": "secondary_republication",
+      "used_for": "cross-check"
+    }
+  ],
+  "status": "official_gazette_reconciliation_required",
+  "notes": [
+    "۳۷ ماده اصلاحیه به ۳۷ موضع قانون اصلی نگاشت شده‌اند؛ ماده ۳۸ صرفاً تاریخ اجرا را تعیین می‌کند.",
+    "این فایل دفتر ثبت و فراداده است و متن مواد قانون اصلی یا متن تلفیقی را جایگزین نمی‌کند.",
+    "مشخصات انتشار روزنامه رسمی تا دریافت تصویر یا PDF رسمی مستقل، تأییدنشده باقی می‌ماند.",
+    "فهرست‌هایی که مواد ۱۲۵، ۱۵۰ و ۳۳۲ را به‌جای ۱۴۵، ۱۵۱ و ۳۴۲ ذکر می‌کنند، با متن کامل اصلاحیه مقابله و رد شدند."
+  ]
+}
