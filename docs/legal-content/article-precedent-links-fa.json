@@ -198,19 +198,6 @@
       "note": "موضوع رأی با کلاهبرداری رایانه‌ای موضوع رأی ۷۲۹ متفاوت است؛ معیار محل وقوع جرم باید در فرض رأی احراز شود."
     },
     {
-      "lawKey": "computer-crimes-law-1388",
-      "article": "29",
-      "precedent": {
-        "number": "729",
-        "date": "۱۳۹۱/۱۲/۰۱",
-        "title": "رأی وحدت رویه شماره 729",
-        "path": "docs/legal-content/unity-precedents/electronic-evidence-and-cybercrime-unity-precedents-fa.md"
-      },
-      "relationType": "historical_or_analogous",
-      "basis": "رأی ۷۲۹ صریحاً به ماده ۲۹ قانون جرایم رایانه‌ای وقت استناد کرده است.",
-      "note": "این ماده مبنای تاریخی رأی است و نباید به‌عنوان ماده جاری معرفی شود؛ برای پرونده کنونی مقررات فعلی صلاحیت، به‌ویژه ماده ۳۱۰ آیین دادرسی کیفری، جداگانه بررسی شود."
-    },
-    {
       "lawKey": "criminal-procedure-code-1392",
       "article": "310",
       "precedent": {
@@ -222,19 +209,6 @@
       "relationType": "interpretive",
       "basis": "در پرونده موضوع رأی ۷۲۹ باید مقررات فعلی صلاحیت محلی از جمله ماده ۳۱۰ بررسی شود.",
       "note": "این پیوند تطبیقی و تفسیری است، نه استناد مستقیم رأی ۷۲۹ به ماده ۳۱۰ که پس از صدور آن تصویب شده است."
-    },
-    {
-      "lawKey": "taazirat-book-five-1375",
-      "article": "650",
-      "precedent": {
-        "number": "835",
-        "date": "۱۴۰۲/۰۶/۲۸",
-        "title": "رأی وحدت رویه شماره 835",
-        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
-      },
-      "relationType": "direct",
-      "basis": "ماده ۶۵۰ مبنای صریح رأی درباره شهادت دروغ در تحقیقات مقدماتی دادسراست.",
-      "note": "رأی شمول عنوان شهادت دروغ را به تحقیقات مقدماتی دادسرا تسری می‌دهد."
     },
     {
       "lawKey": "islamic-penal-code-1392",
@@ -586,19 +560,6 @@
       "relationType": "historical_or_analogous",
       "basis": "رأی ۶۳۵ به مواد ۶۵۱ تا ۶۵۴ تعزیرات وقت درباره شروع به سرقت اشاره دارد.",
       "note": "این ارجاع تاریخی است؛ برای اعمال امروز باید متن جاری مواد و اصلاحات بعدی بررسی شود."
-    },
-    {
-      "lawKey": "taazirat-book-five-1375",
-      "article": "650",
-      "precedent": {
-        "number": "835",
-        "date": "۱۴۰۲/۰۶/۲۸",
-        "title": "رأی وحدت رویه شماره 835",
-        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
-      },
-      "relationType": "direct",
-      "basis": "ماده ۶۵۰ کتاب پنجم تعزیرات مبنای صریح رأی درباره شهادت دروغ است.",
-      "note": "رأی شمول ماده را به شهادت دروغ در تحقیقات مقدماتی دادسرا تسری می‌دهد."
     }
   ]
 }
