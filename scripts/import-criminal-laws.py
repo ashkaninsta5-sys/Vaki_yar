@@ -105,59 +105,65 @@ def heading_article(tag: Tag):
 
 def parse_articles(html: str):
     soup = BeautifulSoup(html, "html.parser")
-    # Prefer the article-bearing main content to avoid navigation/menu headings.
-    main = soup
-    headings = []
-    for h in main.find_all(["h1", "h2", "h3", "h4", "h5", "h6"]):
-        parsed = heading_article(h)
-        if parsed:
-            headings.append((h, parsed))
-    if not headings:
-        # Some authoritative text mirrors publish article headings as paragraph text rather than h-tags.
-        # Parse line-oriented article labels without confusing cross-references inside article bodies.
-        lines = [clean(line) for line in soup.get_text("\n").splitlines()]
-        parsed_articles = []
-        current_label = None
-        current_number = None
-        current_chunks = []
-        article_line = re.compile(r"^ماده\s*([0-9۰-۹٠-٩]+(?:\s*مکرر)?)\s*(?:[ـ\-–—:：]\s*)?(.*)$")
-        for line in lines:
-            if not line:
-                continue
-            match = article_line.match(line.translate(DIGITS))
-            if match:
-                if current_number and current_chunks:
-                    parsed_articles.append({"article": current_number, "heading": current_label, "text": "\n".join(current_chunks).strip()})
-                current_number = match.group(1).replace(" ", "")
-                current_label = line
-                current_chunks = [match.group(2).strip()] if match.group(2).strip() else []
-            elif current_number:
-                current_chunks.append(line)
-        if current_number and current_chunks:
-            parsed_articles.append({"article": current_number, "heading": current_label, "text": "\n".join(current_chunks).strip()})
-        unique_lines = {}
-        for item in parsed_articles:
-            if item["article"] not in unique_lines or len(item["text"]) > len(unique_lines[item["article"]]["text"]):
-                unique_lines[item["article"]] = item
-        return list(unique_lines.values())
-    articles = []
-    for i, (heading, (label, number)) in enumerate(headings):
+
+    # Parse article headings from semantic heading tags where available.
+    heading_articles = []
+    for heading in soup.find_all(["h1", "h2", "h3", "h4", "h5", "h6"]):
+        parsed = heading_article(heading)
+        if not parsed:
+            continue
+        label, number = parsed
         chunks = []
         for node in heading.next_elements:
             if node is heading:
                 continue
-            if isinstance(node, Tag) and node.name in {"h1","h2","h3","h4","h5","h6"}:
+            if isinstance(node, Tag) and node.name in {"h1", "h2", "h3", "h4", "h5", "h6"}:
                 break
-            if isinstance(node, Tag) and node.name in {"p","li","blockquote","td"}:
+            if isinstance(node, Tag) and node.name in {"p", "li", "blockquote", "td"}:
                 value = clean(node.get_text(" ", strip=True))
                 if value and (not chunks or chunks[-1] != value):
                     chunks.append(value)
-        body = "\n".join(chunks).strip()
+        body = "\\n".join(chunks).strip()
         if body:
-            articles.append({"article": number, "heading": label, "text": body})
-    # Deduplicate repeated anchors/headings while preserving the first substantive body.
+            heading_articles.append({"article": number, "heading": label, "text": body})
+
+    # Also parse line-oriented article labels. Some pages mix heading tags with
+    # ordinary paragraphs, so this pass must run even when some h-tags exist.
+    lines = [clean(line) for line in soup.get_text("\\n").splitlines()]
+    line_articles = []
+    current_label = None
+    current_number = None
+    current_chunks = []
+    article_line = re.compile(
+        r"^ماده\\s*([0-9۰-۹٠-٩]+(?:\\s*مکرر)?)\\s*(?:[ـ\\-–—:：]\\s*)?(.*)$"
+    )
+    for line in lines:
+        if not line:
+            continue
+        match = article_line.match(line.translate(DIGITS))
+        if match:
+            if current_number and current_chunks:
+                line_articles.append({
+                    "article": current_number,
+                    "heading": current_label,
+                    "text": "\\n".join(current_chunks).strip()
+                })
+            current_number = match.group(1).replace(" ", "")
+            current_label = line
+            current_chunks = [match.group(2).strip()] if match.group(2).strip() else []
+        elif current_number:
+            current_chunks.append(line)
+    if current_number and current_chunks:
+        line_articles.append({
+            "article": current_number,
+            "heading": current_label,
+            "text": "\\n".join(current_chunks).strip()
+        })
+
+    # Merge both extraction strategies and retain the most complete text for
+    # each article. Anchored line matching avoids cross-references in body text.
     unique = {}
-    for item in articles:
+    for item in heading_articles + line_articles:
         key = item["article"]
         if key not in unique or len(item["text"]) > len(unique[key]["text"]):
             unique[key] = item
