@@ -137,7 +137,8 @@ async function loadRepositoryCatalog(){
    {key:"introducing-nonowned-property-law-1308",url:"docs/legal-content/introducing-nonowned-property-law-1308-articles.json"},
    {key:"collusion-to-commit-fraud-law-1307",url:"docs/legal-content/collusion-to-commit-fraud-law-1307-articles.json"},
    {key:"anti-narcotics-law-1367",url:"docs/legal-content/anti-narcotics-law-1367-articles.json"},
-   {key:"arms-and-ammunition-law-1390",url:"docs/legal-content/arms-and-ammunition-law-1390-articles.json"}
+   {key:"arms-and-ammunition-law-1390",url:"docs/legal-content/arms-and-ammunition-law-1390-articles.json"},
+   {key:"cheque-issuance-law-1355",url:"docs/legal-content/cheque-issuance-law-1355-articles.json"}
   ];
   const criminalSets=await Promise.all(criminalSources.map(async source=>{
    const response=await fetch(source.url,{cache:"no-cache"});

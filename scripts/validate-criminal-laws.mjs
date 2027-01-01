@@ -15,6 +15,7 @@ const specs = [
   ["collusion-to-commit-fraud-law-1307", 2, "1", "2"],
   ["anti-narcotics-law-1367", 44, "1", "46"],
   ["arms-and-ammunition-law-1390", 28, "1", "28"],
+  ["cheque-issuance-law-1355", 26, "1", "25"],
 ];
 const fail = message => { console.error("CRIMINAL LAW VALIDATION FAILED: " + message); process.exitCode = 1; };
 const read = file => fs.readFileSync(path.join(root, file), "utf8");
@@ -108,6 +109,17 @@ for (let id = 756; id <= 779; id++) {
     fail(`Computer Crimes Article ${id} is not explicitly marked repealed in historical archive`);
 }
 
+
+const cheque = JSON.parse(read("docs/legal-content/cheque-issuance-law-1355-articles.json"));
+const chequeById = new Map(cheque.articles.map(item => [String(item.article).replace(/\\s/g, ""), item]));
+for (const id of ["1", "4", "5", "6", "7", "21", "21مکرر", "23", "24", "25"]) {
+  if (!chequeById.has(id)) fail(`Cheque Law dataset is missing Article ${id}`);
+  if (!chequeById.get(id).consolidation) fail(`Cheque Law Article ${id} is missing amendment metadata`);
+}
+if (!read("criminal-laws.html").includes('value="cheque-issuance-law-1355"')) fail("criminal-laws.html has no cheque law selector option");
+if (!read("criminal-laws.js").includes('key:"cheque-issuance-law-1355"')) fail("criminal-laws.js does not load the cheque law");
+if (!read("app.js").includes('key:"cheque-issuance-law-1355"')) fail("unified repository search does not index the cheque law");
+
 // Python dictionaries silently overwrite duplicate keys; reject that risk in legal annotations.
 const importer = read("scripts/import-criminal-laws.py");
 const mapStart = importer.indexOf("            consolidation = {");
@@ -142,4 +154,4 @@ for (const [key] of specs) {
   if (!app.includes(`key:"${key}"`)) fail(`unified repository search does not index ${key}`);
 }
 if (process.exitCode) process.exit(process.exitCode);
-console.log("All eight criminal-law datasets and all three UI/search entry points passed validation.");
+console.log("All criminal-law datasets and all three UI/search entry points passed validation.");

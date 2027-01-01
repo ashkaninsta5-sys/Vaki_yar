@@ -12,6 +12,7 @@ const DATA=[
  {key:"collusion-to-commit-fraud-law-1307",url:"docs/legal-content/collusion-to-commit-fraud-law-1307-articles.json"},
  {key:"anti-narcotics-law-1367",url:"docs/legal-content/anti-narcotics-law-1367-articles.json"},
  {key:"arms-and-ammunition-law-1390",url:"docs/legal-content/arms-and-ammunition-law-1390-articles.json"},
+ {key:"cheque-issuance-law-1355",url:"docs/legal-content/cheque-issuance-law-1355-articles.json"},
  {key:"historical:taazirat-book-five-1375",url:"docs/legal-content/taazirat-book-five-1375-historical-articles.json",historical:true},
  {key:"historical:computer-crimes-law-1388",url:"docs/legal-content/computer-crimes-law-1388-historical-articles.json",historical:true},
  {key:"historical:anti-narcotics-law-1367",url:"docs/legal-content/anti-narcotics-law-1367-historical-articles.json",historical:true}
