@@ -44,6 +44,15 @@ SOURCES = [
         "verification": "متن قانون جرایم رایانه‌ای با شماره‌گذاری مواد الحاقی کتاب پنجم؛ مواد ۷۵۶ تا ۷۷۹ به موجب ماده ۶۹۸ قانون آیین دادرسی کیفری نسخ شده‌اند. مبالغ جزای نقدی با تصویب‌نامه تعدیل ۱۴۰۳ مقابله شده‌اند؛ تطبیق نهایی با روزنامه رسمی و سامانه ملی قوانین لازم است.",
     },
     {
+        "key": "electronic-evidence-regulation-1393",
+        "name": "آیین‌نامه جمع‌آوری و استنادپذیری ادله الکترونیکی مصوب ۱۳۹۳/۰۵/۱۲",
+        "url": "https://law-ir.ir/law/cat/1726/",
+        "minimum": 48,
+        "start_number": 1,
+        "max_number": 48,
+        "verification": "متن آیین‌نامه مستقل ۴۸ ماده‌ای و ۱۱ تبصره‌ای؛ مصوب ۱۳۹۳/۰۵/۱۲ رئیس قوه قضائیه در اجرای ماده ۵۴ قانون جرایم رایانه‌ای. متن از نسخه منتشرشده در Law-ir وارد شده و برای استناد حرفه‌ای باید با نسخه رسمی مقابله شود.",
+    },
+    {
         "key": "criminal-procedure-code-1392",
         "name": "قانون آیین دادرسی کیفری مصوب ۱۳۹۲",
         "url": "https://haghparvar.ir/laws/criminal-procedure",
@@ -136,6 +145,13 @@ def main():
         response.raise_for_status()
         response.encoding = "utf-8"
         articles = parse_articles(response.text)
+        if spec["key"] == "electronic-evidence-regulation-1393":
+            # Keep only the 48 numbered provisions of the regulation; exclude navigation and incidental references.
+            articles = [
+                item for item in articles
+                if item["article"].translate(DIGITS).isdigit()
+                and 1 <= int(item["article"].translate(DIGITS)) <= 48
+            ]
         if spec["key"] == "computer-crimes-law-1388":
             # 729 and 730 are already part of the continuous Book Five dataset.
             # The source also has a range heading "756 تا 779"; retain the individual article records only.
