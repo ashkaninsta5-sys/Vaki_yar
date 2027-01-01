@@ -107,10 +107,11 @@ function renderRepositoryCatalog(){
   if(Array.isArray(d.relatedPrecedents)&&d.relatedPrecedents.length){
    d.relatedPrecedents.forEach(precedent=>{
     const relation=document.createElement("div");relation.className="doc-meta related-precedent";
-    const label=document.createElement("b");label.textContent="رأی وحدت رویه مرتبط: ";
-    const a=document.createElement("a");a.href="https://github.com/ashkaninsta5-sys/Vaki_yar/blob/main/"+precedent.path;a.target="_blank";a.rel="noopener noreferrer";a.textContent=precedent.title;
+    const label=document.createElement("b");label.textContent="رأی وحدت رویه مرتبط ("+({direct:"استناد مستقیم",interpretive:"تطبیق تفسیری",historical_or_analogous:"ارجاع تاریخی"}[precedent.relationType]||"ارتباط موضوعی")+"): ";
+    const a=document.createElement("a");a.href="https://github.com/ashkaninsta5-sys/Vaki_yar/blob/main/"+precedent.precedent.path;a.target="_blank";a.rel="noopener noreferrer";a.textContent=precedent.precedent.title+"، مورخ "+precedent.precedent.date;
+    const basis=document.createElement("p");basis.textContent=precedent.basis;
     const note=document.createElement("p");note.textContent=precedent.note;
-    relation.append(label,a,note);item.append(relation);
+    relation.append(label,a,basis,note);item.append(relation);
    });
   }
   repositoryResults.append(item);
@@ -148,6 +149,26 @@ async function loadRepositoryCatalog(){
     )?[{title:"رأی وحدت رویه شماره ۷۲۹ مورخ ۱۳۹۱/۱۲/۰۱، درباره صلاحیت محلی در کلاهبرداری مرتبط با رایانه",path:"docs/legal-content/unity-precedents/electronic-evidence-and-cybercrime-unity-precedents-fa.md",note:"رأی ۷۲۹ به ماده ۲۹ قانون جرایم رایانه‌ای سابق مربوط است؛ در پرونده جاری باید مقررات صلاحیت فعلی، از جمله ماده ۳۱۰ آیین دادرسی کیفری، جداگانه بررسی شود."}]:[]
    }));
   }));
+  const precedentResponse=await fetch("docs/legal-content/article-precedent-links-fa.json",{cache:"no-cache"});
+  if(!precedentResponse.ok)throw new Error("بارگذاری پیوند آرای وحدت رویه ناموفق بود");
+  const precedentData=await precedentResponse.json();
+  if(precedentData.version!==1||!Array.isArray(precedentData.links))throw new Error("ساختار پیوند آرای وحدت رویه معتبر نیست");
+  const precedentMap=new Map();
+  precedentData.links.forEach(link=>{
+   if(!link||typeof link.lawKey!=="string"||typeof link.article!=="string"||!link.precedent||typeof link.precedent.number!=="string")return;
+   const key=link.lawKey+"|"+normalizeSearch(link.article).replace(/\\s/g,"");
+   if(!precedentMap.has(key))precedentMap.set(key,[]);
+   precedentMap.get(key).push(link);
+  });
+  criminalSets.forEach((set,index)=>{
+   const lawKey=criminalSources[index].key;
+   set.forEach(article=>{
+    const match=article.path.match(/[?&]article=([^&]+)/);
+    if(!match)return;
+    const number=decodeURIComponent(match[1]);
+    article.relatedPrecedents=precedentMap.get(lawKey+"|"+normalizeSearch(number).replace(/\\s/g,""))||[];
+   });
+  });
   repositoryDocs.push(...criminalSets.flat());
   const categories=[...new Set(repositoryDocs.map(d=>d.category))].sort((a,b)=>a.localeCompare(b,"fa"));
   categories.forEach(c=>{const option=document.createElement("option");option.value=c;option.textContent=c;repositoryCategory.append(option)});
