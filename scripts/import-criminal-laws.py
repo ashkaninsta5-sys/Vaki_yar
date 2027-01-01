@@ -82,7 +82,7 @@ SOURCES = [
     {
         "key": "introducing-nonowned-property-law-1308",
         "name": "قانون مجازات اشخاصی که مال غیر را به عوض مال خود معرفی می‌نمایند مصوب ۱۳۰۸",
-        "url": "https://law-ir.ir/law/cat/307/",
+        "url": "https://www.ekhtebar.ir/قانون-مجازات-اشخاصی-که-مال-غیر-را-به-عوض/",
         "minimum": 3,
         "start_number": 1,
         "max_number": 3,
@@ -90,7 +90,12 @@ SOURCES = [
     },
 ]
 DIGITS = str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩", "01234567890123456789")
-HEAD_RE = re.compile(r"^\s*ماده\s*([0-9۰-۹٠-٩]+(?:\s*مکرر)?)", re.I)
+ORDINAL_ARTICLES = {"اول": "1", "دوم": "2", "سوم": "3"}
+def normalize_article_number(value: str) -> str:
+    value = value.translate(DIGITS).replace(" ", "")
+    return ORDINAL_ARTICLES.get(value, value)
+
+HEAD_RE = re.compile(r"^\s*ماده\s*([0-9۰-۹٠-٩]+|اول|دوم|سوم)(?:\s*مکرر)?", re.I)
 
 def clean(text: str) -> str:
     text = text.replace("\xa0", " ")
@@ -101,7 +106,7 @@ def heading_article(tag: Tag):
     m = HEAD_RE.match(label.translate(DIGITS))
     if not m:
         return None
-    return label, m.group(1).replace(" ", "")
+    return label, normalize_article_number(m.group(1))
 
 def parse_articles(html: str):
     soup = BeautifulSoup(html, "html.parser")
@@ -144,7 +149,7 @@ def parse_articles(html: str):
                     "heading": current_label,
                     "text": "\n".join(current_chunks).strip()
                 })
-            current_number = match.group(1).replace(" ", "")
+            current_number = normalize_article_number(match.group(1))
             current_label = line
             current_chunks = [match.group(2).strip()] if match.group(2).strip() else []
         elif current_number:
