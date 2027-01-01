@@ -8,7 +8,8 @@ const DATA=[
  {key:"criminal-procedure-code-1392",url:"docs/legal-content/criminal-procedure-code-1392-articles.json"},
  {key:"anti-corruption-fraud-law-1367",url:"docs/legal-content/anti-corruption-fraud-law-1367-articles.json"},
  {key:"transfer-of-nonowned-property-law-1308",url:"docs/legal-content/transfer-of-nonowned-property-law-1308-articles.json"},
- {key:"introducing-nonowned-property-law-1308",url:"docs/legal-content/introducing-nonowned-property-law-1308-articles.json"}
+ {key:"introducing-nonowned-property-law-1308",url:"docs/legal-content/introducing-nonowned-property-law-1308-articles.json"},
+ {key:"collusion-to-commit-fraud-law-1307",url:"docs/legal-content/collusion-to-commit-fraud-law-1307-articles.json"}
 ];
 const $=id=>document.getElementById(id);
 const select=$("criminalLawSelect"),search=$("criminalLawSearch"),article=$("criminalLawArticle"),results=$("criminalLawResults"),status=$("criminalLawStatus");
