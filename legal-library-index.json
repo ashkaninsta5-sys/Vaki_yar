@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and criminal-law source references",
-  "count": 294,
+  "count": 297,
   "documents": [
     {
       "title": "آرشیو جامع آرای وحدت رویه هیأت عمومی دیوان عالی کشور، ۶۱۰ رأی",
@@ -1766,7 +1766,25 @@
       "path": "criminal-laws.html",
       "category": "حقوق کیفری",
       "searchText": "قانون مجازات اسلامی ۱۳۹۲ مواد ۱ تا ۷۲۸ حدود قصاص دیات تعزیرات"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، متن مواد کامل کتاب‌های اول تا چهارم",
+      "path": "docs/legal-content/islamic-penal-code-1392-articles.json",
+      "category": "حقوق کیفری",
+      "searchText": "قانون مجازات اسلامی ۱۳۹۲ متن کامل مواد ۱ تا ۷۲۸ کلیات حدود قصاص دیات جست‌وجوی متن ماده"
+    },
+    {
+      "title": "کتاب پنجم قانون مجازات اسلامی، تعزیرات ۱۳۷۵، متن کامل",
+      "path": "docs/legal-content/taazirat-book-five-1375-articles.json",
+      "category": "حقوق کیفری",
+      "searchText": "تعزیرات و مجازات‌های بازدارنده مواد ۴۹۸ تا ۷۳۰ متن کامل کتاب پنجم قانون مجازات اسلامی"
+    },
+    {
+      "title": "قانون آیین دادرسی کیفری ۱۳۹۲، متن کامل مواد",
+      "path": "docs/legal-content/criminal-procedure-code-1392-articles.json",
+      "category": "آیین دادرسی کیفری",
+      "searchText": "قانون آیین دادرسی کیفری متن کامل مواد کشف جرم تحقیقات مقدماتی دادسرا دادگاه اعتراض اجرای احکام کیفری"
     }
   ],
   "lastUpdated": "2026-12-11"
-}
+}\n
