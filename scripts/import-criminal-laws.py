@@ -36,10 +36,10 @@ SOURCES = [
     },
     {
         "key": "computer-crimes-law-1388",
-        "name": "قانون جرایم رایانه‌ای مصوب ۱۳۸۸، مواد ۷۳۱ تا ۷۸۳",
+        "name": "قانون جرایم رایانه‌ای مصوب ۱۳۸۸، مواد ۷۲۹ تا ۷۸۳",
         "url": "https://law-ir.ir/law/cat/1642/",
-        "minimum": 29,
-        "start_number": 731,
+        "minimum": 31,
+        "start_number": 729,
         "max_number": 783,
         "verification": "متن قانون جرایم رایانه‌ای با شماره‌گذاری مواد الحاقی کتاب پنجم؛ مواد ۷۵۶ تا ۷۷۹ به موجب ماده ۶۹۸ قانون آیین دادرسی کیفری نسخ شده‌اند. مبالغ جزای نقدی با تصویب‌نامه تعدیل ۱۴۰۳ مقابله شده‌اند؛ تطبیق نهایی با روزنامه رسمی و سامانه ملی قوانین لازم است.",
     },
@@ -180,12 +180,11 @@ def main():
                 and 1 <= int(item["article"].translate(DIGITS)) <= 48
             ]
         if spec["key"] == "computer-crimes-law-1388":
-            # 729 and 730 are already part of the continuous Book Five dataset.
+            # Retain Articles 729 and 730 from the computer-crimes law source.
             # The source also has a range heading "756 تا 779"; retain the individual article records only.
             articles = [
                 item for item in articles
-                if item["article"].translate(DIGITS) not in {"729", "730"}
-                and not ("تا" in item["heading"] and item["article"].translate(DIGITS) == "756")
+                if not ("تا" in item["heading"] and item["article"].translate(DIGITS) == "756")
             ]
         if spec["key"] == "taazirat-book-five-1375":
             # Keep complete criminal law datasets searchable in the UI through computer-crime Article 783, with repealed procedure provisions distinctly labelled.
@@ -520,6 +519,8 @@ def main():
                     item["consolidation"] = consolidation[item_number]
         if spec["key"] == "computer-crimes-law-1388":
             cyber_consolidation = {
+                "729": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "جزای نقدی ماده ۷۲۹ به ۶۶ تا ۲۶۴ میلیون ریال تعدیل شده است؛ حبس مقرر در متن پایه نیز باید همراه آن خوانده شود."},
+                "730": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "جزای نقدی ماده ۷۳۰ به ۸۲/۵ تا ۵۰۰ میلیون ریال تعدیل شده است؛ حبس مقرر در متن پایه نیز باید همراه آن خوانده شود."},
                 "731": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "جزای نقدی بند الف ماده ۷۳۱ به ۲۰۰ تا ۶۰۰ میلیون ریال تعدیل شده است؛ حبس بندهای ب و ج بدون تغییر در متن باقی است."},
                 "732": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "جزای نقدی ماده ۷۳۲ به ۸۲/۵ تا ۵۰۰ میلیون ریال تعدیل شده است."},
                 "733": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "جزای نقدی ماده ۷۳۳ به ۵۰ تا ۳۳۰ میلیون ریال تعدیل شده است؛ عنصر تقصیر مأمور و شرایط مقرر در ماده باید احراز شود."},
