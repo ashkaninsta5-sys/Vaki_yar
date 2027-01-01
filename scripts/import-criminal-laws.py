@@ -125,9 +125,10 @@ def normalize_article_number(value: str) -> str:
 HEAD_RE = re.compile(r"^\s*ماده\s*([0-9۰-۹٠-٩]+|اول|دوم|سوم)(?:\s*(مکرر))?", re.I)
 
 def clean(text: str) -> str:
-    text = text.replace("\xa0", " ")
-    return re.sub(r"[ \t]+", " ", re.sub(r"\n{3,}", "\n\n", text)).strip()
-
+    # Strip invisible direction/format controls that some legal-text pages insert around Persian headings.
+    text = re.sub(r"[\\u200b-\\u200f\\u202a-\\u202e\\ufeff]", "", text)
+    text = text.replace("\\xa0", " ")
+    return re.sub(r"[ \\t]+", " ", re.sub(r"\\n{3,}", "\\n\\n", text)).strip()
 def heading_article(tag: Tag):
     label = clean(tag.get_text(" ", strip=True))
     m = HEAD_RE.match(label.translate(DIGITS))
