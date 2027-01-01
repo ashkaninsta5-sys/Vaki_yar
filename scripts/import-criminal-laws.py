@@ -37,7 +37,7 @@ SOURCES = [
     {
         "key": "computer-crimes-law-1388",
         "name": "قانون جرایم رایانه‌ای مصوب ۱۳۸۸، مواد ۷۲۹ تا ۷۸۳",
-        "url": "https://www.ekhtebar.ir/قانون-جرایم-رایانه-ای-و-فهرست-مصادیق-محتوای-مجرمانه/amp/",
+        "url": "https://lawlex.ir/laws/taazirat/",
         "minimum": 31,
         "start_number": 729,
         "max_number": 783,
