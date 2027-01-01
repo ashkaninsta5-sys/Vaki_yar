@@ -83,10 +83,10 @@ SOURCES = [
         "key": "anti-narcotics-law-1367",
         "name": "قانون مبارزه با مواد مخدر مصوب ۱۳۶۷/۰۸/۰۳ با اصلاحات و الحاقات بعدی",
         "url": "https://lawlex.ir/laws/mavad-mokhader",
-        "minimum": 47,
+        "minimum": 43,
         "start_number": 1,
         "max_number": 46,
-        "verification": "متن تجمیعی ۴۷ عنوان ماده (مواد ۱ تا ۴۶ و ماده ۳۲ مکرر) از بازنشر Lawlex که منبع رسمی پایه را مرکز پژوهش‌های مجلس معرفی می‌کند. ماده ۱۰ و مواد ۳۲ و ۳۲ مکرر در همین منبع منسوخ علامت‌گذاری شده‌اند. اصلاحات و مبالغ جزای نقدی و اثر قوانین لاحق باید با متن رسمی و روزنامه رسمی مقابله شود؛ این داده گواهی تنقیح رسمی نیست.",
+        "verification": "متن تجمیعی ۴۷ عنوان ماده (مواد ۱ تا ۴۶ و ماده ۳۲ مکرر) از بازنشر Lawlex که منبع رسمی پایه را مرکز پژوهش‌های مجلس معرفی می‌کند. ماده ۱۰، ماده ۳۲ و ماده ۳۲ مکرر در منبع با وضعیت منسوخ/حذف‌شده مشخص شده‌اند. این سه عنوان در آرشیو تاریخی نگهداری و از مجموعه جاری حذف می‌شوند. اصلاحات و مبالغ جزای نقدی و اثر قوانین لاحق باید با متن رسمی و روزنامه رسمی مقابله شود؛ این داده گواهی تنقیح رسمی نیست.",
     },
     {
         "key": "collusion-to-commit-fraud-law-1307",
@@ -268,7 +268,20 @@ def main():
                 and 1 <= int(item["article"].translate(DIGITS)) <= 48
             ]
         if spec["key"] == "anti-narcotics-law-1367":
-            articles = [item for item in articles if item["article"].translate(DIGITS).replace(" ", "") == "32مکرر" or (item["article"].translate(DIGITS).isdigit() and 1 <= int(item["article"].translate(DIGITS)) <= 46)]
+            anti_narcotics_status = {
+                "10": {"status": "repealed", "status_label": "منسوخ", "note": "منبع متن تجمیعی Lawlex ماده ۱۰ را صریحاً منسوخ علامت‌گذاری کرده است؛ متن برای سابقه در آرشیو تاریخی نگهداری می‌شود."},
+                "32": {"status": "repealed", "status_label": "منسوخ صریح", "effective_date": "۱۳۹۲/۱۲/۰۴", "note": "ماده ۳۲ به موجب ماده ۵۷۰ قانون آیین دادرسی کیفری مصوب ۱۳۹۲ نسخ صریح شده است؛ متن فقط در آرشیو تاریخی نگهداری می‌شود."},
+                "32مکرر": {"status": "repealed", "status_label": "حذف‌شده؛ آرشیو تاریخی", "note": "منبع متن تجمیعی Lawlex این ماده را منسوخ/حذف‌شده معرفی می‌کند؛ برای تعیین دقیق مستند و تاریخ حذف باید متن اصلاحی رسمی ۱۳۶۸ مقابله شود."}
+            }
+            for item in articles:
+                article_key = item["article"].translate(DIGITS).replace(" ", "")
+                if article_key in anti_narcotics_status:
+                    item["consolidation"] = anti_narcotics_status[article_key]
+            articles = [
+                item for item in articles
+                if item["article"].translate(DIGITS).replace(" ", "") == "32مکرر"
+                or (item["article"].translate(DIGITS).isdigit() and 1 <= int(item["article"].translate(DIGITS)) <= 46)
+            ]
         if spec["key"] == "computer-crimes-law-1388":
             # Lawlex exposes the complete 56-article act on one consolidated page.
             # Fetch it once to avoid 56 individual requests that trigger HTTP 429.
@@ -691,7 +704,7 @@ def main():
                     }
         # Preserve a separate historical archive before removing expressly repealed provisions
         # from the current-law dataset. This keeps source text available without presenting it as law in force.
-        if spec["key"] in {"taazirat-book-five-1375", "computer-crimes-law-1388"}:
+        if spec["key"] in {"taazirat-book-five-1375", "computer-crimes-law-1388", "anti-narcotics-law-1367"}:
             historical_articles = [dict(item) for item in articles]
             historical_numbers = sorted({
                 int(re.match(r"\d+", item["article"].translate(DIGITS)).group())
