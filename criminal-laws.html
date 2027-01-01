@@ -4,7 +4,18 @@
 <body><header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">و</span><span><b>وکیل‌یار</b><small>دانش حقوقی، مستند و قابل پیگیری</small></span></a><nav class="library-nav"><a href="index.html">صفحه اصلی</a><a href="civil-code.html">قانون مدنی</a><span class="top-tag">کتابخانه کیفری</span></nav></header>
 <main class="shell">
 <section class="hero"><div class="hero-copy"><span class="eyebrow">کتابخانه تخصصی حقوق کیفری</span><h1>قوانین کیفری<br><em>در یک درگاه</em></h1><p>دسترسی به قانون مجازات اسلامی، آیین دادرسی کیفری و کتاب پنجم تعزیرات. متن قانون و پرونده پژوهشی از یکدیگر تفکیک شده‌اند.</p></div><div class="hero-symbol" aria-hidden="true">§</div></section>
-<section class="law-library"><div class="section-heading"><div><span class="eyebrow">قوانین پایه</span><h2>متون و منابع کیفری</h2></div></div><div class="law-grid">
+<section class="repository-library" id="law-text-library">
+<div class="section-heading"><div><span class="eyebrow">متن کامل قوانین کیفری</span><h2>جست‌وجو در متن مواد</h2><p>متن مواد در خود وکیل‌یار بارگذاری می‌شود؛ می‌توانی نام قانون، شماره ماده یا عبارت داخل ماده را جست‌وجو کنی.</p></div></div>
+<div class="law-search-controls">
+<label for="criminalLawSelect">قانون</label>
+<select id="criminalLawSelect"><option value="all">همه قوانین کیفری</option><option value="islamic-penal-code-1392">قانون مجازات اسلامی ۱۳۹۲، کتاب‌های اول تا چهارم</option><option value="taazirat-book-five-1375">کتاب پنجم تعزیرات ۱۳۷۵</option><option value="criminal-procedure-code-1392">آیین دادرسی کیفری ۱۳۹۲</option></select>
+<label for="criminalLawSearch">جست‌وجو در متن مواد</label><input id="criminalLawSearch" type="search" placeholder="مثلاً ماده ۴۷۷، قرار منع تعقیب، قصاص...">
+<div class="law-jump"><input id="criminalLawArticle" inputmode="numeric" placeholder="شماره ماده"><button id="criminalLawGo" type="button">رفتن به ماده</button></div>
+<p id="criminalLawStatus" role="status">در حال بارگذاری متن قوانین...</p>
+</div>
+<div id="criminalLawResults" class="criminal-law-results" aria-live="polite"></div>
+</section>
+\n<section class="law-library"><div class="section-heading"><div><span class="eyebrow">قوانین پایه</span><h2>متون و منابع کیفری</h2></div></div><div class="law-grid">
 <a class="law-tile" href="https://lawlex.ir/laws/mojazat" target="_blank" rel="noopener noreferrer"><span class="law-kicker">قانون پایه</span><b>قانون مجازات اسلامی</b><small>دسترسی به متن ماده‌به‌ماده در لالکس</small></a>
 <a class="law-tile" href="https://lawlex.ir/laws/aeen-keyfari" target="_blank" rel="noopener noreferrer"><span class="law-kicker">قانون پایه</span><b>قانون آیین دادرسی کیفری</b><small>متن کامل ۶۹۹ ماده با اصلاحات و الحاقات اعلام‌شده در منبع</small></a>
 <a class="law-tile" href="docs/legal-content/criminal-procedure-code-research-fa.md"><span class="law-kicker">پرونده پژوهشی</span><b>پژوهش آیین دادرسی کیفری</b><small>نقشه مراحل، مواد کلیدی و رویه‌ها؛ جایگزین متن کامل نیست</small></a>
@@ -32,4 +43,4 @@
 <a class="law-tile" href="docs/legal-content/taazirat-book-five-research-fa.md"><span class="law-kicker">تعزیرات</span><b>کتاب پنجم</b><small>پرونده پژوهشی</small></a>
 </div></section>
 <section class="notice"><span class="notice-icon">i</span><div><b>وضعیت تنقیح و اعتبار</b><p>فایل‌های مواد قانون مجازات اسلامی موجود در مخزن با برچسب «ثبت اولیه متن» یا «متن پایه» هستند و پیش از معرفی به‌عنوان متن تنقیح‌شده باید با منبع رسمی مقابله شوند. متن کامل آیین دادرسی کیفری از طریق پیوند منبع بیرونی در دسترس است؛ پرونده پژوهشی داخلی فعلاً جایگزین ورود ماده‌به‌ماده آن نیست.</p></div></section>
-</main><footer><span>وکیل‌یار · کتابخانه حقوق کیفری</span><span>فارسی | راست‌چین</span></footer><script src="pwa.js"></script></body></html>
+</main><footer><span>وکیل‌یار · کتابخانه حقوق کیفری</span><span>فارسی | راست‌چین</span></footer><script src="criminal-laws.js"></script><script src="pwa.js"></script></body></html>
