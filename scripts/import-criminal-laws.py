@@ -37,7 +37,7 @@ SOURCES = [
     {
         "key": "computer-crimes-law-1388",
         "name": "قانون جرایم رایانه‌ای مصوب ۱۳۸۸، مواد ۷۲۹ تا ۷۸۳",
-        "url": "https://www.ekhtebar.ir/قانون-جرایم-رایانه-ای-و-فهرست-مصادیق-محتوای-مجرمانه/",
+        "url": "https://adlio.ir/law/قانون-مجازات-اسلامی-مصوب-1392-02-01/کتاب-پنجم-تعزیرات-و-مجازات%E2%80%8Cهای-بازدارنده/",
         "minimum": 31,
         "start_number": 729,
         "max_number": 783,
@@ -180,11 +180,14 @@ def main():
                 and 1 <= int(item["article"].translate(DIGITS)) <= 48
             ]
         if spec["key"] == "computer-crimes-law-1388":
-            # Retain Articles 729 and 730 from the computer-crimes law source.
-            # The source also has a range heading "756 تا 779"; retain the individual article records only.
+            # The book-five source contains other chapters as well. Keep only
+            # the codified computer-crimes chapter (729-783), excluding any
+            # range heading that is not an individual provision.
             articles = [
                 item for item in articles
-                if not ("تا" in item["heading"] and item["article"].translate(DIGITS) == "756")
+                if item["article"].translate(DIGITS).isdigit()
+                and 729 <= int(item["article"].translate(DIGITS)) <= 783
+                and not ("تا" in (item["heading"] or "") and item["article"].translate(DIGITS) == "756")
             ]
         if spec["key"] == "taazirat-book-five-1375":
             # Keep complete criminal law datasets searchable in the UI through computer-crime Article 783, with repealed procedure provisions distinctly labelled.
