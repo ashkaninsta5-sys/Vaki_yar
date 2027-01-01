@@ -89,7 +89,7 @@ for (const id of ["614", "684"]) {
 }
 
 const narcoticsCurrent = JSON.parse(read("docs/legal-content/anti-narcotics-law-1367-articles.json"));
-const narcoticsIds = new Set(narcoticsCurrent.articles.map(item => String(item.article).replace(/\\s/g, "")));
+const narcoticsIds = new Set(narcoticsCurrent.articles.map(item => String(item.article)));
 for (const id of ["10", "32", "32مکرر"]) {
   if (narcoticsIds.has(id)) fail(`Anti-narcotics Article ${id} is repealed but appears in current-law dataset`);
 }

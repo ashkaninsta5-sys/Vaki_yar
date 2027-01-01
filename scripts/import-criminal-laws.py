@@ -333,7 +333,7 @@ def main():
             # The source page's heading order is not numeric; normalize it before
             # creating both current and historical datasets.
             articles.sort(key=lambda item: (
-                int(re.match(r"\\d+", item["article"].translate(DIGITS)).group()),
+                int(item["article"].translate(DIGITS).split("مکرر")[0].strip()),
                 "مکرر" in item["article"]
             ))
         if spec["key"] == "computer-crimes-law-1388":
