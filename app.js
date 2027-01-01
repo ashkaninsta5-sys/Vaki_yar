@@ -143,10 +143,6 @@ async function loadRepositoryCatalog(){
     path:"criminal-laws.html?law="+encodeURIComponent(source.key)+"&article="+encodeURIComponent(item.article),
     category:"متون مواد قانونی کیفری",
     searchText:[item.article,item.heading,item.text,item.consolidation&&item.consolidation.status_label,item.consolidation&&item.consolidation.note].filter(Boolean).join(" "),
-    relatedPrecedents:(
-     (source.key==="computer-crimes-law-1388"&&String(item.article).replace(/\s/g,"")==="29")||
-     (source.key==="criminal-procedure-code-1392"&&String(item.article).replace(/\s/g,"")==="310")
-    )?[{title:"رأی وحدت رویه شماره ۷۲۹ مورخ ۱۳۹۱/۱۲/۰۱، درباره صلاحیت محلی در کلاهبرداری مرتبط با رایانه",path:"docs/legal-content/unity-precedents/electronic-evidence-and-cybercrime-unity-precedents-fa.md",note:"رأی ۷۲۹ به ماده ۲۹ قانون جرایم رایانه‌ای سابق مربوط است؛ در پرونده جاری باید مقررات صلاحیت فعلی، از جمله ماده ۳۱۰ آیین دادرسی کیفری، جداگانه بررسی شود."}]:[]
    }));
   }));
   const precedentResponse=await fetch("docs/legal-content/article-precedent-links-fa.json",{cache:"no-cache"});
