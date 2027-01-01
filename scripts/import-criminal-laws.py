@@ -100,6 +100,7 @@ def main():
         response.encoding = "utf-8"
         articles = parse_articles(response.text)
         if spec["key"] == "taazirat-book-five-1375":
+            # Keep post-1399 traffic-article amendments and 1403 fine adjustments in article metadata.
             consolidation = {
                 "608": {
                     "status": "amended",
