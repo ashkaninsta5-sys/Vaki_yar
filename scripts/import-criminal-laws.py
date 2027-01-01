@@ -37,7 +37,7 @@ SOURCES = [
     {
         "key": "computer-crimes-law-1388",
         "name": "قانون جرایم رایانه‌ای مصوب ۱۳۸۸، مواد ۷۲۹ تا ۷۸۳",
-        "url": "https://adlio.ir/law/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%85%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D9%85%D8%B5%D9%88%D8%A8-1392-02-01/%DA%A9%D8%AA%D8%A7%D8%A8-%D9%BE%D9%86%D8%AC%D9%85-%D8%AA%D8%B9%D8%B2%DB%8C%D8%B1%D8%A7%D8%AA-%D9%88-%D9%85%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B2%D8%AF%D8%A7/",
+        "url": "https://law-ir.ir/law/cat/1642/",
         "minimum": 31,
         "start_number": 729,
         "max_number": 783,
