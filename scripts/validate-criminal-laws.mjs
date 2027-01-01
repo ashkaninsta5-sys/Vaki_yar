@@ -15,7 +15,7 @@ const specs = [
   ["collusion-to-commit-fraud-law-1307", 2, "1", "2"],
   ["anti-narcotics-law-1367", 44, "1", "46"],
   ["arms-and-ammunition-law-1390", 28, "1", "28"],
-  ["cheque-issuance-law-1355", 26, "1", "25"],
+  ["cheque-issuance-law-1355", 28, "1", "25"],
 ];
 const fail = message => { console.error("CRIMINAL LAW VALIDATION FAILED: " + message); process.exitCode = 1; };
 const read = file => fs.readFileSync(path.join(root, file), "utf8");
@@ -111,7 +111,7 @@ for (let id = 756; id <= 779; id++) {
 
 
 const cheque = JSON.parse(read("docs/legal-content/cheque-issuance-law-1355-articles.json"));
-const chequeById = new Map(cheque.articles.map(item => [String(item.article).replace(/\\s/g, ""), item]));
+const chequeById = new Map(cheque.articles.map(item => [String(item.article).replace(/\s/g, ""), item]));
 for (const id of ["1", "4", "5", "6", "7", "21", "21مکرر", "23", "24", "25"]) {
   if (!chequeById.has(id)) fail(`Cheque Law dataset is missing Article ${id}`);
   if (!chequeById.get(id).consolidation) fail(`Cheque Law Article ${id} is missing amendment metadata`);
