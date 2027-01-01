@@ -19,6 +19,7 @@
 | جرایم نظامی و امنیتی | [جرایم نظامی و امنیتی](unity-precedents/military-crimes-unity-precedents-fa.md) |
 | جرایم مواد مخدر | [جرایم مواد مخدر و آیین دادرسی مرتبط](unity-precedents/narcotics-crimes-unity-precedents-fa.md) |
 | سرقت و کلاهبرداری رایانه‌ای | [سرقت و کلاهبرداری رایانه‌ای](unity-precedents/theft-and-computer-related-fraud-unity-precedents-fa.md) |
+| ادله الکترونیکی و جرایم رایانه‌ای | [ادله الکترونیکی و جرایم رایانه‌ای](unity-precedents/electronic-evidence-and-cybercrime-unity-precedents-fa.md) |
 | سلاح و مهمات | [جرایم سلاح و مهمات](unity-precedents/weapons-and-ammunition-offences-unity-precedents-fa.md) |
 
 ## ۲. متن‌های مستقلِ منطوق آرای جدید
