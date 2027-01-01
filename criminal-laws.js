@@ -19,7 +19,13 @@ function show(rows){
   const h=document.createElement("h3");h.textContent=law.title+" · ماده "+item.article;
   const body=document.createElement("p");body.textContent=item.text;
   const meta=document.createElement("small");meta.textContent=law.verification;
-  card.append(h,body,meta);frag.append(card);
+  card.append(h,body);
+  if(item.consolidation){
+   const state=document.createElement("strong");state.className="criminal-law-status";state.textContent="وضعیت: "+item.consolidation.status_label;
+   const note=document.createElement("p");note.className="criminal-law-consolidation-note";note.textContent=item.consolidation.note;
+   card.append(state,note);
+  }
+  card.append(meta);frag.append(card);
  });
  results.append(frag);
  if(rows.length>40){const more=document.createElement("p");more.className="doc-meta";more.textContent="۴۰ نتیجه نخست از "+rows.length+" نتیجه نمایش داده شد. عبارت جست‌وجو را دقیق‌تر کن.";results.append(more)}
