@@ -36,11 +36,11 @@ SOURCES = [
     },
     {
         "key": "computer-crimes-law-1388",
-        "name": "قانون جرایم رایانه‌ای مصوب ۱۳۸۸، مواد ۷۲۹ تا ۷۸۳",
+        "name": "قانون جرایم رایانه‌ای مصوب ۱۳۸۸، مواد ۷۲۹ تا ۷۸۴",
         "url": "https://lawlex.ir/laws/taazirat/",
         "minimum": 31,
         "start_number": 729,
-        "max_number": 783,
+        "max_number": 784,
         "verification": "متن قانون جرایم رایانه‌ای با شماره‌گذاری مواد الحاقی کتاب پنجم؛ مواد ۷۵۶ تا ۷۷۹ به موجب ماده ۶۹۸ قانون آیین دادرسی کیفری نسخ شده‌اند. مبالغ جزای نقدی با تصویب‌نامه تعدیل ۱۴۰۳ مقابله شده‌اند؛ تطبیق نهایی با روزنامه رسمی و سامانه ملی قوانین لازم است.",
     },
     {
@@ -180,15 +180,32 @@ def main():
                 and 1 <= int(item["article"].translate(DIGITS)) <= 48
             ]
         if spec["key"] == "computer-crimes-law-1388":
-            # The book-five source contains other chapters as well. Keep only
-            # the codified computer-crimes chapter (729-783), excluding any
-            # range heading that is not an individual provision.
-            articles = [
-                item for item in articles
-                if item["article"].translate(DIGITS).isdigit()
-                and 729 <= int(item["article"].translate(DIGITS)) <= 783
-                and not ("تا" in (item["heading"] or "") and item["article"].translate(DIGITS) == "756")
-            ]
+            # The index is a directory only. Fetch each provision's own page.
+            articles = []
+            for number in range(729, 785):
+                article_url = f"https://lawlex.ir/laws/taazirat/{number}"
+                article_response = session.get(article_url, timeout=45)
+                article_response.raise_for_status()
+                article_response.encoding = "utf-8"
+                parsed = parse_articles(article_response.text)
+                matches = [
+                    item for item in parsed
+                    if item["article"].translate(DIGITS).isdigit()
+                    and int(item["article"].translate(DIGITS)) == number
+                    and item["text"].strip()
+                ]
+                if len(matches) != 1:
+                    raise RuntimeError(
+                        f"computer-crimes-law-1388: expected one non-empty "
+                        f"article {number} at {article_url}; parsed {len(matches)}"
+                    )
+                item = matches[0]
+                item["source_url"] = article_url
+                articles.append(item)
+            if len(articles) != 56:
+                raise RuntimeError(
+                    f"computer-crimes-law-1388: expected 56 articles; got {len(articles)}"
+                )
         if spec["key"] == "taazirat-book-five-1375":
             # Keep complete criminal law datasets searchable in the UI through computer-crime Article 783, with repealed procedure provisions distinctly labelled.
             consolidation = {
@@ -574,11 +591,11 @@ def main():
                         "effective_date": "۱۳۹۳/۰۵/۱۲",
                         "note": "تکلیف تدوین آیین‌نامه جمع‌آوری و استنادپذیری ادله الکترونیکی اجرا شده و آیین‌نامه ۴۸ ماده‌ای در ۱۳۹۳/۰۵/۱۲ به تصویب رئیس قوه قضائیه رسیده است. متن ماده ۷۸۲ به‌عنوان مبنای تصویب آیین‌نامه حفظ می‌شود و برای قواعد اجرایی باید به متن مستقل آیین‌نامه ارجاع داد."
                     }
-                elif item_number == "783":
+                elif item_number == "784":
                     item["consolidation"] = {
                         "status": "final_repeal_clause",
-                        "status_label": "ماده پایانی؛ نسخ قوانین مغایر",
-                        "note": "ماده ۷۸۳ حکم پایانی قانون درباره ملغی بودن قوانین و مقررات مغایر، از جمله قانون مجازات عمومی ۱۳۰۴ و اصلاحات و الحاقات آن است. این ماده خود منسوخ نیست؛ دامنه نسخ آن باید با قواعد تعارض و قوانین مؤخر سنجیده شود."
+                        "status_label": "ماده پایانی؛ نسخ قوانین و مقررات مغایر",
+                        "note": "ماده ۷۸۴ حکم پایانی قانون درباره ملغی بودن قوانین و مقررات مغایر است. این ماده خود منسوخ نیست؛ دامنه نسخ آن باید با قواعد تعارض و قوانین مؤخر سنجیده شود."
                     }
         # Preserve a separate historical archive before removing expressly repealed provisions
         # from the current-law dataset. This keeps source text available without presenting it as law in force.
