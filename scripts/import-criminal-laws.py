@@ -94,11 +94,8 @@ def main():
     for spec in SOURCES:
         response = session.get(spec["url"], timeout=45)
         response.raise_for_status()
-        response.encoding = response.apparent_encoding or "utf-8"
+        response.encoding = "utf-8"
         articles = parse_articles(response.text)
-        if not articles:
-            soup = BeautifulSoup(response.text, "html.parser")
-            print("DEBUG", spec["key"], "url=", response.url, "title=", soup.title.get_text(" ", strip=True) if soup.title else "no-title", "bytes=", len(response.text), "headings=", [clean(h.get_text(" ", strip=True))[:100] for h in soup.find_all(["h1","h2","h3","h4","h5","h6"])[:30]], "article-text=", [x[:100] for x in re.findall(r"ماده.{0,30}", soup.get_text(" ", strip=True))[:20]])
         if len(articles) < spec["minimum"]:
             raise RuntimeError(f'{spec["key"]}: parsed only {len(articles)} articles; expected at least {spec["minimum"]}.')
         nums = [int(re.match(r"\d+", a["article"].translate(DIGITS)).group()) for a in articles]
