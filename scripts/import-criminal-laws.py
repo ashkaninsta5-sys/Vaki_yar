@@ -37,7 +37,7 @@ SOURCES = [
     {
         "key": "computer-crimes-law-1388",
         "name": "قانون جرایم رایانه‌ای مصوب ۱۳۸۸، مواد ۷۲۹ تا ۷۸۳",
-        "url": "https://law-ir.ir/law/cat/1644/",
+        "url": "https://www.ekhtebar.ir/قانون-جرایم-رایانه-ای-و-فهرست-مصادیق-محتوای-مجرمانه/",
         "minimum": 31,
         "start_number": 729,
         "max_number": 783,
@@ -172,33 +172,6 @@ def main():
         response.raise_for_status()
         response.encoding = "utf-8"
         articles = parse_articles(response.text)
-        if spec["key"] == "computer-crimes-law-1388":
-            # The original 1388 Act has 56 articles. Article 55 is the
-            # codification/renumbering clause, not a provision in the
-            # consolidated Penal Code chapter. Articles 1-54 map to 729-782;
-            # Article 56 maps to 783. Preserve the original number in metadata.
-            mapped = []
-            for item in articles:
-                original_number = item["article"].translate(DIGITS)
-                if not original_number.isdigit():
-                    continue
-                original_number = int(original_number)
-                if 1 <= original_number <= 54:
-                    item["original_law_article"] = original_number
-                    item["article"] = str(728 + original_number)
-                    item["heading"] = f"ماده {item['article']} (ماده {original_number} قانون جرایم رایانه‌ای)"
-                    mapped.append(item)
-                elif original_number == 56:
-                    item["original_law_article"] = 56
-                    item["article"] = "783"
-                    item["heading"] = "ماده ۷۸۳ (ماده ۵۶ قانون جرایم رایانه‌ای)"
-                    mapped.append(item)
-            if len(mapped) != 55:
-                raise RuntimeError(
-                    f"computer-crimes-law-1388: expected 55 codified provisions "
-                    f"from original Articles 1-54 and 56; parsed {len(mapped)}."
-                )
-            articles = mapped
         if spec["key"] == "electronic-evidence-regulation-1393":
             # Keep only the 48 numbered provisions of the regulation; exclude navigation and incidental references.
             articles = [
