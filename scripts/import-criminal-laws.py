@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+"""Build-time importer for the three missing criminal-law text collections.
+
+The sources are public legal-text reproductions. Every generated dataset carries
+its source, retrieval date, and verification caveat. This script fails closed if
+the article headings cannot be parsed or the expected corpus is incomplete.
+"""
+from __future__ import annotations
+import json, re, sys
+from datetime import datetime, timezone
+from pathlib import Path
+import requests
+from bs4 import BeautifulSoup
+from bs4.element import Tag
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "docs" / "legal-content"
+SOURCES = [
+    {
+        "key": "islamic-penal-code-1392",
+        "name": "قانون مجازات اسلامی مصوب ۱۳۹۲، کتاب‌های اول تا چهارم",
+        "url": "https://www.ghazaalmajd.com/laws/islamic-penal-code/",
+        "minimum": 650,
+        "max_number": 728,
+        "verification": "متن پایه برگرفته از نسخه منتشرشده با ارجاع به مرکز پژوهش‌های مجلس؛ اصلاحات بعدی باید جداگانه با روزنامه رسمی و سامانه ملی قوانین تطبیق داده شوند.",
+    },
+    {
+        "key": "taazirat-book-five-1375",
+        "name": "قانون مجازات اسلامی، کتاب پنجم تعزیرات مصوب ۱۳۷۵",
+        "url": "https://www.ghazaalmajd.com/laws/islamic-penal-code-book5/",
+        "minimum": 180,
+        "max_number": 730,
+        "verification": "متن کتاب پنجم با اصلاحات اعلام‌شده در منبع ثانویه؛ برای وضعیت اعتبار هر ماده و نسخ‌های بعدی، تطبیق رسمی لازم است.",
+    },
+    {
+        "key": "criminal-procedure-code-1392",
+        "name": "قانون آیین دادرسی کیفری مصوب ۱۳۹۲",
+        "url": "https://haghparvar.ir/laws/criminal-procedure",
+        "minimum": 500,
+        "max_number": 700,
+        "verification": "منبع مدعی نقل از سامانه ملی قوانین و مقررات و به‌روزرسانی ۱۴۰۵/۰۷/۰۶ است؛ پیش از استناد حرفه‌ای با رکورد رسمی و روزنامه رسمی مقابله شود.",
+    },
+]
+DIGITS = str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩", "01234567890123456789")
+HEAD_RE = re.compile(r"^\s*ماده\s*([0-9۰-۹٠-٩]+(?:\s*مکرر)?)", re.I)
+
+def clean(text: str) -> str:
+    text = text.replace("\xa0", " ")
+    return re.sub(r"[ \t]+", " ", re.sub(r"\n{3,}", "\n\n", text)).strip()
+
+def heading_article(tag: Tag):
+    label = clean(tag.get_text(" ", strip=True))
+    m = HEAD_RE.match(label.translate(DIGITS))
+    if not m:
+        return None
+    return label, m.group(1).replace(" ", "")
+
+def parse_articles(html: str):
+    soup = BeautifulSoup(html, "html.parser")
+    # Prefer the article-bearing main content to avoid navigation/menu headings.
+    main = soup.find("main") or soup.find("article") or soup.body or soup
+    headings = []
+    for h in main.find_all(["h1", "h2", "h3", "h4", "h5", "h6"]):
+        parsed = heading_article(h)
+        if parsed:
+            headings.append((h, parsed))
+    articles = []
+    for i, (heading, (label, number)) in enumerate(headings):
+        chunks = []
+        for node in heading.next_elements:
+            if node is heading:
+                continue
+            if isinstance(node, Tag) and node.name in {"h1","h2","h3","h4","h5","h6"}:
+                break
+            if isinstance(node, Tag) and node.name in {"p","li","blockquote","td"}:
+                value = clean(node.get_text(" ", strip=True))
+                if value and (not chunks or chunks[-1] != value):
+                    chunks.append(value)
+        body = "\n".join(chunks).strip()
+        if body:
+            articles.append({"article": number, "heading": label, "text": body})
+    # Deduplicate repeated anchors/headings while preserving the first substantive body.
+    unique = {}
+    for item in articles:
+        key = item["article"]
+        if key not in unique or len(item["text"]) > len(unique[key]["text"]):
+            unique[key] = item
+    return list(unique.values())
+
+def main():
+    session = requests.Session()
+    session.headers.update({"User-Agent": "Vakeel-Yar-Legal-Library/1.0 (public legal text indexing)"})
+    stamp = datetime.now(timezone.utc).isoformat()
+    for spec in SOURCES:
+        response = session.get(spec["url"], timeout=45)
+        response.raise_for_status()
+        response.encoding = response.apparent_encoding or "utf-8"
+        articles = parse_articles(response.text)
+        if len(articles) < spec["minimum"]:
+            raise RuntimeError(f'{spec["key"]}: parsed only {len(articles)} articles; expected at least {spec["minimum"]}.')
+        nums = [int(re.match(r"\d+", a["article"].translate(DIGITS)).group()) for a in articles]
+        if max(nums) < spec["max_number"] - 2:
+            raise RuntimeError(f'{spec["key"]}: highest article number {max(nums)} is below expected range.')
+        payload = {
+            "format": "vakeelyar-criminal-law-articles",
+            "version": 1,
+            "title": spec["name"],
+            "source_url": spec["url"],
+            "retrieved_at": stamp,
+            "article_count": len(articles),
+            "verification": spec["verification"],
+            "status": "source_text_imported_official_reconciliation_required",
+            "articles": articles,
+        }
+        target = OUT / f'{spec["key"]}-articles.json'
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f'{target.relative_to(ROOT)}: {len(articles)} articles')
+if __name__ == "__main__":
+    main()
