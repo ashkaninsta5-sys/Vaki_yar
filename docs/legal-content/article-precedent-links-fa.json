@@ -1,0 +1,604 @@
+{
+  "version": 1,
+  "description": "پیوند ماده‌محور آرای وحدت رویه کیفری؛ direct فقط برای موادی است که در مبانی صریح رأی آمده‌اند. historical_or_analogous و interpretive به‌ترتیب ارجاع تاریخی و تطبیق تفسیری‌اند.",
+  "links": [
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "510",
+      "precedent": {
+        "number": "758",
+        "date": "۱۳۹۶/۰۴/۱۳",
+        "title": "رأی وحدت رویه شماره 758",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۵۱۰ قانون آیین دادرسی کیفری در متن رأی مبنای مستقیم صدور حکم واحد در فرض تعدد محکومیت‌های قطعی است.",
+      "note": "در فرض‌های مقرر ماده ۵۱۰ و با اقدام قاضی اجرای احکام؛ با ماده ۱۳۴ در یک دادرسی واحد خلط نشود."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "134",
+      "precedent": {
+        "number": "758",
+        "date": "۱۳۹۶/۰۴/۱۳",
+        "title": "رأی وحدت رویه شماره 758",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۱۳۴ قانون مجازات اسلامی در متن رأی به‌عنوان قاعده تعدد جرم مورد استناد است.",
+      "note": "رأی درباره اعمال تعدد در مرحله تجمیع محکومیت‌های قطعی و صدور حکم واحد است."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "22",
+      "precedent": {
+        "number": "825",
+        "date": "۱۴۰۱/۰۷/۲۶",
+        "title": "رأی وحدت رویه شماره 825",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۲۲ در متن مبانی رأی ذکر شده است.",
+      "note": "ارتباط با ساختار و وظایف دادسرا؛ قاعده اصلی رأی درباره اختیار دادستان مجری حکم و جانشینان قانونی است."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "23",
+      "precedent": {
+        "number": "825",
+        "date": "۱۴۰۱/۰۷/۲۶",
+        "title": "رأی وحدت رویه شماره 825",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۲۳ در متن مبانی رأی ذکر شده است.",
+      "note": "ارتباط سازمانی با وظایف دادسرا؛ حدود اختیار باید با ارجاع قانونی سنجیده شود."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "88",
+      "precedent": {
+        "number": "825",
+        "date": "۱۴۰۱/۰۷/۲۶",
+        "title": "رأی وحدت رویه شماره 825",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۸۸ از مبانی صریح رأی است.",
+      "note": "معاون دادستان یا دادیار محول‌الیه و جانشین دادستان در حدود وظیفه می‌توانند اختیار مورد بحث را اعمال کنند."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "475",
+      "precedent": {
+        "number": "825",
+        "date": "۱۴۰۱/۰۷/۲۶",
+        "title": "رأی وحدت رویه شماره 825",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۴۷۵ از مبانی صریح رأی است.",
+      "note": "رأی ناظر به صاحب اختیار درخواست اعاده دادرسی در جایگاه دادستان مجری حکم است و جهت جدید اعاده دادرسی ایجاد نمی‌کند."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "484",
+      "precedent": {
+        "number": "825",
+        "date": "۱۴۰۱/۰۷/۲۶",
+        "title": "رأی وحدت رویه شماره 825",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۴۸۴ از مبانی صریح رأی است.",
+      "note": "در ارتباط با وظایف اجرای احکام کیفری و جایگاه دادستان مجری حکم."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "168",
+      "precedent": {
+        "number": "828",
+        "date": "۱۴۰۱/۱۱/۱۱",
+        "title": "رأی وحدت رویه شماره 828",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۱۶۸ از مبانی صریح رأی است.",
+      "note": "صرف شکایت کیفری از قاضی، بدون تحقق شرایط قانونی تعقیب، برای رد دادرس کافی نیست."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "421",
+      "precedent": {
+        "number": "828",
+        "date": "۱۴۰۱/۱۱/۱۱",
+        "title": "رأی وحدت رویه شماره 828",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "بند «ث» ماده ۴۲۱ از مبانی صریح رأی است.",
+      "note": "صرف شکایت، بدون مطرح بودن واقعی دعوای کیفری در معنای مقرر، موجب رد دادرس نیست؛ سایر جهات قانونی رد دادرس محفوظ است."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "62",
+      "precedent": {
+        "number": "874",
+        "date": "۱۴۰۴/۱۰/۲۳",
+        "title": "رأی وحدت رویه شماره 874",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۶۲ مبنای صریح رأی درباره نظارت سامانه‌های الکترونیکی است.",
+      "note": "در جرایم تعزیری درجه پنج تا هشت و با رعایت شرایط قانونی و رضایت محکوم؛ اعزام قبلی به زندان شرط لازم نیست."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "553",
+      "precedent": {
+        "number": "874",
+        "date": "۱۴۰۴/۱۰/۲۳",
+        "title": "رأی وحدت رویه شماره 874",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۵۵۳ از مبانی صریح رأی است.",
+      "note": "رأی میان حکم ماده ۶۲ قانون مجازات اسلامی و سازوکار اجرایی ماده ۵۵۳ تفکیک می‌کند."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "314",
+      "precedent": {
+        "number": "875",
+        "date": "۱۴۰۴/۱۰/۲۳",
+        "title": "رأی وحدت رویه شماره 875",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۳۱۴ از مبانی صریح رأی است.",
+      "note": "صلاحیت رسیدگی توأمان به اتهامات مرتبط را با رعایت تبصره‌های ماده و قانون شوراهای حل اختلاف باید سنجید."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "15",
+      "precedent": {
+        "number": "876",
+        "date": "۱۴۰۴/۱۱/۲۱",
+        "title": "رأی وحدت رویه شماره 876",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۱۵ از مبانی صریح رأی است.",
+      "note": "مطالبه خسارت دستگاه دولتی زیان‌دیده و تشریفات دادخواست و هزینه دادرسی تابع فرض و استثنای مقرر در رأی است."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "310",
+      "precedent": {
+        "number": "868",
+        "date": "۱۴۰۴/۰۵/۲۸",
+        "title": "رأی وحدت رویه شماره 868",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۳۱۰ مبنای صریح رأی درباره صلاحیت محلی جرم پولشویی است.",
+      "note": "وجود شعب تخصصی، به‌تنهایی محل وقوع جرم و قواعد صلاحیت محلی را تغییر نمی‌دهد."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "310",
+      "precedent": {
+        "number": "853",
+        "date": "۱۴۰۳/۰۷/۱۷",
+        "title": "رأی وحدت رویه شماره 853",
+        "path": "docs/legal-content/unity-precedents/financial-economic-crimes-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۳۱۰ مبنای صریح رأی درباره صلاحیت محلی در کلاهبرداری غیررایانه‌ای از طریق انتقال وجه است.",
+      "note": "موضوع رأی با کلاهبرداری رایانه‌ای موضوع رأی ۷۲۹ متفاوت است؛ معیار محل وقوع جرم باید در فرض رأی احراز شود."
+    },
+    {
+      "lawKey": "computer-crimes-law-1388",
+      "article": "29",
+      "precedent": {
+        "number": "729",
+        "date": "۱۳۹۱/۱۲/۰۱",
+        "title": "رأی وحدت رویه شماره 729",
+        "path": "docs/legal-content/unity-precedents/electronic-evidence-and-cybercrime-unity-precedents-fa.md"
+      },
+      "relationType": "historical_or_analogous",
+      "basis": "رأی ۷۲۹ صریحاً به ماده ۲۹ قانون جرایم رایانه‌ای وقت استناد کرده است.",
+      "note": "این ماده مبنای تاریخی رأی است و نباید به‌عنوان ماده جاری معرفی شود؛ برای پرونده کنونی مقررات فعلی صلاحیت، به‌ویژه ماده ۳۱۰ آیین دادرسی کیفری، جداگانه بررسی شود."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "310",
+      "precedent": {
+        "number": "729",
+        "date": "۱۳۹۱/۱۲/۰۱",
+        "title": "رأی وحدت رویه شماره 729",
+        "path": "docs/legal-content/unity-precedents/electronic-evidence-and-cybercrime-unity-precedents-fa.md"
+      },
+      "relationType": "interpretive",
+      "basis": "در پرونده موضوع رأی ۷۲۹ باید مقررات فعلی صلاحیت محلی از جمله ماده ۳۱۰ بررسی شود.",
+      "note": "این پیوند تطبیقی و تفسیری است، نه استناد مستقیم رأی ۷۲۹ به ماده ۳۱۰ که پس از صدور آن تصویب شده است."
+    },
+    {
+      "lawKey": "taazirat-book-five-1375",
+      "article": "650",
+      "precedent": {
+        "number": "835",
+        "date": "۱۴۰۲/۰۶/۲۸",
+        "title": "رأی وحدت رویه شماره 835",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۶۵۰ مبنای صریح رأی درباره شهادت دروغ در تحقیقات مقدماتی دادسراست.",
+      "note": "رأی شمول عنوان شهادت دروغ را به تحقیقات مقدماتی دادسرا تسری می‌دهد."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "125",
+      "precedent": {
+        "number": "838",
+        "date": "۱۴۰۲/۰۸/۱۶",
+        "title": "رأی وحدت رویه شماره 838",
+        "path": "docs/legal-content/unity-precedents/financial-economic-crimes-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۱۲۵ مبنای صریح رأی درباره میزان جزای نقدی شرکای جرم کلاهبرداری است.",
+      "note": "برای تعیین سهم مسئولیت هر شریک، منطوق رأی و نص خاص قانون تشدید نیز باید هم‌زمان مطالعه شود."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "37",
+      "precedent": {
+        "number": "866",
+        "date": "۱۴۰۴/۰۴/۳۱",
+        "title": "رأی وحدت رویه شماره 866",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۳۷ از مبانی صریح رأی درباره تخفیف مجازات ترکیبی است.",
+      "note": "اختیار انتخاب جزء قابل تخفیف نامحدود نیست و باید در حدود قانونی و با استدلال اعمال شود."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "39",
+      "precedent": {
+        "number": "866",
+        "date": "۱۴۰۴/۰۴/۳۱",
+        "title": "رأی وحدت رویه شماره 866",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۳۹ از مبانی صریح رأی است.",
+      "note": "ارتباط با معافیت از کیفر در حدود شرایط قانونی؛ موضوع دقیق رأی و نوع مجازات باید احراز شود."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "538",
+      "precedent": {
+        "number": "860",
+        "date": "۱۴۰۳/۱۲/۱۴",
+        "title": "رأی وحدت رویه شماره 860",
+        "path": "docs/legal-content/unity-precedents/crimes-against-persons-qisas-diya-injuries-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۵۳۸ از مبانی صریح رأی درباره تعدد و عدم تداخل دیات است.",
+      "note": "رأی ناظر به زوال یا نقص دائمی چند منفعت بدنی در قلمرو مواد مذکور است."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "544",
+      "precedent": {
+        "number": "860",
+        "date": "۱۴۰۳/۱۲/۱۴",
+        "title": "رأی وحدت رویه شماره 860",
+        "path": "docs/legal-content/unity-precedents/crimes-against-persons-qisas-diya-injuries-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۵۴۴ از مبانی صریح رأی است.",
+      "note": "برای محاسبه دیه هر منفعت، شرایط و نسبت‌های مقرر در قانون باید رعایت شود."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "652",
+      "precedent": {
+        "number": "860",
+        "date": "۱۴۰۳/۱۲/۱۴",
+        "title": "رأی وحدت رویه شماره 860",
+        "path": "docs/legal-content/unity-precedents/crimes-against-persons-qisas-diya-injuries-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۶۵۲ از مبانی صریح رأی است.",
+      "note": "رأی قلمرو ماده ۶۵۲ را در موضوع عدم تداخل دیات تفسیر می‌کند."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "705",
+      "precedent": {
+        "number": "860",
+        "date": "۱۴۰۳/۱۲/۱۴",
+        "title": "رأی وحدت رویه شماره 860",
+        "path": "docs/legal-content/unity-precedents/crimes-against-persons-qisas-diya-injuries-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۷۰۵ از مبانی صریح رأی است.",
+      "note": "در کنار سایر مواد مورد استناد برای محاسبه دیه منافع و اعضا مطالعه شود."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "538",
+      "precedent": {
+        "number": "857",
+        "date": "۱۴۰۳/۱۰/۱۱",
+        "title": "رأی وحدت رویه شماره 857",
+        "path": "docs/legal-content/unity-precedents/crimes-against-persons-qisas-diya-injuries-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۵۳۸ از مبانی صریح رأی درباره شکستگی چند مهره است.",
+      "note": "رأی ۸۵۷ رأی ۸۴۳ را در موضوع خود تغییر داده است؛ از رأی تغییر‌یافته به‌عنوان قاعده جاری استفاده نشود."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "541",
+      "precedent": {
+        "number": "857",
+        "date": "۱۴۰۳/۱۰/۱۱",
+        "title": "رأی وحدت رویه شماره 857",
+        "path": "docs/legal-content/unity-precedents/crimes-against-persons-qisas-diya-injuries-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۵۴۱ از مبانی صریح رأی است.",
+      "note": "ملاک تعداد شکستگی‌ها با توجه به نظریه پزشکی قانونی و حدود منطوق رأی بررسی شود."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "543",
+      "precedent": {
+        "number": "857",
+        "date": "۱۴۰۳/۱۰/۱۱",
+        "title": "رأی وحدت رویه شماره 857",
+        "path": "docs/legal-content/unity-precedents/crimes-against-persons-qisas-diya-injuries-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۵۴۳ از مبانی صریح رأی است.",
+      "note": "ملاک دیه شکستگی مهره‌ها در فرض موضوع رأی بررسی شود."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "570",
+      "precedent": {
+        "number": "857",
+        "date": "۱۴۰۳/۱۰/۱۱",
+        "title": "رأی وحدت رویه شماره 857",
+        "path": "docs/legal-content/unity-precedents/crimes-against-persons-qisas-diya-injuries-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۵۷۰ از مبانی صریح رأی است.",
+      "note": "رأی ۸۵۷ با استناد به ماده ۴۷۳ آیین دادرسی کیفری، رأی ۸۴۳ را تغییر داده است."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "647",
+      "precedent": {
+        "number": "857",
+        "date": "۱۴۰۳/۱۰/۱۱",
+        "title": "رأی وحدت رویه شماره 857",
+        "path": "docs/legal-content/unity-precedents/crimes-against-persons-qisas-diya-injuries-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "بند «ت» ماده ۶۴۷ از مبانی صریح رأی است.",
+      "note": "برای تشخیص تعدد شکستگی و میزان دیه باید نظریه پزشکی قانونی و منطوق رأی بررسی شود."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "208",
+      "precedent": {
+        "number": "815",
+        "date": "۱۴۰۰/۰۶/۱۶",
+        "title": "رأی وحدت رویه شماره 815",
+        "path": "docs/legal-content/unity-precedents/crimes-against-persons-qisas-diya-injuries-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۲۰۸ از مبانی صریح رأی درباره قسامه است.",
+      "note": "قسامه تنها با تحقق لوث و سایر شرایط قانونی قابل اعمال است."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "313",
+      "precedent": {
+        "number": "815",
+        "date": "۱۴۰۰/۰۶/۱۶",
+        "title": "رأی وحدت رویه شماره 815",
+        "path": "docs/legal-content/unity-precedents/crimes-against-persons-qisas-diya-injuries-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۳۱۳ و مواد بعدی باب قسامه از مبانی صریح رأی‌اند.",
+      "note": "موضوع رأی اثبات جنایت با قسامه در فرض وجود لوث و در حدود مقررات قانونی است."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "435",
+      "precedent": {
+        "number": "790",
+        "date": "۱۳۹۹/۰۴/۱۰",
+        "title": "رأی وحدت رویه شماره 790",
+        "path": "docs/legal-content/unity-precedents/crimes-against-persons-qisas-diya-injuries-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۴۳۵ از مبانی صریح رأی درباره پرداخت دیه از بیت‌المال است.",
+      "note": "پرداخت از بیت‌المال تابع ترتیب و شرایط مواد مربوط است و در فرض شناسایی ولی عدم دسترسی به مرتکب خودکار نیست."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "474",
+      "precedent": {
+        "number": "790",
+        "date": "۱۳۹۹/۰۴/۱۰",
+        "title": "رأی وحدت رویه شماره 790",
+        "path": "docs/legal-content/unity-precedents/crimes-against-persons-qisas-diya-injuries-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۴۷۴ از مبانی صریح رأی است.",
+      "note": "در کنار مواد ۴۳۵ و ۴۸۷ برای تعیین ترتیب پرداخت دیه بررسی شود."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "475",
+      "precedent": {
+        "number": "790",
+        "date": "۱۳۹۹/۰۴/۱۰",
+        "title": "رأی وحدت رویه شماره 790",
+        "path": "docs/legal-content/unity-precedents/crimes-against-persons-qisas-diya-injuries-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۴۷۵ از مبانی صریح رأی است.",
+      "note": "حدود مسئولیت و ترتیب رجوع به بیت‌المال باید با شرایط قانونی تطبیق داده شود."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "487",
+      "precedent": {
+        "number": "790",
+        "date": "۱۳۹۹/۰۴/۱۰",
+        "title": "رأی وحدت رویه شماره 790",
+        "path": "docs/legal-content/unity-precedents/crimes-against-persons-qisas-diya-injuries-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۴۸۷ از مبانی صریح رأی است.",
+      "note": "رأی درباره قاعده پرداخت دیه از بیت‌المال در فرض‌های مقرر قانونی است."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "214",
+      "precedent": {
+        "number": "799",
+        "date": "۱۳۹۹/۰۷/۱۵",
+        "title": "رأی وحدت رویه شماره 799",
+        "path": "docs/legal-content/unity-precedents/theft-and-computer-related-fraud-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۲۱۴ از مبانی صریح رأی درباره رد مال در سرقت است.",
+      "note": "حدود مسئولیت هر شریک در رد مال باید با مواد ۴۵۳، ۵۲۶ و ۵۳۳ و متن رأی سنجیده شود."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "453",
+      "precedent": {
+        "number": "799",
+        "date": "۱۳۹۹/۰۷/۱۵",
+        "title": "رأی وحدت رویه شماره 799",
+        "path": "docs/legal-content/unity-precedents/theft-and-computer-related-fraud-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۴۵۳ از مبانی صریح رأی است.",
+      "note": "رأی در کنار مواد ۵۲۶ و ۵۳۳ برای تعیین مسئولیت شرکای سرقت در رد مال مطرح شده است."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "526",
+      "precedent": {
+        "number": "799",
+        "date": "۱۳۹۹/۰۷/۱۵",
+        "title": "رأی وحدت رویه شماره 799",
+        "path": "docs/legal-content/unity-precedents/theft-and-computer-related-fraud-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۵۲۶ از مبانی صریح رأی است.",
+      "note": "حدود مسئولیت شرکا و رابطه سببیت باید با متن رأی تطبیق داده شود."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "533",
+      "precedent": {
+        "number": "799",
+        "date": "۱۳۹۹/۰۷/۱۵",
+        "title": "رأی وحدت رویه شماره 799",
+        "path": "docs/legal-content/unity-precedents/theft-and-computer-related-fraud-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۵۳۳ از مبانی صریح رأی است.",
+      "note": "در کنار ماده ۲۱۴ و سایر مواد مورد استناد رأی بررسی شود."
+    },
+    {
+      "lawKey": "taazirat-book-five-1375",
+      "article": "667",
+      "precedent": {
+        "number": "799",
+        "date": "۱۳۹۹/۰۷/۱۵",
+        "title": "رأی وحدت رویه شماره 799",
+        "path": "docs/legal-content/unity-precedents/theft-and-computer-related-fraud-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۶۶۷ کتاب پنجم تعزیرات از مبانی صریح رأی است.",
+      "note": "موضوع رأی حدود مسئولیت هر یک از شرکای سرقت در رد مال است."
+    },
+    {
+      "lawKey": "taazirat-book-five-1375",
+      "article": "651",
+      "precedent": {
+        "number": "635",
+        "date": "۱۳۷۸/۰۴/۰۸",
+        "title": "رأی وحدت رویه شماره 635",
+        "path": "docs/legal-content/unity-precedents/theft-and-computer-related-fraud-unity-precedents-fa.md"
+      },
+      "relationType": "historical_or_analogous",
+      "basis": "رأی ۶۳۵ به مواد ۶۵۱ تا ۶۵۴ تعزیرات وقت درباره شروع به سرقت اشاره دارد.",
+      "note": "این ارجاع تاریخی است؛ برای اعمال امروز باید متن جاری مواد و اصلاحات بعدی بررسی شود."
+    },
+    {
+      "lawKey": "taazirat-book-five-1375",
+      "article": "652",
+      "precedent": {
+        "number": "635",
+        "date": "۱۳۷۸/۰۴/۰۸",
+        "title": "رأی وحدت رویه شماره 635",
+        "path": "docs/legal-content/unity-precedents/theft-and-computer-related-fraud-unity-precedents-fa.md"
+      },
+      "relationType": "historical_or_analogous",
+      "basis": "رأی ۶۳۵ به مواد ۶۵۱ تا ۶۵۴ تعزیرات وقت درباره شروع به سرقت اشاره دارد.",
+      "note": "این ارجاع تاریخی است؛ برای اعمال امروز باید متن جاری مواد و اصلاحات بعدی بررسی شود."
+    },
+    {
+      "lawKey": "taazirat-book-five-1375",
+      "article": "653",
+      "precedent": {
+        "number": "635",
+        "date": "۱۳۷۸/۰۴/۰۸",
+        "title": "رأی وحدت رویه شماره 635",
+        "path": "docs/legal-content/unity-precedents/theft-and-computer-related-fraud-unity-precedents-fa.md"
+      },
+      "relationType": "historical_or_analogous",
+      "basis": "رأی ۶۳۵ به مواد ۶۵۱ تا ۶۵۴ تعزیرات وقت درباره شروع به سرقت اشاره دارد.",
+      "note": "این ارجاع تاریخی است؛ برای اعمال امروز باید متن جاری مواد و اصلاحات بعدی بررسی شود."
+    },
+    {
+      "lawKey": "taazirat-book-five-1375",
+      "article": "654",
+      "precedent": {
+        "number": "635",
+        "date": "۱۳۷۸/۰۴/۰۸",
+        "title": "رأی وحدت رویه شماره 635",
+        "path": "docs/legal-content/unity-precedents/theft-and-computer-related-fraud-unity-precedents-fa.md"
+      },
+      "relationType": "historical_or_analogous",
+      "basis": "رأی ۶۳۵ به مواد ۶۵۱ تا ۶۵۴ تعزیرات وقت درباره شروع به سرقت اشاره دارد.",
+      "note": "این ارجاع تاریخی است؛ برای اعمال امروز باید متن جاری مواد و اصلاحات بعدی بررسی شود."
+    },
+    {
+      "lawKey": "taazirat-book-five-1375",
+      "article": "650",
+      "precedent": {
+        "number": "835",
+        "date": "۱۴۰۲/۰۶/۲۸",
+        "title": "رأی وحدت رویه شماره 835",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۶۵۰ کتاب پنجم تعزیرات مبنای صریح رأی درباره شهادت دروغ است.",
+      "note": "رأی شمول ماده را به شهادت دروغ در تحقیقات مقدماتی دادسرا تسری می‌دهد."
+    }
+  ]
+}
