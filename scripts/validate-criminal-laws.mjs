@@ -1,0 +1,53 @@
+#!/usr/bin/env node
+import fs from "node:fs";
+import path from "node:path";
+
+const root = process.cwd();
+const specs = [
+  ["islamic-penal-code-1392", 728, "1", "728"],
+  ["taazirat-book-five-1375", 233, "498", "730"],
+  ["computer-crimes-law-1388", 53, "731", "783"],
+  ["electronic-evidence-regulation-1393", 48, "1", "48"],
+  ["criminal-procedure-code-1392", 699, "1", "699"],
+  ["anti-corruption-fraud-law-1367", 8, "1", "8"],
+  ["transfer-of-nonowned-property-law-1308", 9, "1", "9"],
+  ["introducing-nonowned-property-law-1308", 3, "1", "3"],
+];
+const fail = message => { console.error("CRIMINAL LAW VALIDATION FAILED: " + message); process.exitCode = 1; };
+const read = file => fs.readFileSync(path.join(root, file), "utf8");
+
+for (const [key, expectedCount, first, last] of specs) {
+  const file = `docs/legal-content/${key}-articles.json`;
+  let data;
+  try { data = JSON.parse(read(file)); }
+  catch (error) { fail(`${file}: ${error.message}`); continue; }
+  if (!Array.isArray(data.articles)) { fail(`${key}: articles is not an array`); continue; }
+  if (data.article_count !== expectedCount || data.articles.length !== expectedCount)
+    fail(`${key}: expected ${expectedCount} articles, metadata=${data.article_count}, actual=${data.articles.length}`);
+  if (!data.title || !data.source_url || !data.retrieved_at || !data.verification)
+    fail(`${key}: missing source or verification metadata`);
+  if (data.status !== "source_text_imported_official_reconciliation_required")
+    fail(`${key}: unsafe or missing verification status`);
+  const ids = data.articles.map(item => String(item.article));
+  if (ids[0] !== first || ids[ids.length - 1] !== last)
+    fail(`${key}: expected article range ${first}-${last}, got ${ids[0]}-${ids[ids.length - 1]}`);
+  if (new Set(ids).size !== ids.length) fail(`${key}: duplicate article identifiers`);
+  for (const item of data.articles) {
+    if (!item || !String(item.article ?? "").trim() || !String(item.text ?? "").trim())
+      fail(`${key}: empty article identifier or body`);
+  }
+  if (!data.coverage || !Array.isArray(data.coverage.missing_base_numbers))
+    fail(`${key}: missing coverage audit data`);
+  console.log(`OK ${key}: ${data.articles.length} articles; missing base numbers: ${data.coverage.missing_base_numbers.length}`);
+}
+
+const page = read("criminal-laws.html");
+const pageScript = read("criminal-laws.js");
+const app = read("app.js");
+for (const [key] of specs) {
+  if (!page.includes(`value="${key}"`)) fail(`criminal-laws.html has no selector option for ${key}`);
+  if (!pageScript.includes(`key:"${key}"`)) fail(`criminal-laws.js does not load ${key}`);
+  if (!app.includes(`key:"${key}"`)) fail(`unified repository search does not index ${key}`);
+}
+if (process.exitCode) process.exit(process.exitCode);
+console.log("All eight criminal-law datasets and all three UI/search entry points passed validation.");
