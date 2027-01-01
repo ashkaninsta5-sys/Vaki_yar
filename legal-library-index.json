@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedFrom": "repository tree plus curated primary-law and unity-precedent source references",
-  "count": 291,
+  "generatedFrom": "repository tree plus curated primary-law and criminal-law source references",
+  "count": 294,
   "documents": [
     {
       "title": "آرشیو جامع آرای وحدت رویه هیأت عمومی دیوان عالی کشور، ۶۱۰ رأی",
@@ -1748,6 +1748,24 @@
       "path": "docs/legal-content/legal-research-master-index-fa.md",
       "category": "مرجع پژوهش",
       "searchText": "نمایه پژوهش حقوقی، پرونده پژوهش legal research master index fa.md"
+    },
+    {
+      "title": "درگاه قوانین کیفری وکیل‌یار",
+      "path": "criminal-laws.html",
+      "category": "حقوق کیفری",
+      "searchText": "قانون مجازات اسلامی قانون آیین دادرسی کیفری تعزیرات متن مواد کیفری"
+    },
+    {
+      "title": "قانون آیین دادرسی کیفری، متن کامل ۶۹۹ ماده",
+      "path": "https://lawlex.ir/laws/aeen-keyfari",
+      "category": "حقوق کیفری",
+      "searchText": "آیین دادرسی کیفری متن کامل ۶۹۹ ماده مصوب ۱۳۹۲ اصلاحات و الحاقات بعدی متن ماده"
+    },
+    {
+      "title": "قانون مجازات اسلامی ۱۳۹۲، مجموعه متن مواد ۱ تا ۷۲۸",
+      "path": "criminal-laws.html",
+      "category": "حقوق کیفری",
+      "searchText": "قانون مجازات اسلامی ۱۳۹۲ مواد ۱ تا ۷۲۸ حدود قصاص دیات تعزیرات"
     }
   ],
   "lastUpdated": "2026-12-11"
