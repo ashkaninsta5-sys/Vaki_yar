@@ -115,9 +115,29 @@ async function loadRepositoryCatalog(){
   const data=await response.json();
   if(data.version!==1||!Array.isArray(data.documents))throw new Error("ساختار فهرست معتبر نیست");
   repositoryDocs=data.documents.filter(d=>d&&typeof d.title==="string"&&typeof d.path==="string"&&typeof d.category==="string");
+  const criminalSources=[
+   {key:"islamic-penal-code-1392",url:"docs/legal-content/islamic-penal-code-1392-articles.json"},
+   {key:"taazirat-book-five-1375",url:"docs/legal-content/taazirat-book-five-1375-articles.json"},
+   {key:"computer-crimes-law-1388",url:"docs/legal-content/computer-crimes-law-1388-articles.json"},
+   {key:"electronic-evidence-regulation-1393",url:"docs/legal-content/electronic-evidence-regulation-1393-articles.json"},
+   {key:"criminal-procedure-code-1392",url:"docs/legal-content/criminal-procedure-code-1392-articles.json"}
+  ];
+  const criminalSets=await Promise.all(criminalSources.map(async source=>{
+   const response=await fetch(source.url,{cache:"no-cache"});
+   if(!response.ok)throw new Error("بارگذاری متن قوانین کیفری ناموفق بود: "+source.key);
+   const law=await response.json();
+   if(!Array.isArray(law.articles))throw new Error("ساختار مجموعه مواد معتبر نیست: "+source.key);
+   return law.articles.map(item=>({
+    title:law.title+" · ماده "+item.article,
+    path:"criminal-laws.html?law="+encodeURIComponent(source.key)+"&article="+encodeURIComponent(item.article),
+    category:"متون مواد قانونی کیفری",
+    searchText:[item.article,item.heading,item.text,item.consolidation&&item.consolidation.status_label,item.consolidation&&item.consolidation.note].filter(Boolean).join(" ")
+   }));
+  }));
+  repositoryDocs.push(...criminalSets.flat());
   const categories=[...new Set(repositoryDocs.map(d=>d.category))].sort((a,b)=>a.localeCompare(b,"fa"));
   categories.forEach(c=>{const option=document.createElement("option");option.value=c;option.textContent=c;repositoryCategory.append(option)});
-  repositoryHint.textContent="جست‌وجو در عنوان، حوزه و نام فایل "+new Intl.NumberFormat("fa-IR").format(repositoryDocs.length)+" پرونده ثبت‌شده در مخزن انجام می‌شود؛ برای متن کامل هر سند، پیوند بازکردن سند را انتخاب کنید.";
+  repositoryHint.textContent="جست‌وجو در عنوان، حوزه، متن اسناد و متن مواد قوانین کیفری "+new Intl.NumberFormat("fa-IR").format(repositoryDocs.length)+" پرونده ثبت‌شده در مخزن انجام می‌شود؛ برای مشاهده متن ماده یا سند کامل، پیوند بازکردن را انتخاب کنید.";
   renderRepositoryCatalog();
  }catch(error){repositoryCount.textContent="فهرست در دسترس نیست";repositoryResults.replaceChildren();const p=document.createElement("p");p.className="search-hint";p.textContent="بارگذاری فهرست اسناد ناموفق بود. اتصال اینترنت یا انتشار فایل فهرست را بررسی کنید.";repositoryResults.append(p);console.error(error)}
 }
