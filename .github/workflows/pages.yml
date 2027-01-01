@@ -22,6 +22,10 @@ jobs:
           test -s styles.css
           test -s app.js
           node --check app.js
+      - name: Install legal text importer dependencies
+        run: python -m pip install --disable-pip-version-check beautifulsoup4 requests
+      - name: Import complete criminal law texts
+        run: python scripts/import-criminal-laws.py
       - name: Validate Civil Code dataset
         run: node scripts/validate-civil-code.mjs
       - name: Configure Pages
