@@ -100,7 +100,7 @@ def main():
         response.encoding = "utf-8"
         articles = parse_articles(response.text)
         if spec["key"] == "taazirat-book-five-1375":
-            # Keep post-1399 traffic and property-damage amendments, 1403 fine adjustments, and special-law cross-references in article metadata.
+            # Keep post-1399 arson, property-damage, and animal-protection amendments, 1403 thresholds and fine adjustments, and special-law cross-references in article metadata.
             consolidation = {
                 "608": {
                     "status": "amended",
