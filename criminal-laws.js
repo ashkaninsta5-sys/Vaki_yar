@@ -37,7 +37,7 @@ async function load(){
    return {...v,key:d.key};
   }));
   all=laws.flatMap(law=>law.articles.map(item=>({law,item})));
-  status.textContent=laws.map(l=>l.title+": "+l.article_count+" ماده").join(" | ");
+  status.textContent=laws.map(l=>l.title+": "+l.article_count+" ماده"+(l.coverage?"؛ "+l.coverage.missing_base_numbers.length+" شماره پایه نیازمند بررسی":"")).join(" | ");
   filter();
  }catch(e){status.textContent="بارگذاری متن کامل ناموفق بود: "+e.message+"؛ اتصال اینترنت را بررسی و صفحه را تازه‌سازی کن."}
 }
