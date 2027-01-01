@@ -9,6 +9,7 @@ const DATA=[
 ];
 const $=id=>document.getElementById(id);
 const select=$("criminalLawSelect"),search=$("criminalLawSearch"),article=$("criminalLawArticle"),results=$("criminalLawResults"),status=$("criminalLawStatus");
+const initialParams=new URLSearchParams(location.search);
 let laws=[],all=[];
 const fa=s=>String(s??"").replace(/[۰-۹]/g,d=>"۰۱۲۳۴۵۶۷۸۹".indexOf(d));
 const norm=s=>String(s??"").toLocaleLowerCase("fa").replace(/[يى]/g,"ی").replace(/ك/g,"ک").trim();
@@ -46,7 +47,9 @@ async function load(){
   }));
   all=laws.flatMap(law=>law.articles.map(item=>({law,item})));
   status.textContent=laws.map(l=>l.title+": "+l.article_count+" ماده"+(l.coverage?"؛ "+l.coverage.missing_base_numbers.length+" شماره پایه نیازمند بررسی":"")).join(" | ");
-  filter();
+  const initialLaw=initialParams.get("law"),initialArticle=initialParams.get("article");
+  if(initialLaw&&DATA.some(d=>d.key===initialLaw))select.value=initialLaw;
+  if(initialArticle){article.value=initialArticle;search.value="";const target=all.filter(x=>(!initialLaw||x.law.key===initialLaw)&&String(x.item.article).replace(/\\s+/g,"")===String(initialArticle).replace(/\\s+/g,""));if(target.length){show(target);status.textContent="ماده "+initialArticle+" از پیوند جست‌وجوی یکپارچه نمایش داده شد."}else filter()}else filter();
  }catch(e){status.textContent="بارگذاری متن کامل ناموفق بود: "+e.message+"؛ اتصال اینترنت را بررسی و صفحه را تازه‌سازی کن."}
 }
 search.addEventListener("input",filter);select.addEventListener("change",filter);
