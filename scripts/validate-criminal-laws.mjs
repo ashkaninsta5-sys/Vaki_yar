@@ -5,8 +5,8 @@ import path from "node:path";
 const root = process.cwd();
 const specs = [
   ["islamic-penal-code-1392", 728, "1", "728"],
-  ["taazirat-book-five-1375", 233, "498", "730"],
-  ["computer-crimes-law-1388", 53, "731", "783"],
+  ["taazirat-book-five-1375", 217, "498", "730"],
+  ["computer-crimes-law-1388", 29, "731", "783"],
   ["electronic-evidence-regulation-1393", 48, "1", "48"],
   ["criminal-procedure-code-1392", 699, "1", "699"],
   ["anti-corruption-fraud-law-1367", 8, "1", "8"],
@@ -35,6 +35,8 @@ for (const [key, expectedCount, first, last] of specs) {
   for (const item of data.articles) {
     if (!item || !String(item.article ?? "").trim() || !String(item.text ?? "").trim())
       fail(`${key}: empty article identifier or body`);
+    if (item?.consolidation?.status === "repealed")
+      fail(`${key}: repealed article ${item.article} leaked into the current-law dataset`);
   }
   if (!data.coverage || !Array.isArray(data.coverage.missing_base_numbers))
     fail(`${key}: missing coverage audit data`);
