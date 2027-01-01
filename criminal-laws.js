@@ -10,7 +10,8 @@ const DATA=[
  {key:"transfer-of-nonowned-property-law-1308",url:"docs/legal-content/transfer-of-nonowned-property-law-1308-articles.json"},
  {key:"introducing-nonowned-property-law-1308",url:"docs/legal-content/introducing-nonowned-property-law-1308-articles.json"},
  {key:"collusion-to-commit-fraud-law-1307",url:"docs/legal-content/collusion-to-commit-fraud-law-1307-articles.json"},
- {key:"anti-narcotics-law-1367",url:"docs/legal-content/anti-narcotics-law-1367-articles.json"}
+ {key:"anti-narcotics-law-1367",url:"docs/legal-content/anti-narcotics-law-1367-articles.json"},
+ {key:"arms-and-ammunition-law-1390",url:"docs/legal-content/arms-and-ammunition-law-1390-articles.json"}
 ];
 const $=id=>document.getElementById(id);
 const select=$("criminalLawSelect"),search=$("criminalLawSearch"),article=$("criminalLawArticle"),results=$("criminalLawResults"),status=$("criminalLawStatus");
