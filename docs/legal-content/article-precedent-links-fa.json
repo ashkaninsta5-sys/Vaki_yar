@@ -651,6 +651,97 @@
       "relationType": "direct",
       "basis": "ماده ۲ قانون مجازات اسلامی و اصل قانونی بودن جرم و مجازات از مبانی صریح رأی درباره تیراندازی سهوی نظامی است.",
       "note": "رأی ناظر به فرض خاص تیراندازی سهوی مورد اختلاف شعب است؛ عمد یا تحقق عنوان کیفری مستقل دیگر باید جداگانه احراز شود. مسئولیت مدنی منتفی نیست."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "18",
+      "precedent": {
+        "number": "834",
+        "date": "۱۴۰۲/۰۵/۲۴",
+        "title": "رأی وحدت رویه شماره 834",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "تبصره الحاقی ماده ۱۸ قانون مجازات اسلامی، مبنای صریح رأی ۸۳۴ درباره لزوم ذکر علت تعیین حبس بیش از حداقل قانونی است.",
+      "note": "رأی در فرض تعیین حبس بیش از حداقل بدون ذکر علت قانونی، این وضعیت را از موجبات اعاده دادرسی موضوع بند «چ» ماده ۴۷۴ می‌داند."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "474",
+      "precedent": {
+        "number": "834",
+        "date": "۱۴۰۲/۰۵/۲۴",
+        "title": "رأی وحدت رویه شماره 834",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "بند «چ» ماده ۴۷۴ قانون آیین دادرسی کیفری مبنای صریح رأی ۸۳۴ درباره اعاده دادرسی است.",
+      "note": "این پیوند ناظر به قسمت اخیر بند «چ» ماده ۴۷۴ در فرض صدور مجازات حبس بیش از حداقل قانونی بدون ذکر علت است."
+    },
+    {
+      "lawKey": "taazirat-book-five-1375",
+      "article": "650",
+      "precedent": {
+        "number": "835",
+        "date": "۱۴۰۲/۰۶/۲۸",
+        "title": "رأی وحدت رویه شماره 835",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۶۵۰ کتاب پنجم تعزیرات مبنای صریح رأی ۸۳۵ درباره شهادت دروغ در تحقیقات مقدماتی دادسراست.",
+      "note": "رأی شمول ماده ۶۵۰ را به شهادت دروغ نزد مقامات دادسرا در مرحله تحقیقات مقدماتی تسری می‌دهد."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "209",
+      "precedent": {
+        "number": "835",
+        "date": "۱۴۰۲/۰۶/۲۸",
+        "title": "رأی وحدت رویه شماره 835",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۲۰۹ قانون آیین دادرسی کیفری از مبانی صریح رأی ۸۳۵ درباره تکلیف بازپرس به تفهیم حرمت و مجازات شهادت دروغ است.",
+      "note": "رأی از این تکلیف در کنار ماده ۳۲۲ برای تفسیر شمول ماده ۶۵۰ تعزیرات استفاده می‌کند."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "322",
+      "precedent": {
+        "number": "835",
+        "date": "۱۴۰۲/۰۶/۲۸",
+        "title": "رأی وحدت رویه شماره 835",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۳۲۲ قانون آیین دادرسی کیفری از مبانی صریح رأی ۸۳۵ درباره تفهیم حرمت و مجازات شهادت دروغ در دادگاه است.",
+      "note": "رأی با لحاظ ماده ۲۰۹، حکم ماده ۶۵۰ تعزیرات را به شهادت دروغ در تحقیقات مقدماتی دادسرا نیز تسری می‌دهد."
+    },
+    {
+      "lawKey": "islamic-penal-code-1392",
+      "article": "19",
+      "precedent": {
+        "number": "879",
+        "date": "۱۴۰۵/۰۴/۰۹",
+        "title": "رأی وحدت رویه شماره 879",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۱۹ قانون مجازات اسلامی از مبانی صریح رأی ۸۷۹ درباره طبقه‌بندی مجازات‌ها و صلاحیت دادگاه صلح است.",
+      "note": "رأی حکم قلع و قمع را از مجازات‌های احصاشده ماده ۱۹ تفکیک می‌کند و با این مبنا صلاحیت دادگاه کیفری دو را تحلیل می‌کند."
+    },
+    {
+      "lawKey": "criminal-procedure-code-1392",
+      "article": "301",
+      "precedent": {
+        "number": "879",
+        "date": "۱۴۰۵/۰۴/۰۹",
+        "title": "رأی وحدت رویه شماره 879",
+        "path": "docs/legal-content/unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md"
+      },
+      "relationType": "direct",
+      "basis": "ماده ۳۰۱ قانون آیین دادرسی کیفری از مبانی صریح رأی ۸۷۹ درباره صلاحیت دادگاه کیفری دو است.",
+      "note": "رأی در فرض جرم تغییر کاربری غیرمجاز و همراهی حکم قلع و قمع با عنوان کیفری، صلاحیت دادگاه کیفری دو را می‌پذیرد."
     }
   ]
 }
