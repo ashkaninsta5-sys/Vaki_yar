@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generatedFrom": "repository tree plus curated primary-law and criminal-law source references",
-  "count": 297,
+  "count": 301,
   "documents": [
     {
       "title": "آرشیو جامع آرای وحدت رویه هیأت عمومی دیوان عالی کشور، ۶۱۰ رأی",
@@ -1784,6 +1784,30 @@
       "path": "https://ashkaninsta5-sys.github.io/Vaki_yar/criminal-laws.html#law-text-library",
       "category": "آیین دادرسی کیفری",
       "searchText": "قانون آیین دادرسی کیفری متن کامل مواد کشف جرم تحقیقات مقدماتی دادسرا دادگاه اعتراض اجرای احکام کیفری"
+    },
+    {
+      "title": "دفتر نظریات مشورتی ادله الکترونیکی، ۱۶ نظریه",
+      "path": "docs/legal-content/electronic-evidence-advisory-opinions-fa.md",
+      "category": "نظریات مشورتی",
+      "searchText": "۱۶ نظریه مشورتی اداره کل حقوقی قوه قضائیه پیامک اصالت پیامک پیامک ذخیره شده صوت فایل صوتی تصویر خصوصی سند اسکن شده امضای الکترونیکی داده ترافیک ریزمکالمات پرینت تماس ردیابی تلفن همراه نقطه یابی کارشناسی ادله دیجیتال زنجیره حفاظتی هش SHA-256"
+    },
+    {
+      "title": "آرای وحدت رویه مرتبط با ادله الکترونیکی و جرایم رایانه‌ای",
+      "path": "docs/legal-content/unity-precedents/electronic-evidence-and-cybercrime-unity-precedents-fa.md",
+      "category": "آرای وحدت رویه کیفری",
+      "searchText": "رأی وحدت رویه ۷۲۹ صلاحیت محلی کلاهبرداری رایانه ای جرایم رایانه ای ادله الکترونیکی بانک افتتاح کننده حساب دیوان عالی کشور"
+    },
+    {
+      "title": "مواد و تحلیل آیین‌نامه جمع‌آوری و استنادپذیری ادله الکترونیکی ۱۳۹۳",
+      "path": "docs/legal-content/electronic-evidence-advisory-opinions-fa.md",
+      "category": "قوانین و آیین‌نامه‌ها",
+      "searchText": "آیین نامه جمع آوری و استنادپذیری ادله الکترونیکی ۱۳۹۳ ۴۸ ماده حفاظت داده جمع آوری تصویربرداری فنی تفتیش توقیف ارائه داده تمامیت اعتبار انکارناپذیری"
+    },
+    {
+      "title": "دادنامه هیئت عمومی دیوان عدالت اداری درباره محدودیت استعلامات تلفنی",
+      "path": "docs/legal-content/electronic-evidence-advisory-opinions-fa.md",
+      "category": "آرای هیئت عمومی دیوان عدالت اداری",
+      "searchText": "دادنامه ۱۴۰۴۳۱۳۹۰۰۰۲۰۳۶۱۳۰ ۱۴۰۴/۰۸/۱۳ ابطال اطلاق بخشنامه محدودیت استعلام پیامک ریزمکالمات ردیابی تلفن هیئت عمومی دیوان عدالت اداری"
     }
   ],
   "lastUpdated": "2026-12-11"
