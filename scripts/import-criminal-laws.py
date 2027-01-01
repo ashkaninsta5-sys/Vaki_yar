@@ -35,6 +35,15 @@ SOURCES = [
         "verification": "متن کتاب پنجم با اصلاحات اعلام‌شده در منبع ثانویه؛ برای وضعیت اعتبار هر ماده و نسخ‌های بعدی، تطبیق رسمی لازم است.",
     },
     {
+        "key": "computer-crimes-law-1388",
+        "name": "قانون جرایم رایانه‌ای مصوب ۱۳۸۸، مواد ۷۳۱ تا ۷۸۳",
+        "url": "https://www.ekhtebar.ir/قانون-جرایم-رایانه-ای-و-فهرست-مصادیق-محتوای-مجرمانه/amp/",
+        "minimum": 53,
+        "start_number": 731,
+        "max_number": 783,
+        "verification": "متن قانون جرایم رایانه‌ای با شماره‌گذاری مواد الحاقی کتاب پنجم؛ مواد ۷۵۶ تا ۷۷۹ به موجب ماده ۶۹۸ قانون آیین دادرسی کیفری نسخ شده‌اند. مبالغ جزای نقدی با تصویب‌نامه تعدیل ۱۴۰۳ مقابله شده‌اند؛ تطبیق نهایی با روزنامه رسمی و سامانه ملی قوانین لازم است.",
+    },
+    {
         "key": "criminal-procedure-code-1392",
         "name": "قانون آیین دادرسی کیفری مصوب ۱۳۹۲",
         "url": "https://haghparvar.ir/laws/criminal-procedure",
@@ -99,8 +108,16 @@ def main():
         response.raise_for_status()
         response.encoding = "utf-8"
         articles = parse_articles(response.text)
+        if spec["key"] == "computer-crimes-law-1388":
+            # 729 and 730 are already part of the continuous Book Five dataset.
+            # The source also has a range heading "756 تا 779"; retain the individual article records only.
+            articles = [
+                item for item in articles
+                if item["article"].translate(DIGITS) not in {"729", "730"}
+                and not ("تا" in item["heading"] and item["article"].translate(DIGITS) == "756")
+            ]
         if spec["key"] == "taazirat-book-five-1375":
-            # Keep post-1399 arson, property-damage, and animal-protection amendments, 1403 thresholds and fine adjustments, and special-law cross-references in article metadata.
+            # Keep post-1399 amendments, computer-crime additions/repeals, 1403 thresholds and fine adjustments, and cross-references in article metadata.
             consolidation = {
                 "608": {
                     "status": "amended",
@@ -430,6 +447,57 @@ def main():
                 item_number = item["article"].translate(DIGITS)
                 if item_number in consolidation:
                     item["consolidation"] = consolidation[item_number]
+        if spec["key"] == "computer-crimes-law-1388":
+            cyber_consolidation = {
+                "731": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "جزای نقدی بند الف ماده ۷۳۱ به ۲۰۰ تا ۶۰۰ میلیون ریال تعدیل شده است؛ حبس بندهای ب و ج بدون تغییر در متن باقی است."},
+                "732": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "جزای نقدی ماده ۷۳۲ به ۸۲/۵ تا ۵۰۰ میلیون ریال تعدیل شده است."},
+                "733": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "جزای نقدی ماده ۷۳۳ به ۵۰ تا ۳۳۰ میلیون ریال تعدیل شده است؛ عنصر تقصیر مأمور و شرایط مقرر در ماده باید احراز شود."},
+                "734": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "جزای نقدی ماده ۷۳۴ به ۱۶۵ تا ۸۲۵ میلیون ریال تعدیل شده است؛ متن جرم جعل رایانه‌ای باقی است."},
+                "735": {"status": "base_text", "status_label": "متن پایه؛ ارجاع به ماده ۷۳۴", "note": "استفاده آگاهانه از داده‌ها، کارت‌ها یا تراشه‌های مجعول، با ارجاع به مجازات ماده ۷۳۴."},
+                "736": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "جزای نقدی ماده ۷۳۶ به ۸۲/۵ تا ۳۳۰ میلیون ریال تعدیل شده است."},
+                "737": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "جزای نقدی ماده ۷۳۷ به ۸۲/۵ تا ۳۳۰ میلیون ریال تعدیل شده است."},
+                "738": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "جزای نقدی ماده ۷۳۸ به ۶۶ تا ۲۶۴ میلیون ریال تعدیل شده است."},
+                "739": {"status": "base_text", "status_label": "متن پایه؛ جرم علیه خدمات ضروری عمومی", "note": "در صورت ارتکاب جرائم مواد ۷۳۶ تا ۷۳۸ علیه سامانه‌های ارائه‌دهنده خدمات ضروری عمومی با قصد به خطر انداختن امنیت و آسایش عمومی، مجازات خاص مقرر در ماده اعمال می‌شود."},
+                "740": {"status": "fine_amount_adjusted", "status_label": "مبالغ جزای نقدی نیازمند تطبیق نهایی", "note": "ماده ۷۴۰ سرقت غیرمجاز داده را جرم‌انگاری می‌کند. بازنشرهای بررسی‌شده در درج مبلغ تعدیل‌شده این ماده یکدست نیستند؛ مبلغ تا مقابله با پیوست رسمی تصویب‌نامه ۱۴۰۳ نباید قطعی نمایش داده شود."},
+                "741": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "جزای نقدی ماده ۷۴۱ به ۱۶۵ تا ۸۲۵ میلیون ریال تعدیل شده است؛ رد مال نیز در متن ماده پیش‌بینی شده است."},
+                "742": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "جزای نقدی ماده ۷۴۲ به ۵۰ تا ۳۳۰ میلیون ریال و جزای نقدی تبصره ۲ به ۱۶/۵ تا ۶۶ میلیون ریال تعدیل شده است؛ متن ماده و تبصره‌ها باید جداگانه خوانده شوند."},
+                "743": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "مبالغ جزای نقدی بندهای الف و ب و حکم محتویات مبتذل به موجب تعدیل ۱۴۰۳ تغییر کرده‌اند؛ استثنای مقاصد علمی و مصلحت عقلایی در تبصره باید لحاظ شود."},
+                "744": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "جزای نقدی ماده ۷۴۴ به ۵۰ تا ۳۳۰ میلیون ریال تعدیل شده است؛ تغییر یا تحریف صوت، تصویر یا فیلم باید عرفاً موجب هتک حیثیت باشد."},
+                "745": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "جزای نقدی ماده ۷۴۵ به ۶۶ تا ۵۰۰ میلیون ریال تعدیل شده است؛ انتشار بدون رضایت محتوای خصوصی با شرایط ضرر یا هتک حیثیت بررسی می‌شود."},
+                "746": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "جزای نقدی ماده ۷۴۶ به ۶۶ تا ۵۰۰ میلیون ریال تعدیل شده است؛ قصد اضرار یا تشویش اذهان از عناصر ماده است."},
+                "747": {"status": "base_text", "status_label": "متن پایه؛ مسئولیت کیفری شخص حقوقی", "note": "شرایط انتساب جرم رایانه‌ای به شخص حقوقی و رابطه رفتار مدیر یا کارکنان با منافع شخص حقوقی را مقرر می‌کند؛ مسئولیت شخص حقیقی مرتکب نیز مستقل باقی است."},
+                "748": {"status": "base_text", "status_label": "متن پایه؛ ضمانت اجراهای شخص حقوقی", "note": "ضمانت اجراهای مالی، تعطیلی موقت یا انحلال شخص حقوقی با توجه به حداکثر حبس جرم پایه و تکرار پیش‌بینی شده است."},
+                "749": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "مبالغ جزای نقدی مراتب اول و دوم به ترتیب به ۲۰۰ تا ۸۲۵ میلیون ریال و ۳۳۰ میلیون تا ۳/۳ میلیارد ریال تعدیل شده‌اند؛ سایر ضمانت اجراها باید با متن ماده تطبیق داده شوند."},
+                "750": {"status": "base_text", "status_label": "متن پایه؛ کارگروه تعیین مصادیق", "note": "تشکیل و وظایف کارگروه تعیین مصادیق محتوای مجرمانه را مقرر می‌کند؛ فهرست مصادیق محتوای مجرمانه پیوست یا متن خود ماده نیست."},
+                "751": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "مبالغ جزای نقدی مراتب اول و دوم به ترتیب به ۲۰۰ تا ۸۲۵ میلیون ریال و ۳۳۰ میلیون تا ۳/۳ میلیارد ریال تعدیل شده‌اند."},
+                "752": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "جزای نقدی ماده ۷۵۲ به ۳۳۰ میلیون تا ۳/۳ میلیارد ریال تعدیل شده است."},
+                "753": {"status": "fine_amount_adjusted", "status_label": "جزای نقدی تعدیل‌شده در ۱۴۰۳", "effective_date": "۱۴۰۳/۰۴/۰۴", "note": "جزای نقدی ماده ۷۵۳ به ۶۶ تا ۲۶۴ میلیون ریال تعدیل شده است؛ موضوع ماده ابزارها و داده‌های اختصاصاً مورد استفاده برای ارتکاب جرائم رایانه‌ای و آموزش‌های مشمول است."},
+                "754": {"status": "base_text", "status_label": "متن پایه؛ تشدید مجازات", "note": "در اوضاع احوال احصاشده از جمله ارتکاب توسط کارکنان عمومی، متصدیان شبکه، علیه سامانه‌های عمومی، سازمان‌یافتگی یا گستردگی، تشدید مجازات را مقرر می‌کند."},
+                "755": {"status": "base_text", "status_label": "متن پایه؛ محرومیت از خدمات الکترونیکی", "note": "در صورت تکرار جرم بیش از دو بار، امکان محرومیت قضایی از برخی خدمات الکترونیکی عمومی را با مدت‌های مقرر فراهم می‌کند."},
+            }
+            for item in articles:
+                item_number = item["article"].translate(DIGITS)
+                if item_number in cyber_consolidation:
+                    item["consolidation"] = cyber_consolidation[item_number]
+                elif 756 <= int(re.match(r"\\d+", item_number).group()) <= 779:
+                    item["consolidation"] = {
+                        "status": "repealed",
+                        "status_label": "منسوخ صریح؛ مقررات آیین دادرسی کیفری",
+                        "effective_date": "۱۳۹۴/۰۴/۰۱",
+                        "note": "مواد ۷۵۶ تا ۷۷۹ بخش آیین دادرسی قانون جرایم رایانه‌ای به موجب ماده ۶۹۸ قانون آیین دادرسی کیفری مصوب ۱۳۹۲/۱۲/۰۴ از تاریخ لازم‌الاجرا شدن قانون آیین دادرسی کیفری نسخ صریح شده‌اند. برای تشریفات جاری باید مواد مرتبط قانون آیین دادرسی کیفری و مقررات ادله الکترونیکی بررسی شود."
+                    }
+                elif item_number in {"780", "782", "783"}:
+                    item["consolidation"] = {
+                        "status": "base_text",
+                        "status_label": "متن پایه؛ مقرره پایانی قانون جرایم رایانه‌ای",
+                        "note": "در منابع بررسی‌شده اصلاح یا نسخ صریح این ماده احراز نشد؛ برای اعمال جاری، قوانین بعدی و متن رسمی کنترل شود."
+                    }
+                elif item_number == "781":
+                    item["consolidation"] = {
+                        "status": "base_text",
+                        "status_label": "قاعده تعدیل دوره‌ای جزای نقدی",
+                        "note": "ماده ۷۸۱ سازوکار تعدیل جزاهای نقدی قانون جرایم رایانه‌ای را مقرر می‌کند؛ مبالغ جاری باید با تصویب‌نامه‌های هیئت وزیران و ماده ۲۸ قانون مجازات اسلامی کنترل شوند."
+                    }
         if len(articles) < spec["minimum"]:
             raise RuntimeError(f'{spec["key"]}: parsed only {len(articles)} articles; expected at least {spec["minimum"]}.')
         nums = [int(re.match(r"\d+", a["article"].translate(DIGITS)).group()) for a in articles]
