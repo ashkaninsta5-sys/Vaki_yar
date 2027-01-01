@@ -21,6 +21,7 @@ SOURCES = [
         "name": "قانون مجازات اسلامی مصوب ۱۳۹۲، کتاب‌های اول تا چهارم",
         "url": "https://www.ghazaalmajd.com/laws/islamic-penal-code/",
         "minimum": 650,
+        "start_number": 1,
         "max_number": 728,
         "verification": "متن پایه برگرفته از نسخه منتشرشده با ارجاع به مرکز پژوهش‌های مجلس؛ اصلاحات بعدی باید جداگانه با روزنامه رسمی و سامانه ملی قوانین تطبیق داده شوند.",
     },
@@ -29,6 +30,7 @@ SOURCES = [
         "name": "قانون مجازات اسلامی، کتاب پنجم تعزیرات مصوب ۱۳۷۵",
         "url": "https://www.ghazaalmajd.com/laws/islamic-penal-code-book5/",
         "minimum": 180,
+        "start_number": 498,
         "max_number": 730,
         "verification": "متن کتاب پنجم با اصلاحات اعلام‌شده در منبع ثانویه؛ برای وضعیت اعتبار هر ماده و نسخ‌های بعدی، تطبیق رسمی لازم است.",
     },
@@ -37,7 +39,8 @@ SOURCES = [
         "name": "قانون آیین دادرسی کیفری مصوب ۱۳۹۲",
         "url": "https://haghparvar.ir/laws/criminal-procedure",
         "minimum": 500,
-        "max_number": 700,
+        "start_number": 1,
+        "max_number": 699,
         "verification": "منبع مدعی نقل از سامانه ملی قوانین و مقررات و به‌روزرسانی ۱۴۰۵/۰۷/۰۶ است؛ پیش از استناد حرفه‌ای با رکورد رسمی و روزنامه رسمی مقابله شود.",
     },
 ]
@@ -99,8 +102,14 @@ def main():
         if len(articles) < spec["minimum"]:
             raise RuntimeError(f'{spec["key"]}: parsed only {len(articles)} articles; expected at least {spec["minimum"]}.')
         nums = [int(re.match(r"\d+", a["article"].translate(DIGITS)).group()) for a in articles]
-        if max(nums) < spec["max_number"] - 2:
-            raise RuntimeError(f'{spec["key"]}: highest article number {max(nums)} is below expected range.')
+        if max(nums) < spec["max_number"]:
+            raise RuntimeError(f'{spec["key"]}: highest article number {max(nums)} is below expected final article {spec["max_number"]}.')
+        present = sorted(set(nums))
+        expected = set(range(spec["start_number"], spec["max_number"] + 1))
+        missing_numbers = sorted(expected - set(present))
+        empty_text = [a["article"] for a in articles if not a["text"].strip()]
+        if empty_text:
+            raise RuntimeError(f'{spec["key"]}: empty article bodies: {", ".join(empty_text[:20])}')
         payload = {
             "format": "vakeelyar-criminal-law-articles",
             "version": 1,
@@ -108,6 +117,13 @@ def main():
             "source_url": spec["url"],
             "retrieved_at": stamp,
             "article_count": len(articles),
+            "coverage": {
+                "start_number": spec["start_number"],
+                "expected_final_number": spec["max_number"],
+                "present_base_numbers": len(present),
+                "missing_base_numbers": missing_numbers,
+                "note": "فهرست شماره‌های پایهٔ غایب برای ممیزی است؛ غیبت شماره به‌تنهایی به معنی نسخ یا عدم اعتبار ماده نیست. مواد مکرر جداگانه نگهداری می‌شوند."
+            },
             "verification": spec["verification"],
             "status": "source_text_imported_official_reconciliation_required",
             "articles": articles,
