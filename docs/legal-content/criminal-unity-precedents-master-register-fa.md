@@ -13,6 +13,7 @@
 | حوزه | پرونده موضوعی |
 |---|---|
 | آیین دادرسی کیفری، صلاحیت و اجرای احکام | [آرای کیفری، دادرسی و اجرای احکام](unity-precedents/criminal-law-procedure-enforcement-unity-precedents-fa.md) |
+| رانندگی و مجازات‌های جایگزین حبس | [آرای رانندگی و مجازات‌های جایگزین حبس](unity-precedents/driving-offences-and-alternative-punishments-unity-precedents-fa.md) |
 | جرایم علیه اشخاص، قصاص، دیه و صدمات | [قصاص، دیه و صدمات بدنی](unity-precedents/crimes-against-persons-qisas-diya-injuries-unity-precedents-fa.md) |
 | اختلاس، ارتشاء و جعل | [اختلاس، ارتشاء و جعل](unity-precedents/embezzlement-bribery-forgery-unity-precedents-fa.md) |
 | جرایم مالی و اقتصادی | [کلاهبرداری، خیانت در امانت و انتقال مال غیر](unity-precedents/financial-economic-crimes-unity-precedents-fa.md) |
